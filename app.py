@@ -94,6 +94,22 @@ def news_blogs():
 def careers():
     return render_template("careers.html", country=g.selected_country, phone=g.phone, mail=g.mail)
 
+
+@app.route("/hseq")
+def hseq():
+    return render_template("hseq.html", country=g.selected_country, phone=g.phone, mail=g.mail)
+
+
+@app.route('/faq')
+def faq():
+    return render_template("faq.html", country=g.selected_country, phone=g.phone, mail=g.mail)
+
+
+@app.route('/feedback')
+def feedback():
+    return render_template("feedback.html", country=g.selected_country, phone=g.phone, mail=g.mail)
+
+
 if __name__ == '__main__':
     app.run(
         debug=True,
@@ -101,14 +117,3 @@ if __name__ == '__main__':
         host='0.0.0.0',
         port=5000
     )
-
-@app.route('/faq')
-def faq():
-    return render_template("faq.html", country=g.selected_country, phone=g.phone, mail=g.mail)
-
-@app.route('/feedback')
-def feedback():
-    return render_template("feedback.html", country=g.selected_country, phone=g.phone, mail=g.mail)
-
-
-
