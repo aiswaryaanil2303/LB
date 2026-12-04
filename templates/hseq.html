@@ -1,5 +1,5 @@
 {% extends 'base.html' %}
-{% block title %}HSEQ Policy | Lloyds Bureau{% endblock %}
+{% block title %}7. HSEQ Policy | Lloyds Bureau{% endblock %}
 {% block content %}
 <link rel="stylesheet" href="/static/css/about.css">
 
@@ -12,7 +12,7 @@
         <div class="row align-items-center">
             <div class="col-lg-8 text-white">
                 <span class="hseq-eyebrow d-inline-block mb-2">Governance &amp; Assurance</span>
-                <h1 class="display-5 fw-bold mb-3">HSEQ Policy</h1>
+                <h1 class="display-5 fw-bold mb-3">7. HSEQ Policy</h1>
                 <p class="lead mb-4 hseq-hero-lead">
                     Lloyds Bureau is committed to conducting its operations in a manner that ensures the highest
                     standards of Health, Safety, Environment, and Quality (HSEQ) across all activities, services,
@@ -23,8 +23,8 @@
                         Our HSEQ Principles
                         <i class="fa-solid fa-arrow-right ms-2 lb-btn-arrow"></i>
                     </a>
-                    <a href="/contact" class="btn hseq-secondary-btn lb-arrow-btn">
-                        Contact Our Team
+                    <a href="#hseq-governance" class="btn hseq-secondary-btn lb-arrow-btn">
+                        Governance &amp; Continuous Improvement
                         <i class="fa-solid fa-arrow-right ms-2 lb-btn-arrow"></i>
                     </a>
                 </div>
@@ -33,13 +33,13 @@
     </div>
 </section>
 
-<!-- HSEQ POLICY OVERVIEW -->
+<!-- HSEQ POLICY STATEMENT -->
 <section class="py-5" id="hseq-policy">
     <div class="container">
         <div class="row g-4 align-items-center">
             <div class="col-lg-7" data-aos="fade-right">
-                <span class="hseq-section-tag">Policy Commitment</span>
-                <h2 class="fw-bold mb-3 hseq-heading">Embedded Across Every Service &amp; Location</h2>
+                <span class="hseq-section-tag">Policy Statement</span>
+                <h2 class="fw-bold mb-3 hseq-heading">7. HSEQ Policy</h2>
                 <p class="text-muted hseq-copy">
                     Lloyds Bureau is committed to conducting its operations in a manner that ensures the highest
                     standards of Health, Safety, Environment, and Quality (HSEQ) across all activities, services,
@@ -124,6 +124,65 @@
                         and industry requirements. Our quality management systems ensure services are delivered by
                         competent personnel using controlled processes, documented procedures, and continual
                         improvement mechanisms.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GOVERNANCE AND CONTINUOUS IMPROVEMENT -->
+<section class="py-5" id="hseq-governance">
+    <div class="container">
+        <div class="row g-4 align-items-start">
+            <div class="col-lg-7" data-aos="fade-right">
+                <span class="hseq-section-tag">Governance &amp; Policy</span>
+                <h2 class="fw-bold mb-3 hseq-heading">Governance and Continuous Improvement</h2>
+                <p class="text-muted hseq-copy">
+                    To support this policy, Lloyds Bureau:
+                </p>
+                <ul class="list-unstyled hseq-governance-list mb-4">
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        <span>Complies with all applicable legal, regulatory, and contractual requirements</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        <span>Establishes measurable HSEQ objectives and monitors performance</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        <span>Promotes competence, awareness, and accountability at all levels</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        <span>Encourages reporting, learning, and continuous improvement</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        <span>Reviews and updates HSEQ practices to reflect industry best practices and emerging risks</span>
+                    </li>
+                </ul>
+                <p class="text-muted hseq-copy">
+                    This HSEQ Policy is communicated to all personnel and relevant stakeholders and is reviewed
+                    periodically to ensure its continued suitability, effectiveness, and alignment with our strategic
+                    objectives.
+                </p>
+                <p class="fw-semibold hseq-principle-callout mb-0">
+                    At Lloyds Bureau, HSEQ is not a function- it is a core principle that guides how we operate,
+                    deliver services, and create sustainable value.
+                </p>
+            </div>
+
+            <div class="col-lg-5" data-aos="fade-left">
+                <div class="hseq-independence-card p-4 p-md-5 rounded-4">
+                    <div class="hseq-icon-badge mb-3">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <h3 class="h4 fw-bold mb-3">Independence &amp; Objectivity</h3>
+                    <p class="text-muted mb-0 hseq-card-text">
+                        We operate independently and objectively, ensuring our judgments, decisions, and outcomes are
+                        fair, unbiased, and free from undue influence.
                     </p>
                 </div>
             </div>
@@ -249,6 +308,40 @@
     }
 
     .hseq-principle-card h3 {
+        color: #0A2E46;
+    }
+
+    .hseq-governance-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 7px 0;
+        font-size: 0.98rem;
+        color: #334155;
+        line-height: 1.6;
+    }
+
+    .hseq-governance-list i {
+        color: #22c55e;
+        margin-top: 4px;
+        flex-shrink: 0;
+    }
+
+    .hseq-principle-callout {
+        color: #0A2E46;
+        font-size: 1rem;
+        line-height: 1.7;
+        padding-left: 16px;
+        border-left: 3px solid #22c55e;
+    }
+
+    .hseq-independence-card {
+        background: #ffffff;
+        border: 1px solid rgba(10, 46, 70, 0.1);
+        box-shadow: 0 12px 30px rgba(10, 46, 70, 0.07);
+    }
+
+    .hseq-independence-card h3 {
         color: #0A2E46;
     }
 
