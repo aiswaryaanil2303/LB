@@ -14,10 +14,10 @@
 
             <!-- LEFT CONTENT -->
             <div class="col-md-6 text-content text-justify" data-aos="slide-right" data-aos-delay="100">
-                <h2>Who we are</h2>
+                <h2 class="who-we-are-heading">Who we are</h2>
 
                 <p>
-                    Lloyds Bureau is a globally operating technical services organization delivering inspection, certification, training, and engineering consultancy solutions to safety-critical and highly regulated industries. Rooted in Canadian professional values and internationally aligned practices, we help organizations manage risk, compliance, asset integrity, and workforce competence across the full operational lifecycle.
+                    Lloyds Bureau is a globally operating technical services organization delivering inspection, certification, training, and engineering consultancy solutions to safety-critical and highly regulated industries. <span id="whoSubSentence">Rooted in Canadian professional values and internationally aligned practices, we help organizations manage risk, compliance, asset integrity, and workforce competence across the full operational lifecycle.</span>
                 </p>
 
                 <p class="mb-0">
@@ -25,7 +25,7 @@
                 </p>
             </div>
 
-            <!-- RIGHT CONTENT: CLICK-TO-OPEN ACCORDION ALIGNED WITH SUB-DESCRIPTION -->
+            <!-- RIGHT CONTENT: CLICK-TO-OPEN ACCORDION ALIGNED WITH SUB-SENTENCE LEVEL -->
             <div class="col-md-6 about-accordion-col">
                 <div class="accordion" id="aboutAccordion">
 
@@ -157,8 +157,23 @@
     </div>
 </section>
 
+<style>
+    /* Hover effect on "Who we are" heading */
+    section.about-section .text-content .who-we-are-heading {
+        display: inline-block;
+        cursor: pointer;
+        transform-origin: left center;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    section.about-section .text-content .who-we-are-heading:hover {
+        color: #22c55e !important;
+        transform: translateX(4px) scale(1.03);
+    }
+</style>
+
 <!-- WHAT WE DO (EXPANDED CONTENT & CLEAN TABS WITHOUT "FEATURED") -->
-<section class="section-wrapper container">
+<section class="section-wrapper container what-we-do-section">
 
     <h2 class="fw-bold mb-3">What we do</h2>
     <div class="mb-5 text-muted" style="max-width: 960px; line-height: 1.75;">
@@ -170,11 +185,11 @@
         </p>
     </div>
 
-    <div class="row g-5">
+    <div class="row g-5 align-items-start what-we-do-body-row">
 
         <!-- LEFT MENU -->
-        <div class="col-md-4">
-            <div class="list-group left-menu" data-aos="slide-down">
+        <div class="col-md-4 pt-0">
+            <div class="list-group left-menu mt-0" data-aos="slide-down">
 
                 <a class="list-group-item active-tab" data-target="tab1">
                     Inspection &amp; Asset Integrity Services
@@ -225,11 +240,11 @@
         </div>
 
         <!-- RIGHT CONTENT -->
-        <div class="col-md-8" data-aos="slide-up">
+        <div class="col-md-8 pt-0" data-aos="slide-up">
 
             <!-- TAB 1 -->
             <div id="tab1" class="content-box tab-content-box">
-                <div class="d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-start gap-3 mb-3">
+                <div class="wwd-header-row d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-md-center gap-3 mb-3">
                     <h3 class="mb-0" style="flex: 1; min-width: 0;">Inspection &amp; Asset Integrity Services</h3>
                     <a href="/services" class="tab-learn-btn lb-arrow-btn">
                         Read More
@@ -247,11 +262,42 @@
                     <li>Pressure vessel, piping, storage tank, and structural assessments</li>
                     <li>Lifting equipment, crane, and rigging gear thorough examinations</li>
                 </ul>
+
+                <div class="wwd-vertical-cards mt-4">
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Risk-Based Inspection (RBI)</h6>
+                            <p>Prioritized inspection planning to protect critical assets and prevent unplanned shutdowns.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>NDT &amp; Weld Surveillance</h6>
+                            <p>Non-destructive testing, fabrication oversight, and third-party vendor expediting.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Pressure &amp; Structural Integrity</h6>
+                            <p>Assessments for pressure vessels, piping, storage tanks, and industrial structures.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Lifting &amp; Rigging Examinations</h6>
+                            <p>Thorough examinations and compliance verification for cranes and lifting gear.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <!-- TAB 2 -->
             <div id="tab2" class="content-box tab-content-box d-none">
-                <div class="d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-start gap-3 mb-3">
+                <div class="wwd-header-row d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-md-center gap-3 mb-3">
                     <h3 class="mb-0" style="flex: 1; min-width: 0;">Health, Safety &amp; Environment Trainings</h3>
                     <a href="/training-courses" class="tab-learn-btn lb-arrow-btn">
                         Read More
@@ -269,11 +315,42 @@
                     <li>Fire safety, hazardous materials handling &amp; environmental stewardship</li>
                     <li>Behavioral safety leadership for supervisors and front-line teams</li>
                 </ul>
+
+                <div class="wwd-vertical-cards mt-4">
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>NEBOSH &amp; HSE Qualifications</h6>
+                            <p>Internationally recognized safety courses aligned with industry standards.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Risk Assessment &amp; PTW</h6>
+                            <p>Structured hazard identification and safe permit-to-work execution.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Height, Confined Space &amp; Fire</h6>
+                            <p>Practical response training for high-risk workplace environments.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Safety Leadership</h6>
+                            <p>Coaching supervisors and teams to sustain proactive site safety.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <!-- TAB 3 -->
             <div id="tab3" class="content-box tab-content-box d-none">
-                <div class="d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-start gap-3 mb-3">
+                <div class="wwd-header-row d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-md-center gap-3 mb-3">
                     <h3 class="mb-0" style="flex: 1; min-width: 0;">Asset Integrity Training Services</h3>
                     <a href="/training-courses" class="tab-learn-btn lb-arrow-btn">
                         Read More
@@ -291,11 +368,42 @@
                     <li>Pressure system maintenance, valve integrity, and flange management</li>
                     <li>Inspection code compliance and QA/QC documentation practices</li>
                 </ul>
+
+                <div class="wwd-vertical-cards mt-4">
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>ECITB Mechanical Joint Integrity</h6>
+                            <p>Industry-aligned training for bolted joint assembly and integrity.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Torque &amp; Bolt Tensioning</h6>
+                            <p>Hands-on manual, hydraulic torque, and tensioning techniques.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Corrosion &amp; Coating Checks</h6>
+                            <p>Practical monitoring and fitness-for-service awareness for assets.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Pressure Systems &amp; QA/QC</h6>
+                            <p>Flange management, valve care, and auditable inspection records.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <!-- TAB 4 -->
             <div id="tab4" class="content-box tab-content-box d-none">
-                <div class="d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-start gap-3 mb-3">
+                <div class="wwd-header-row d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-md-center gap-3 mb-3">
                     <h3 class="mb-0" style="flex: 1; min-width: 0;">Workforce Competency Assurance Services</h3>
                     <a href="/services" class="tab-learn-btn lb-arrow-btn">
                         Read More
@@ -313,11 +421,42 @@
                     <li>Auditable competency records and digital verification registries</li>
                     <li>Ongoing reassessment and continuous professional development tracking</li>
                 </ul>
+
+                <div class="wwd-vertical-cards mt-4">
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Competency Matrices</h6>
+                            <p>Role-based skill frameworks and structured gap analysis.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Practical Trade Testing</h6>
+                            <p>Hands-on technical verification for safety-critical roles.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Pre-Mobilization Screening</h6>
+                            <p>Contractor readiness checks prior to site deployment.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Digital Competence Records</h6>
+                            <p>Traceable registries and ongoing reassessment schedules.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <!-- TAB 5 -->
             <div id="tab5" class="content-box tab-content-box d-none">
-                <div class="d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-start gap-3 mb-3">
+                <div class="wwd-header-row d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-md-center gap-3 mb-3">
                     <h3 class="mb-0" style="flex: 1; min-width: 0;">Onboard Training</h3>
                     <a href="/services" class="tab-learn-btn lb-arrow-btn">
                         Read More
@@ -335,11 +474,42 @@
                     <li>Immediate site-level risk observation and corrective coaching</li>
                     <li>Full certification and attendance compliance reporting</li>
                 </ul>
+
+                <div class="wwd-vertical-cards mt-4">
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Live Equipment Training</h6>
+                            <p>Instruction tailored directly to your site machinery and workflows.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Marine &amp; Offshore Drills</h6>
+                            <p>Practical safety and technical sessions on vessels and platforms.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Shift-Aligned Scheduling</h6>
+                            <p>Flexible delivery without travel delays or operational bottlenecks.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Site Coaching &amp; Records</h6>
+                            <p>Real-time risk feedback and complete attendance reporting.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <!-- TAB 6 -->
             <div id="tab6" class="content-box tab-content-box d-none">
-                <div class="d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-start gap-3 mb-3">
+                <div class="wwd-header-row d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-md-center gap-3 mb-3">
                     <h3 class="mb-0" style="flex: 1; min-width: 0;">Engineering Consultancy &amp; Technical Certification</h3>
                     <a href="/services" class="tab-learn-btn lb-arrow-btn">
                         Read More
@@ -357,11 +527,42 @@
                     <li>Failure investigation, root cause analysis, and technical reporting</li>
                     <li>Regulatory compliance advisory across energy and industrial projects</li>
                 </ul>
+
+                <div class="wwd-vertical-cards mt-4">
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Design &amp; Dossier Appraisal</h6>
+                            <p>Independent engineering reviews and technical conformity checks.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>ISO Management Audits</h6>
+                            <p>Readiness and gap reviews for ISO 9001, 14001, and 45001.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Lifting &amp; Risk Studies</h6>
+                            <p>Engineering lifting plans, rigging studies, and risk assessments.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Root Cause Investigations</h6>
+                            <p>Structured failure analysis and clear technical reporting.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <!-- TAB 7 -->
             <div id="tab7" class="content-box tab-content-box d-none">
-                <div class="d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-start gap-3 mb-3">
+                <div class="wwd-header-row d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-md-center gap-3 mb-3">
                     <h3 class="mb-0" style="flex: 1; min-width: 0;">Soft Skills &amp; Human Performance Training</h3>
                     <a href="/training-courses" class="tab-learn-btn lb-arrow-btn">
                         Read More
@@ -379,11 +580,42 @@
                     <li>Crew Resource Management (CRM) and shift-handover effectiveness</li>
                     <li>Conflict resolution, coaching, and team performance alignment</li>
                 </ul>
+
+                <div class="wwd-vertical-cards mt-4">
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Human Factors &amp; Decisions</h6>
+                            <p>Situational awareness and practical error-prevention habits.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Supervisory Leadership</h6>
+                            <p>Accountability, coaching, and clear cross-team communication.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Stop-Work &amp; CRM</h6>
+                            <p>Psychological safety, crew coordination, and shift handovers.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Team Performance</h6>
+                            <p>Constructive conflict resolution and high-reliability alignment.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <!-- TAB 8 -->
             <div id="tab8" class="content-box tab-content-box d-none">
-                <div class="d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-start gap-3 mb-3">
+                <div class="wwd-header-row d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-md-center gap-3 mb-3">
                     <h3 class="mb-0" style="flex: 1; min-width: 0;">Online Training Services</h3>
                     <a href="/training-courses" class="tab-learn-btn lb-arrow-btn">
                         Read More
@@ -401,11 +633,42 @@
                     <li>Corporate cohort scheduling and learner progress tracking</li>
                     <li>Accessible across desktop, tablet, and mobile devices</li>
                 </ul>
+
+                <div class="wwd-vertical-cards mt-4">
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Live Virtual Classrooms</h6>
+                            <p>Interactive sessions led by certified instructors for global teams.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Self-Paced E-Learning</h6>
+                            <p>Flexible modules with structured knowledge checks.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Digital Assessments</h6>
+                            <p>Proctored evaluations and verifiable digital certificates.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Cohort Progress Tracking</h6>
+                            <p>Multi-device access with clear learner completion metrics.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <!-- TAB 9 -->
             <div id="tab9" class="content-box tab-content-box d-none">
-                <div class="d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-start gap-3 mb-3">
+                <div class="wwd-header-row d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-md-center gap-3 mb-3">
                     <h3 class="mb-0" style="flex: 1; min-width: 0;">AI Integration Services</h3>
                     <a href="/services" class="tab-learn-btn lb-arrow-btn">
                         Read More
@@ -423,6 +686,37 @@
                     <li>Intelligent training recommendations and workforce skill-gap analytics</li>
                     <li>Custom workflow automation integrated with existing enterprise tools</li>
                 </ul>
+
+                <div class="wwd-vertical-cards mt-4">
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Inspection Report Analysis</h6>
+                            <p>Automated review and early anomaly trend detection.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Compliance &amp; Safety Tagging</h6>
+                            <p>AI-assisted auditing and observation classification.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Predictive Maintenance</h6>
+                            <p>Actionable insights from historical asset integrity records.</p>
+                        </div>
+                    </div>
+                    <div class="wwd-v-card">
+                        <span class="wwd-v-badge">New</span>
+                        <div>
+                            <h6>Skill-Gap &amp; Workflow AI</h6>
+                            <p>Targeted training recommendations and custom tool automation.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
         </div>
@@ -430,15 +724,38 @@
 </section>
 
 <style>
-    /* Align Who We Are accordion flush with the left sub-description */
+/* Align accordion with the first paragraph line */
+.about-accordion-col {
+    padding-top: 0 !important;
+    margin-top: 8rem !important;
+    transform: none !important;
+    transition: margin-top 0.2s ease;
+}
+
+@media (max-width: 767px) {
     .about-accordion-col {
-        padding-top: 3.1rem;
+        padding-top: 0 !important;
+        margin-top: 0 !important;
+        transform: none !important;
+    }
+}
+
+    /* Keep Left Menu, Center/Right Heading, and Read More Button on the Same Top Baseline */
+    .what-we-do-body-row .left-menu {
+        margin-top: 0 !important;
     }
 
-    @media (max-width: 767px) {
-        .about-accordion-col {
-            padding-top: 0;
-        }
+    .what-we-do-body-row .content-box {
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+    }
+
+    .wwd-header-row {
+        min-height: 44px;
+    }
+
+    .wwd-header-row h3 {
+        line-height: 1.25;
     }
 
     /* What We Do — Read More Button (Blue to Green Hover) */
@@ -449,6 +766,7 @@
         white-space: nowrap;
         flex-shrink: 0;
         position: static !important;
+        margin: 0 !important;
         background-color: #0A2E46 !important;
         color: #ffffff !important;
         font-weight: 600;
@@ -479,9 +797,81 @@
         animation: none !important;
         transform: rotate(360deg) !important;
     }
+
+    /* 4 Vertical Cards Below Core Scope */
+    .wwd-vertical-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .wwd-v-card {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-left: 4px solid #0A2E46;
+        border-radius: 10px;
+        padding: 14px 16px;
+        transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    }
+
+    .wwd-v-card:hover {
+        background: #ffffff;
+        border-color: #22c55e;
+        border-left-color: #22c55e;
+        transform: translateX(4px);
+        box-shadow: 0 8px 18px rgba(34, 197, 94, 0.14);
+    }
+
+    .wwd-v-badge {
+        flex-shrink: 0;
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: #16a34a;
+        background: rgba(34, 197, 94, 0.14);
+        padding: 3px 9px;
+        border-radius: 999px;
+        margin-top: 2px;
+    }
+
+    .wwd-v-card h6 {
+        font-weight: 700;
+        color: #0A2E46;
+        margin-bottom: 4px;
+    }
+
+    .wwd-v-card p {
+        font-size: 0.88rem;
+        line-height: 1.5;
+        color: #64748b;
+        margin-bottom: 0;
+    }
 </style>
 
 <script>
+    function syncAccordionToSubSentence() {
+        const subEl = document.getElementById('whoSubSentence') || document.querySelector('.about-section .text-content p');
+        const firstAccItem = document.querySelector('.about-accordion-col .accordion-item');
+        const accCol = document.querySelector('.about-accordion-col');
+
+        if (!subEl || !firstAccItem || !accCol) return;
+
+        if (window.innerWidth < 768) {
+            accCol.style.transform = 'none';
+            return;
+        }
+
+        accCol.style.transform = 'translateY(0px)';
+        const delta = Math.round(subEl.getBoundingClientRect().top - firstAccItem.getBoundingClientRect().top);
+        accCol.style.transform = 'translateY(' + delta + 'px)';
+    }
+
+    document.addEventListener('DOMContentLoaded', syncAccordionToSubSentence);
+    window.addEventListener('load', syncAccordionToSubSentence);
+    window.addEventListener('resize', syncAccordionToSubSentence);
+
     document.querySelectorAll('.left-menu .list-group-item').forEach(item => {
         item.addEventListener('click', function () {
             document.querySelectorAll('.left-menu .list-group-item').forEach(i => {
@@ -1005,178 +1395,6 @@
     }
 </style>
 
-<!-- EXPLORE MORE ("More from Lloyds Bureau" sidebar removed) -->
-<section class="container py-5 about-spotlight" id="explore-more">
-    <div class="row g-4">
-        <div class="col-12">
-            <h2 class="mb-4 fw-bold">Explore more</h2>
-            <div class="row g-3">
-                <div class="col-md-4 col-sm-6" data-aos="fade-up">
-                    <div class="explore-card">
-                        <img src="https://nistglobal.com/blog/wp-content/uploads/2025/09/why-you-should-conduct-fire-safety-training-at-work.jpg"
-                            class="card-img" alt="Workplace fire safety training">
-                        <div class="overlay">
-                            <h5>Fire Safety Training Update</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
-                    <div class="explore-card">
-                        <img src="https://greenwgroup.co.in/wp-content/uploads/2017/07/firesafety-1_39_11zon.jpg"
-                            class="card-img" alt="Fire safety certification">
-                        <div class="overlay">
-                            <h5>Certification Guidelines</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up">
-                    <div class="explore-card">
-                        <img src="/static/images/4131.jpg" class="card-img" alt="Lloyds Bureau in the media">
-                        <div class="overlay">
-                            <h5>LB Certifications in Media</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
-                    <div class="explore-card">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE6qqIwk1XADXX5CmSk9tytj01IGVp7zIBCXVC3JCshn8vFz2rXVtI-vdANiAVXeHWrAY&usqp=CAU"
-                            class="card-img" alt="Professional certification programs">
-                        <div class="overlay">
-                            <h5>Upcoming Certification Programs</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up">
-                    <div class="explore-card">
-                        <img src="/static/images/4131.jpg" class="card-img" alt="Certificate verification guidance">
-                        <div class="overlay">
-                            <h5>Certificate Verification Tips</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
-                    <div class="explore-card">
-                        <img src="/static/images/2148784052.jpg" class="card-img" alt="Safety professional at work">
-                        <div class="overlay">
-                            <h5>Client Success Stories</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<style>
-    .explore-card {
-        position: relative;
-        overflow: hidden;
-        border-radius: 14px;
-    }
-
-    .card-img {
-        width: 100%;
-        height: 260px;
-        object-fit: cover;
-        border-radius: 14px;
-        transition: transform 0.4s ease;
-    }
-
-    .explore-card:hover .card-img {
-        transform: scale(1.07);
-    }
-
-    .overlay {
-        position: absolute;
-        inset: 0;
-        padding: 22px;
-        padding-top: 120px;
-        color: #ffffff;
-        background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-end;
-        gap: 8px;
-    }
-
-    .overlay h5 {
-        margin: 0;
-        font-size: 1.15rem;
-        font-weight: 600;
-        transition: color 0.3s ease;
-    }
-
-    .explore-card:hover .overlay h5 {
-        color: #22c55e;
-    }
-
-    .learn-more {
-        font-size: 0.9rem;
-        font-weight: 500;
-        text-decoration: none;
-        color: rgba(255, 255, 255, 0.85);
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        transition: color 0.3s ease;
-    }
-
-    .learn-more:hover {
-        color: #22c55e !important;
-        text-decoration: none;
-    }
-
-    .arrow {
-        position: relative;
-        width: 18px;
-        height: 18px;
-        display: inline-block;
-    }
-
-    .arrow i {
-        position: absolute;
-        top: 0;
-        left: 0;
-        transition: opacity 0.3s ease, transform 0.3s ease;
-    }
-
-    .arrow-up {
-        opacity: 1;
-        transform: translate(0, 0);
-    }
-
-    .arrow-right {
-        opacity: 0;
-        transform: translateX(-4px);
-    }
-
-    .learn-more:hover .arrow-up {
-        opacity: 0;
-        transform: translate(4px, -4px);
-    }
-
-    .learn-more:hover .arrow-right {
-        opacity: 1;
-        transform: translateX(4px);
-    }
-
-    @media (max-width: 768px) {
-        .card-img {
-            height: 220px;
-        }
-
-        .overlay h5 {
-            font-size: 1.05rem;
-        }
-    }
-</style>
-
 <!-- CAREERS ("Be a part of our story" with hover effect) -->
 <div class="threecol-section">
     <div class="container-max">
@@ -1252,6 +1470,47 @@
     .careers-story-heading:hover {
         color: #22c55e !important;
         transform: translateX(4px) scale(1.03);
+    }
+
+    .threecol-section .card-text {
+        height: auto !important;
+        padding-bottom: 18px !important;
+    }
+
+    /* Style Explore, Learn More, and Check Status as solid buttons */
+    .threecol-section .cta-link,
+    .threecol-section .card-link {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background-color: #0A2E46 !important;
+        color: #ffffff !important;
+        font-weight: 600 !important;
+        font-size: 0.9rem !important;
+        padding: 10px 20px !important;
+        border-radius: 6px !important;
+        border: 1px solid #0A2E46 !important;
+        text-decoration: none !important;
+        box-shadow: 0 4px 12px rgba(10, 46, 70, 0.18);
+        margin-top: 8px;
+        transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease !important;
+    }
+
+    .threecol-section .cta-link:hover,
+    .threecol-section .cta-link:focus,
+    .threecol-section .card-link:hover,
+    .threecol-section .card-link:focus {
+        background-color: #22c55e !important;
+        border-color: #22c55e !important;
+        color: #ffffff !important;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(34, 197, 94, 0.32) !important;
+    }
+
+    .threecol-section .cta-link .arrow i,
+    .threecol-section .card-link .arrow i {
+        color: #ffffff !important;
     }
 </style>
 
@@ -1331,27 +1590,6 @@
         }, 2000);
     }
 </script>
-
-<!-- LATEST INSIGHT -->
-<section class="container py-4" data-aos="fade-up">
-    <article class="about-feature-story row g-4 align-items-center p-3 p-md-4">
-        <div class="col-md-4">
-            <img class="about-feature-story__image"
-                src="https://nistglobal.com/blog/wp-content/uploads/2025/09/why-you-should-conduct-fire-safety-training-at-work.jpg"
-                alt="Workplace fire safety training">
-        </div>
-        <div class="col-md-8">
-            <span class="eyebrow d-block" style="font-size: .8rem;">Latest insight</span>
-            <h2 class="h4 fw-bold">Building safer workplaces through fire safety training</h2>
-            <p class="text-muted">
-                Learn how practical training helps teams prepare for emergencies and support safer workplaces.
-            </p>
-            <a class="about-feature-story__link" href="/news-blogs">
-                Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-            </a>
-        </div>
-    </article>
-</section>
 
 <!-- SOCIAL MEDIA PRESENCE & ABOUT LLOYDS BUREAU -->
 <section class="about-social-presence py-5" id="social-presence">
@@ -1664,6 +1902,215 @@
     a:hover,
     a:focus {
         text-decoration: none !important;
+    }
+</style>
+
+<!-- EXPLORE MORE (BOTTOM OF PAGE ABOVE OUR CLIENTS — 10 CARDS) -->
+<section class="container py-5 about-spotlight" id="explore-more">
+    <div class="row g-4">
+        <div class="col-12">
+            <h2 class="mb-4 fw-bold">Explore more</h2>
+            <div class="row g-3">
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                    <div class="explore-card">
+                        <img src="https://nistglobal.com/blog/wp-content/uploads/2025/09/why-you-should-conduct-fire-safety-training-at-work.jpg"
+                            class="card-img" alt="Fire Safety Training Update">
+                        <div class="overlay">
+                            <h5>Fire Safety Training Update</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
+                    <div class="explore-card">
+                        <img src="https://greenwgroup.co.in/wp-content/uploads/2017/07/firesafety-1_39_11zon.jpg"
+                            class="card-img" alt="Certification Guidelines 2025">
+                        <div class="overlay">
+                            <h5>Certification Guidelines 2025</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="explore-card">
+                        <img src="/static/images/4131.jpg" class="card-img" alt="LB Certifications in Media">
+                        <div class="overlay">
+                            <h5>LB Certifications in Media</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                    <div class="explore-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE6qqIwk1XADXX5CmSk9tytj01IGVp7zIBCXVC3JCshn8vFz2rXVtI-vdANiAVXeHWrAY&usqp=CAU"
+                            class="card-img" alt="Upcoming Certification Programs">
+                        <div class="overlay">
+                            <h5>Upcoming Certification Programs</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
+                    <div class="explore-card">
+                        <img src="/static/images/4131.jpg" class="card-img" alt="Certificate Verification Tips">
+                        <div class="overlay">
+                            <h5>Certificate Verification Tips</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="explore-card">
+                        <img src="/static/images/lloyods-bureau-logo.png" class="card-img" alt="Our Journey So Far">
+                        <div class="overlay">
+                            <h5>Our Journey So Far</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                    <div class="explore-card">
+                        <img src="/static/images/9.webp" class="card-img" alt="Client Success Stories">
+                        <div class="overlay">
+                            <h5>Client Success Stories</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
+                    <div class="explore-card">
+                        <img src="https://greenwgroup.co.in/wp-content/uploads/2017/07/firesafety-1_39_11zon.jpg"
+                            class="card-img" alt="Industry Updates">
+                        <div class="overlay">
+                            <h5>Industry Updates</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="explore-card">
+                        <img src="/static/images/08_Online_Training_Services.png" class="card-img" alt="Online Services">
+                        <div class="overlay">
+                            <h5>Online Services</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                    <div class="explore-card">
+                        <img src="/static/images/2148784052.jpg" class="card-img" alt="New">
+                        <div class="overlay">
+                            <h5>New</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .explore-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 14px;
+    }
+
+    .card-img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        border-radius: 14px;
+        transition: transform 0.4s ease;
+    }
+
+    .explore-card:hover .card-img {
+        transform: scale(1.07);
+    }
+
+    .overlay {
+        position: absolute;
+        inset: 0;
+        padding: 22px;
+        padding-top: 120px;
+        color: #ffffff;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        gap: 8px;
+    }
+
+    .overlay h5 {
+        margin: 0;
+        font-size: 1.15rem;
+        font-weight: 600;
+        transition: color 0.3s ease;
+    }
+
+    .explore-card:hover .overlay h5 {
+        color: #22c55e;
+    }
+
+    .learn-more {
+        font-size: 0.9rem;
+        font-weight: 500;
+        text-decoration: none;
+        color: rgba(255, 255, 255, 0.85);
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        transition: color 0.3s ease;
+    }
+
+    .learn-more:hover {
+        color: #22c55e !important;
+        text-decoration: none;
+    }
+
+    .arrow {
+        position: relative;
+        width: 18px;
+        height: 18px;
+        display: inline-block;
+    }
+
+    .arrow i {
+        position: absolute;
+        top: 0;
+        left: 0;
+        transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .arrow-up {
+        opacity: 1;
+        transform: translate(0, 0);
+    }
+
+    .arrow-right {
+        opacity: 0;
+        transform: translateX(-4px);
+    }
+
+    .learn-more:hover .arrow-up {
+        opacity: 0;
+        transform: translate(4px, -4px);
+    }
+
+    .learn-more:hover .arrow-right {
+        opacity: 1;
+        transform: translateX(4px);
+    }
+
+    @media (max-width: 768px) {
+        .card-img {
+            height: 220px;
+        }
+
+        .overlay h5 {
+            font-size: 1.05rem;
+        }
     }
 </style>
 

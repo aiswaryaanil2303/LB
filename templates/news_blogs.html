@@ -28,8 +28,6 @@
                         <li class="breadcrumb-item active text-white" aria-current="page">News & Blogs</li>
                     </ol>
                 </nav>
-
-
             </div>
         </div>
     </div>
@@ -163,6 +161,19 @@
                 </div>
             </div>
 
+            <!-- 10th Card: New -->
+            <div class="col-md-4 filter-item blog news">
+                <div class="card shadow-sm border-0 h-100 rounded-4 blog-card">
+                    <img src="/static/images/2148784052.jpg" class="card-img-top rounded-4"
+                        alt="New" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">New</h5>
+                        <p class="card-text text-muted">Explore the latest announcements, technical insights, and
+                            upcoming initiatives from Lloyds Bureau.</p>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </div>
 </section>
@@ -175,7 +186,6 @@
 
     .blog-card:hover {
         background-color: #6cff40c3;
-        /* light green hover effect */
         transform: translateY(-5px);
         box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
     }
@@ -200,7 +210,6 @@
 
         buttons.forEach(btn => {
             btn.addEventListener("click", function () {
-                // Remove active class from all buttons
                 buttons.forEach(b => b.classList.remove("active"));
                 this.classList.add("active");
 
