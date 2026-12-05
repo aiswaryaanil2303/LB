@@ -158,7 +158,7 @@
 </section>
 
 <style>
-    /* Hover effect on "Who we are" heading */
+    /* Trigger "Who we are" hover effect when pointing anywhere in the Who we are section/space */
     section.about-section .text-content .who-we-are-heading {
         display: inline-block;
         cursor: pointer;
@@ -166,7 +166,7 @@
         transition: color 0.25s ease, transform 0.25s ease;
     }
 
-    section.about-section .text-content .who-we-are-heading:hover {
+    section.about-section:hover .text-content .who-we-are-heading {
         color: #22c55e !important;
         transform: translateX(4px) scale(1.03);
     }
@@ -848,6 +848,34 @@
         color: #64748b;
         margin-bottom: 0;
     }
+
+    /* Trigger "What we do" heading hover effect anywhere inside the What we do section */
+    section.what-we-do-section > h2 {
+        display: inline-block;
+        cursor: pointer;
+        transform-origin: left center;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    section.what-we-do-section:hover > h2 {
+        color: #22c55e !important;
+        transform: translateX(4px) scale(1.03);
+    }
+
+    /* What We Do Left Menu Arrows: Dark Navy Blue (#0A2E46) when unselected, Green (#22c55e) when selected */
+    .what-we-do-body-row .left-menu .list-group-item .menu-icon {
+        color: #0A2E46 !important;
+        transition: color 0.25s ease, transform 0.25s ease !important;
+    }
+
+    .what-we-do-body-row .left-menu .list-group-item.active-tab .menu-icon,
+    .what-we-do-body-row .left-menu .list-group-item .menu-icon.rotate-right {
+        color: #22c55e !important;
+    }
+
+    .what-we-do-body-row .left-menu .list-group-item:hover .menu-icon {
+        color: #22c55e !important;
+    }
 </style>
 
 <script>
@@ -1439,9 +1467,8 @@
             <!-- IMAGE CARD 2 -->
             <div>
                 <div class="image-card" data-aos="zoom-in" data-aos-delay="200">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlUIcOcSR9Zafj3ixp2T4qZueiuE0o9Cu9WA&s"
+                    <img src="/static/images/Gemini_Generated_Image_a6oqw3a6oqw3a6oq.png"
                         alt="Application status">
-
                     <div class="card-text">
                         <h2>Application <br> status</h2>
                         <a href="/careers" class="card-link">
@@ -1458,7 +1485,6 @@
         </div>
     </div>
 </div>
-
 <style>
     .careers-story-heading {
         display: inline-block;
@@ -1472,45 +1498,79 @@
         transform: translateX(4px) scale(1.03);
     }
 
-    .threecol-section .card-text {
+    div.threecol-section .card-text {
         height: auto !important;
         padding-bottom: 18px !important;
     }
 
-    /* Style Explore, Learn More, and Check Status as solid buttons */
-    .threecol-section .cta-link,
-    .threecol-section .card-link {
+    div.threecol-section a.cta-link,
+    div.threecol-section a.card-link {
         display: inline-flex !important;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
+        align-items: center !important;
+        gap: 8px !important;
+        white-space: nowrap !important;
+        flex-shrink: 0 !important;
+        position: relative !important;
+        margin: 10px 0 0 0 !important;
         background-color: #0A2E46 !important;
         color: #ffffff !important;
         font-weight: 600 !important;
-        font-size: 0.9rem !important;
-        padding: 10px 20px !important;
+        font-size: 0.95rem !important;
+        padding: 11px 22px !important;
         border-radius: 6px !important;
         border: 1px solid #0A2E46 !important;
+        box-shadow: 0 4px 12px rgba(10, 46, 70, 0.16) !important;
         text-decoration: none !important;
-        box-shadow: 0 4px 12px rgba(10, 46, 70, 0.18);
-        margin-top: 8px;
         transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease !important;
     }
 
-    .threecol-section .cta-link:hover,
-    .threecol-section .cta-link:focus,
-    .threecol-section .card-link:hover,
-    .threecol-section .card-link:focus {
+    div.threecol-section a.cta-link:hover,
+    div.threecol-section a.cta-link:focus,
+    div.threecol-section a.card-link:hover,
+    div.threecol-section a.card-link:focus {
         background-color: #22c55e !important;
         border-color: #22c55e !important;
         color: #ffffff !important;
-        transform: translateY(-2px);
-        box-shadow: 0 6px 16px rgba(34, 197, 94, 0.32) !important;
+        transform: translateY(-3px) !important;
+        box-shadow: 0 8px 18px rgba(34, 197, 94, 0.32) !important;
     }
 
-    .threecol-section .cta-link .arrow i,
-    .threecol-section .card-link .arrow i {
+    div.threecol-section a.cta-link .arrow,
+    div.threecol-section a.card-link .arrow {
+        position: relative !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+    div.threecol-section a.cta-link .arrow i,
+    div.threecol-section a.card-link .arrow i {
+        display: inline-block !important;
+        position: static !important;
+        opacity: 1 !important;
         color: #ffffff !important;
+        transform-origin: center center !important;
+    }
+
+    div.threecol-section a.cta-link .arrow .arrow-right,
+    div.threecol-section a.card-link .arrow .arrow-right {
+        display: none !important;
+    }
+
+    @keyframes careersArrowSpin360 {
+        0% {
+            transform: rotate(0deg);
+        }
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+
+    div.threecol-section a.cta-link:hover .arrow i,
+    div.threecol-section a.card-link:hover .arrow i {
+        animation: careersArrowSpin360 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards !important;
     }
 </style>
 
@@ -1519,7 +1579,7 @@
     <div class="row align-items-center">
 
         <!-- LEFT COLUMN -->
-        <div class="col-md-6 text-center">
+        <div class="col-md-5 text-center">
             <h2 class="heading fw-bold mb-4">Our Strategic Partners</h2>
 
             <div class="logo-rotator mx-auto">
@@ -1529,13 +1589,13 @@
         </div>
 
         <!-- RIGHT COLUMN -->
-        <div class="col-md-6 mt-4 mt-md-0">
-            <p class="mt-3 text-justify">
+        <div class="col-md-7 mt-4 mt-md-0">
+            <p class="mt-3 text-justify" style="font-size: 1.05rem; line-height: 1.85; max-width: 100%;">
                 <strong>Lloyds Bureau</strong><br>
                 Our esteemed global partners amplify our capabilities, allowing us
                 to deliver superior quality and advanced technologies. These alliances
                 enable us to tackle a broader range of projects with precision, driving
-                growth and expansion. Together, we set new standards in engineering
+                growth and expansion. Together,<br> we set new standards in engineering
                 support services for the energy industry.
             </p>
         </div>
@@ -1600,34 +1660,42 @@
                 Follow our updates, training highlights, and stories from across the Lloyds Bureau community.
             </p>
         </div>
-        <div class="row g-4 align-items-stretch">
-            <div class="col-lg-5" data-aos="fade-right">
-                <div class="about-social-card">
-                    <img class="about-social-card__image" src="/static/images/4131.jpg"
-                        alt="Lloyds Bureau team sharing industry knowledge">
-                </div>
-            </div>
-            <div class="col-lg-7" data-aos="fade-left">
-                <div class="about-social-card about-social-card__content">
-                    <div class="about-social-profile">
-                        <img src="/static/images/logo.png" alt="Lloyds Bureau">
-                        <div>
-                            <h3 class="h5 fw-bold mb-1">Lloyds Bureau</h3>
-                            <span class="text-muted small">Company updates and messages</span>
-                        </div>
-                    </div>
-                    <h4 class="h5 fw-bold">Stay connected with our team</h4>
-                    <p class="text-muted">
-                        Visit our LinkedIn page for company news, professional updates, and ways to connect with us.
-                    </p>
-                    <a class="about-social-link" href="https://www.linkedin.com/company/lloyds-bureau/"
-                        target="_blank" rel="noopener noreferrer">
-                        Follow Lloyds Bureau on LinkedIn
-                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-                    </a>
-                </div>
-            </div>
+
+        <!-- TEAM BANNER (full width, on top) -->
+        <div class="about-social-card about-social-banner mb-4" data-aos="fade-up">
+            <img src="/static/images/image.png" alt="The Lloyds Bureau team">
         </div>
+
+        <div class="row g-4 align-items-start">
+
+            <!-- LEFT: text + LinkedIn link -->
+            <div class="col-lg-5" data-aos="fade-right">
+                <div class="about-social-profile">
+                    <img src="/static/images/logo.png" alt="Lloyds Bureau">
+                    <div>
+                        <h3 class="h5 fw-bold mb-1">Lloyds Bureau</h3>
+                        <span class="text-muted small">Company updates and messages</span>
+                    </div>
+                </div>
+                <h4 class="h5 fw-bold">Stay connected with our team</h4>
+                <p class="text-muted">
+                    Visit our LinkedIn page for company news, professional updates, and ways to connect with us.
+                </p>
+                <a class="about-social-link" href="https://www.linkedin.com/company/lloyds-bureau/"
+                    target="_blank" rel="noopener noreferrer">
+                    Follow Lloyds Bureau on LinkedIn
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <!-- RIGHT: LinkedIn posts appear here -->
+<div class="col-lg-7" data-aos="fade-left">
+    <div class="linkedin-posts-box" id="linkedin-posts">
+        <div class="sk-ww-linkedin-page-post" data-embed-id="25733906"></div>
+        <script src="https://widgets.sociablekit.com/linkedin-page-posts/widget.js" defer></script>
+    </div>
+</div>
+
         <div class="about-brand-card mt-4" data-aos="fade-up">
             <img src="/static/images/lloyds-bureau-horizontal-logo-color-2-rgb-1900px-w-72ppi.png"
                 alt="Lloyds Bureau">
@@ -1667,9 +1735,319 @@
         transform: translateY(-2px);
         box-shadow: 0 8px 18px rgba(34, 197, 94, 0.3);
     }
+
+    /* Social section: team banner + LinkedIn posts box */
+    .about-social-banner {
+        overflow: hidden;
+        padding: 0;
+    }
+
+    .about-social-banner img {
+        display: block;
+        width: 100%;
+        max-height: 380px;
+        object-fit: cover;
+        object-position: top center;
+    }
+
+    .linkedin-posts-box {
+        min-height: 320px;
+        max-height: 520px;
+        overflow-y: auto;
+        background: #fff;
+        border: 1px solid #e3e8ee;
+        border-radius: 12px;
+        padding: 16px;
+    }
+
+    .linkedin-posts-placeholder {
+        color: #6c757d;
+        text-align: center;
+        padding: 120px 16px;
+        font-size: 0.95rem;
+    }
+
+    @media (max-width: 991px) {
+        .linkedin-posts-box {
+            max-height: 480px;
+        }
+    }
 </style>
 
-<!-- OUR HUBS -->
+<!-- 1. OUR CLIENTS -->
+<section class="py-5">
+    <h2 class="text-center mb-4">Our Clients</h2>
+
+    <div class="client-slider">
+        <div class="client-track">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+            <img src="/static/icons/3dlogo.png" alt="client logo">
+        </div>
+    </div>
+</section>
+
+<style>
+    .client-slider {
+        overflow: hidden;
+        width: 100%;
+        position: relative;
+    }
+
+    .client-track {
+        display: flex;
+        width: calc(200px * 14);
+        animation: scroll-left 25s linear infinite;
+    }
+
+    .client-track img {
+        width: 180px;
+        height: auto;
+        margin: 0 30px;
+        transition: 0.3s ease;
+    }
+
+    .client-track img:hover {
+        filter: grayscale(0%);
+        opacity: 1;
+        transform: scale(1.05);
+    }
+
+    @keyframes scroll-left {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+
+    @media (max-width: 768px) {
+        .client-track img {
+            width: 120px;
+            margin: 0 15px;
+        }
+    }
+</style>
+
+<!-- 2. EXPLORE MORE (10 CARDS) -->
+<section class="container py-5 about-spotlight" id="explore-more">
+    <div class="row g-4">
+        <div class="col-12">
+            <h2 class="mb-4 fw-bold">Explore more</h2>
+            <div class="row g-3">
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                    <div class="explore-card">
+                        <img src="https://nistglobal.com/blog/wp-content/uploads/2025/09/why-you-should-conduct-fire-safety-training-at-work.jpg"
+                            class="card-img" alt="Fire Safety Training Update">
+                        <div class="overlay">
+                            <h5>Fire Safety Training Update</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
+                    <div class="explore-card">
+                        <img src="https://greenwgroup.co.in/wp-content/uploads/2017/07/firesafety-1_39_11zon.jpg"
+                            class="card-img" alt="Certification Guidelines 2025">
+                        <div class="overlay">
+                            <h5>Certification Guidelines 2025</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="explore-card">
+                        <img src="/static/images/4131.jpg" class="card-img" alt="LB Certifications in Media">
+                        <div class="overlay">
+                            <h5>LB Certifications in Media</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                    <div class="explore-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE6qqIwk1XADXX5CmSk9tytj01IGVp7zIBCXVC3JCshn8vFz2rXVtI-vdANiAVXeHWrAY&usqp=CAU"
+                            class="card-img" alt="Upcoming Certification Programs">
+                        <div class="overlay">
+                            <h5>Upcoming Certification Programs</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
+                    <div class="explore-card">
+                        <img src="/static/images/4131.jpg" class="card-img" alt="Certificate Verification Tips">
+                        <div class="overlay">
+                            <h5>Certificate Verification Tips</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="explore-card">
+                        <img src="/static/images/lloyods-bureau-logo.png" class="card-img" alt="Our Journey So Far">
+                        <div class="overlay">
+                            <h5>Our Journey So Far</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                    <div class="explore-card">
+                        <img src="/static/images/9.webp" class="card-img" alt="Client Success Stories">
+                        <div class="overlay">
+                            <h5>Client Success Stories</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
+                    <div class="explore-card">
+                        <img src="https://greenwgroup.co.in/wp-content/uploads/2017/07/firesafety-1_39_11zon.jpg"
+                            class="card-img" alt="Industry Updates">
+                        <div class="overlay">
+                            <h5>Industry Updates</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="explore-card">
+                        <img src="/static/images/08_Online_Training_Services.png" class="card-img" alt="Online Services">
+                        <div class="overlay">
+                            <h5>Online Services</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                    <div class="explore-card">
+                        <img src="/static/images/2148784052.jpg" class="card-img" alt="New">
+                        <div class="overlay">
+                            <h5>New</h5>
+                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .explore-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 14px;
+    }
+
+    .card-img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        border-radius: 14px;
+        transition: transform 0.4s ease;
+    }
+
+    .explore-card:hover .card-img {
+        transform: scale(1.07);
+    }
+
+    .overlay {
+        position: absolute;
+        inset: 0;
+        padding: 22px;
+        padding-top: 120px;
+        color: #ffffff;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        gap: 8px;
+    }
+
+    .overlay h5 {
+        margin: 0;
+        font-size: 1.15rem;
+        font-weight: 600;
+        transition: color 0.3s ease;
+    }
+
+    .explore-card:hover .overlay h5 {
+        color: #22c55e;
+    }
+
+    .learn-more {
+        font-size: 0.9rem;
+        font-weight: 500;
+        text-decoration: none;
+        color: rgba(255, 255, 255, 0.85);
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        transition: color 0.3s ease;
+    }
+
+    .learn-more:hover {
+        color: #22c55e !important;
+        text-decoration: none;
+    }
+
+    .arrow {
+        position: relative;
+        width: 18px;
+        height: 18px;
+        display: inline-block;
+    }
+
+    .arrow i {
+        position: absolute;
+        top: 0;
+        left: 0;
+        transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .arrow-up {
+        opacity: 1;
+        transform: translate(0, 0);
+    }
+
+    .arrow-right {
+        opacity: 0;
+        transform: translateX(-4px);
+    }
+
+    .learn-more:hover .arrow-up {
+        opacity: 0;
+        transform: translate(4px, -4px);
+    }
+
+    .learn-more:hover .arrow-right {
+        opacity: 1;
+        transform: translateX(4px);
+    }
+
+    @media (max-width: 768px) {
+        .card-img {
+            height: 220px;
+        }
+
+        .overlay h5 {
+            font-size: 1.05rem;
+        }
+    }
+</style>
+
+<!-- 3. OUR HUBS -->
 <section class="container py-5" id="our-hubs">
     <h2 class="mb-4" data-aos="fade-down">Our hubs</h2>
 
@@ -1902,279 +2280,6 @@
     a:hover,
     a:focus {
         text-decoration: none !important;
-    }
-</style>
-
-<!-- EXPLORE MORE (BOTTOM OF PAGE ABOVE OUR CLIENTS — 10 CARDS) -->
-<section class="container py-5 about-spotlight" id="explore-more">
-    <div class="row g-4">
-        <div class="col-12">
-            <h2 class="mb-4 fw-bold">Explore more</h2>
-            <div class="row g-3">
-                <div class="col-md-4 col-sm-6" data-aos="fade-up">
-                    <div class="explore-card">
-                        <img src="https://nistglobal.com/blog/wp-content/uploads/2025/09/why-you-should-conduct-fire-safety-training-at-work.jpg"
-                            class="card-img" alt="Fire Safety Training Update">
-                        <div class="overlay">
-                            <h5>Fire Safety Training Update</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
-                    <div class="explore-card">
-                        <img src="https://greenwgroup.co.in/wp-content/uploads/2017/07/firesafety-1_39_11zon.jpg"
-                            class="card-img" alt="Certification Guidelines 2025">
-                        <div class="overlay">
-                            <h5>Certification Guidelines 2025</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="150">
-                    <div class="explore-card">
-                        <img src="/static/images/4131.jpg" class="card-img" alt="LB Certifications in Media">
-                        <div class="overlay">
-                            <h5>LB Certifications in Media</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up">
-                    <div class="explore-card">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE6qqIwk1XADXX5CmSk9tytj01IGVp7zIBCXVC3JCshn8vFz2rXVtI-vdANiAVXeHWrAY&usqp=CAU"
-                            class="card-img" alt="Upcoming Certification Programs">
-                        <div class="overlay">
-                            <h5>Upcoming Certification Programs</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
-                    <div class="explore-card">
-                        <img src="/static/images/4131.jpg" class="card-img" alt="Certificate Verification Tips">
-                        <div class="overlay">
-                            <h5>Certificate Verification Tips</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="150">
-                    <div class="explore-card">
-                        <img src="/static/images/lloyods-bureau-logo.png" class="card-img" alt="Our Journey So Far">
-                        <div class="overlay">
-                            <h5>Our Journey So Far</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up">
-                    <div class="explore-card">
-                        <img src="/static/images/9.webp" class="card-img" alt="Client Success Stories">
-                        <div class="overlay">
-                            <h5>Client Success Stories</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="75">
-                    <div class="explore-card">
-                        <img src="https://greenwgroup.co.in/wp-content/uploads/2017/07/firesafety-1_39_11zon.jpg"
-                            class="card-img" alt="Industry Updates">
-                        <div class="overlay">
-                            <h5>Industry Updates</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="150">
-                    <div class="explore-card">
-                        <img src="/static/images/08_Online_Training_Services.png" class="card-img" alt="Online Services">
-                        <div class="overlay">
-                            <h5>Online Services</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up">
-                    <div class="explore-card">
-                        <img src="/static/images/2148784052.jpg" class="card-img" alt="New">
-                        <div class="overlay">
-                            <h5>New</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<style>
-    .explore-card {
-        position: relative;
-        overflow: hidden;
-        border-radius: 14px;
-    }
-
-    .card-img {
-        width: 100%;
-        height: 260px;
-        object-fit: cover;
-        border-radius: 14px;
-        transition: transform 0.4s ease;
-    }
-
-    .explore-card:hover .card-img {
-        transform: scale(1.07);
-    }
-
-    .overlay {
-        position: absolute;
-        inset: 0;
-        padding: 22px;
-        padding-top: 120px;
-        color: #ffffff;
-        background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-end;
-        gap: 8px;
-    }
-
-    .overlay h5 {
-        margin: 0;
-        font-size: 1.15rem;
-        font-weight: 600;
-        transition: color 0.3s ease;
-    }
-
-    .explore-card:hover .overlay h5 {
-        color: #22c55e;
-    }
-
-    .learn-more {
-        font-size: 0.9rem;
-        font-weight: 500;
-        text-decoration: none;
-        color: rgba(255, 255, 255, 0.85);
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        transition: color 0.3s ease;
-    }
-
-    .learn-more:hover {
-        color: #22c55e !important;
-        text-decoration: none;
-    }
-
-    .arrow {
-        position: relative;
-        width: 18px;
-        height: 18px;
-        display: inline-block;
-    }
-
-    .arrow i {
-        position: absolute;
-        top: 0;
-        left: 0;
-        transition: opacity 0.3s ease, transform 0.3s ease;
-    }
-
-    .arrow-up {
-        opacity: 1;
-        transform: translate(0, 0);
-    }
-
-    .arrow-right {
-        opacity: 0;
-        transform: translateX(-4px);
-    }
-
-    .learn-more:hover .arrow-up {
-        opacity: 0;
-        transform: translate(4px, -4px);
-    }
-
-    .learn-more:hover .arrow-right {
-        opacity: 1;
-        transform: translateX(4px);
-    }
-
-    @media (max-width: 768px) {
-        .card-img {
-            height: 220px;
-        }
-
-        .overlay h5 {
-            font-size: 1.05rem;
-        }
-    }
-</style>
-
-<!-- OUR CLIENTS -->
-<section class="py-5">
-    <h2 class="text-center mb-4">Our Clients</h2>
-
-    <div class="client-slider">
-        <div class="client-track">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-            <img src="/static/icons/3dlogo.png" alt="client logo">
-        </div>
-    </div>
-</section>
-
-<style>
-    .client-slider {
-        overflow: hidden;
-        width: 100%;
-        position: relative;
-    }
-
-    .client-track {
-        display: flex;
-        width: calc(200px * 14);
-        animation: scroll-left 25s linear infinite;
-    }
-
-    .client-track img {
-        width: 180px;
-        height: auto;
-        margin: 0 30px;
-        transition: 0.3s ease;
-    }
-
-    .client-track img:hover {
-        filter: grayscale(0%);
-        opacity: 1;
-        transform: scale(1.05);
-    }
-
-    @keyframes scroll-left {
-        0% { transform: translateX(0); }
-        100% { transform: translateX(-50%); }
-    }
-
-    @media (max-width: 768px) {
-        .client-track img {
-            width: 120px;
-            margin: 0 15px;
-        }
     }
 </style>
 

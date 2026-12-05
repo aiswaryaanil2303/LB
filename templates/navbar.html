@@ -76,7 +76,7 @@
               href="/about-us">About Us</a>
           </li>
 
-          <!-- SERVICES HORIZONTAL MEGA DROPDOWN (10 Items + Transparent Mirror Glass Effect) -->
+          <!-- SERVICES HORIZONTAL MEGA DROPDOWN -->
           <li class="nav-item lb-dd lb-mega-parent">
             <a class="nav-link styled-link lb-dd-trigger {% if request.path == '/services' %}active-link{% endif %}"
               href="/services">
@@ -136,7 +136,7 @@
             </div>
           </li>
 
-          <!-- Training Dropdown (Includes Onboard Training) -->
+          <!-- Training Dropdown -->
           <li class="nav-item lb-dd">
             <a class="nav-link styled-link lb-dd-trigger {% if request.path == '/training-courses' %}active-link{% endif %}"
               href="/training-courses">
@@ -227,7 +227,7 @@
       <!-- RIGHT-SIDE ACTIONS (Desktop) -->
       <div class="d-none d-lg-flex align-items-center right-actions-group">
 
-        <!-- Profile Icon + Label (Animated) -->
+        <!-- Profile Icon + Label -->
         <a class="profile-action text-decoration-none text-center" href="#download-section">
           <svg class="profile-svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -238,7 +238,7 @@
           <span class="profile-label">Profile</span>
         </a>
 
-        <!-- Customer Hub Dropdown (No outer border/box) -->
+        <!-- Customer Hub Dropdown -->
         <div class="lb-dd" id="customerHubBox">
           <button type="button" class="customer-hub-btn lb-dd-trigger d-flex align-items-center gap-2">
             <i class="fa-solid fa-users hub-icon"></i>
@@ -275,15 +275,18 @@
           <span class="who-running-word" id="whoWeServeRunningWord">Who We Serve</span>
         </a>
         <span class="who-divider d-none d-sm-inline">|</span>
-        <a href="/partner-profile#individuals" data-who-segment="individuals" data-target-pane="#home-tab-pane" class="who-link who-segment-link is-selected-green d-flex align-items-center gap-2">
+        <a href="/individuals" data-who-segment="individuals"
+          class="who-link who-segment-link {% if request.path == '/individuals' %}is-selected-green{% endif %} d-flex align-items-center gap-2">
           <i class="fa-regular fa-user"></i>
           <span>Individuals</span>
         </a>
-        <a href="/partner-profile#forBusinesses" data-who-segment="businesses" data-target-pane="#profile-tab-pane" class="who-link who-segment-link d-flex align-items-center gap-2">
+        <a href="/businesses" data-who-segment="businesses"
+          class="who-link who-segment-link {% if request.path == '/businesses' %}is-selected-green{% endif %} d-flex align-items-center gap-2">
           <i class="fa-regular fa-building"></i>
           <span>Businesses</span>
         </a>
-        <a href="/partner-profile#forGovernments" data-who-segment="governments" data-target-pane="#contact-tab-pane" class="who-link who-segment-link d-flex align-items-center gap-2">
+        <a href="/governments" data-who-segment="governments"
+          class="who-link who-segment-link {% if request.path == '/governments' %}is-selected-green{% endif %} d-flex align-items-center gap-2">
           <i class="fa-solid fa-landmark"></i>
           <span>Governments</span>
         </a>
@@ -304,7 +307,6 @@
 
 </div>
 
-<!-- CONFLICT-FREE DROPDOWN, WHO-WE-SERVE RUNNING WORD HIGHLIGHT & SEGMENT SELECTION SCRIPT -->
 <script>
   (function () {
     const dropdowns = document.querySelectorAll('#lbFixedHeader .lb-dd');
@@ -362,54 +364,35 @@
     }
 
     function syncSegmentFromState() {
-      const hash = window.location.hash.toLowerCase();
-      if (hash.includes('business')) {
-        setActiveSegment('businesses');
-        return;
-      }
-      if (hash.includes('government')) {
-        setActiveSegment('governments');
-        return;
-      }
-
-      const bizPane = document.getElementById('profile-tab-pane');
-      const govPane = document.getElementById('contact-tab-pane');
-      if (bizPane && bizPane.classList.contains('active')) {
-        setActiveSegment('businesses');
-      } else if (govPane && govPane.classList.contains('active')) {
-        setActiveSegment('governments');
-      } else {
+      const path = window.location.pathname.toLowerCase();
+      if (path.includes('/individuals')) {
         setActiveSegment('individuals');
+        return;
       }
+      if (path.includes('/businesses')) {
+        setActiveSegment('businesses');
+        return;
+      }
+      if (path.includes('/governments')) {
+        setActiveSegment('governments');
+        return;
+      }
+      setActiveSegment('');
     }
 
     segmentLinks.forEach(function (link) {
-      link.addEventListener('click', function (e) {
+      link.addEventListener('click', function () {
         const seg = link.getAttribute('data-who-segment');
-        const targetPaneSelector = link.getAttribute('data-target-pane');
-        const targetPane = targetPaneSelector ? document.querySelector(targetPaneSelector) : null;
-
         setActiveSegment(seg);
-
-        if (targetPane && document.getElementById('myTabContent')) {
-          e.preventDefault();
-          document.querySelectorAll('#myTabContent > .tab-pane').forEach(function (pane) {
-            pane.classList.remove('show', 'active');
-          });
-          targetPane.classList.add('show', 'active');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
       });
     });
 
-    window.addEventListener('hashchange', syncSegmentFromState);
     document.addEventListener('DOMContentLoaded', syncSegmentFromState);
     syncSegmentFromState();
 
     function closeAll(except) {
       dropdowns.forEach(function (d) {
         if (d !== except) d.classList.remove('lb-open');
-      
       });
     }
 
@@ -477,7 +460,6 @@
 
 <style>
   html, body { overflow-x: clip !important; }
-
   body, #lbFixedHeader { font-family: 'Manrope', sans-serif; }
 
   #lbFixedHeader i.fa-solid, #lbFixedHeader i.fas {
@@ -511,7 +493,6 @@
     z-index: 9999 !important;
   }
 
-  /* 360-Deg Arrow Hover in Navbar */
   #lbFixedHeader .lb-arrow-btn i.fa-arrow-right {
     display: inline-block;
     transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
@@ -520,7 +501,6 @@
     transform: rotate(360deg) !important;
   }
 
-  /* Top Bar */
   .top-bar-wrapper { background-color: #E5ECF1; border-bottom: 1px solid #D3DFE8; font-size: 13px; color: #0A2E46; }
   .top-bar-link { color: #0A2E46 !important; text-decoration: none; font-weight: 500; }
   .top-bar-link:hover { color: #4EB838 !important; }
@@ -528,7 +508,6 @@
   .text-navy { color: #0A2E46; }
   .top-country-select { font-size: 13px; color: #0A2E46; width: auto !important; padding: 0 24px 0 4px !important; background-position: right 4px center !important; cursor: pointer; box-shadow: none !important; }
 
-  /* Main Navbar */
   .main-navbar { min-height: 86px; padding-top: 12px !important; padding-bottom: 12px !important; border-bottom: 1px solid #E5ECF1; position: relative; z-index: 1050 !important; }
   .custom-navbar-brand { display: flex !important; align-items: center !important; margin: 0 !important; padding: 0 !important; position: static !important; transform: none !important; height: auto !important; flex-shrink: 0; }
   .custom-logo { height: 54px !important; width: auto !important; max-height: none !important; object-fit: contain; display: block !important; position: static !important; margin: 0 !important; padding: 0 !important; transform: none !important; }
@@ -539,7 +518,6 @@
   .main-navbar .active-link { color: #4EB838 !important; font-weight: 700 !important; }
   .main-navbar .active-link::after { content: ""; position: absolute; left: 2px; right: 2px; bottom: -1px; height: 3px; background-color: #6AD053; border-radius: 2px; }
 
-  /* Right Actions & Profile Animation */
   .right-actions-group { gap: 22px; flex-shrink: 0; }
   .profile-action { display: flex; flex-direction: column; align-items: center; color: #0A2E46 !important; line-height: 1.2; padding: 0 6px; transition: color 0.25s ease, transform 0.25s ease; }
   .profile-svg { margin-bottom: 2px; transition: transform 0.3s ease; animation: lbProfileFloat 2.6s ease-in-out infinite; }
@@ -552,7 +530,6 @@
     50% { transform: translateY(-2.5px) scale(1.05); }
   }
 
-  /* Customer Hub Button */
   .customer-hub-btn {
     background-color: #EDF4F8;
     border: none !important;
@@ -569,14 +546,12 @@
   }
   .customer-hub-btn:hover { background-color: #E0EDF5; transform: translateY(-1px); }
 
-  /* Conflict-Free Dropdown Engine */
   .lb-dd { position: relative; }
   .lb-mega-parent { position: static !important; }
   .lb-dd-panel { display: none !important; position: absolute; top: 100%; left: 0; z-index: 999999 !important; border-radius: 14px; overflow: hidden; }
   .lb-dd.lb-open > .lb-dd-panel { display: block !important; }
   @media (min-width: 992px) { .lb-dd:hover > .lb-dd-panel { display: block !important; } }
 
-  /* Mirror-Glass Dropdowns */
   .lb-mirror-surface, .lb-mega-mirror {
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.46) 0%, rgba(229, 236, 241, 0.30) 48%, rgba(255, 255, 255, 0.50) 100%);
     backdrop-filter: blur(16px) saturate(180%);
@@ -608,7 +583,6 @@
   .lb-panel-item:hover::after, .lb-mega-card:hover::after { left: 130%; }
   .lb-panel-item:hover { background: linear-gradient(145deg, #0A2E46, #3B5B71); color: #FFFFFF !important; border-color: rgba(106, 208, 83, 0.7); transform: translateY(-1px); box-shadow: 0 8px 18px rgba(10, 46, 70, 0.2); }
 
-  /* Horizontal Services Mega-Menu */
   .lb-mega-mirror { left: 50%; transform: translateX(-50%); width: min(1160px, 94vw); padding: 22px 26px 26px; border-radius: 16px; }
   .lb-mega-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid rgba(10, 46, 70, 0.14); position: relative; z-index: 1; }
   .lb-mega-badge { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0A2E46; }
@@ -628,11 +602,9 @@
   .lb-mega-card:hover .lb-card-dot { background-color: #6AD053; transform: scale(1.25); }
   .lb-mega-new { border-style: dashed; border-color: rgba(106, 208, 83, 0.7); }
 
-  /* Get a Quote Button */
   .quote-btn { background-color: #5EC84A !important; color: #FFFFFF !important; font-weight: 700; font-size: 14.5px; padding: 11px 22px; border-radius: 10px; border: none; white-space: nowrap; transition: background-color 0.25s ease, transform 0.25s ease; }
   .quote-btn:hover { background-color: #49B236 !important; color: #FFFFFF !important; transform: translateY(-1px); }
 
-  /* Who We Serve Bar */
   .who-we-serve-bar { background-color: #EDF4F8; border-bottom: 1px solid #D8E4EC; font-size: 14px; min-height: 44px; padding-top: 7px; padding-bottom: 7px; position: relative; z-index: 10 !important; }
   .who-links-group { gap: 32px; }
   .who-title-btn {
@@ -660,7 +632,6 @@
     font-weight: 700;
   }
 
-  /* Search Box */
   .who-search-wrap { position: relative; display: flex; align-items: center; width: 225px; }
   .who-search-input { width: 100%; height: 32px !important; min-height: 32px !important; border-radius: 6px; border: 1px solid #C9D7E2; font-size: 13px; padding: 3px 34px 3px 10px !important; background-color: #FFFFFF; color: #0A2E46; }
   .who-search-input:focus { border-color: #4EB838; box-shadow: 0 0 0 2px rgba(78, 184, 56, 0.18); }
@@ -668,7 +639,6 @@
   .who-search-btn:hover { color: #4EB838; }
   .mobile-util-link { color: #0A2E46 !important; font-size: 13px; font-weight: 600; text-decoration: none; transition: color 0.25s ease; }
 
-  /* Laptop / Medium Desktop Scaling Adjustment (992px - 1399px) */
   @media (min-width: 992px) and (max-width: 1399px) {
     .nav-inner-container { padding-left: 24px; padding-right: 24px; }
     .custom-logo { height: 46px !important; }
@@ -688,7 +658,6 @@
     .lb-dd-panel, .lb-mega-mirror { position: static !important; transform: none !important; width: 100% !important; margin-top: 6px; margin-bottom: 8px; padding: 12px; }
     .lb-mega-grid { grid-template-columns: 1fr; gap: 8px; }
 
-    /* Balanced Mobile Who We Serve Bar */
     .who-links-group {
       width: 100%;
       display: grid !important;
@@ -705,7 +674,6 @@
     .who-divider { display: none !important; }
     .who-search-form, .who-search-wrap, .who-search-input { width: 100%; }
 
-    /* Mobile Profile Floating & Hover/Tap Animation */
     .mobile-profile-action .mobile-profile-icon {
       display: inline-block;
       transition: transform 0.3s ease, color 0.25s ease;

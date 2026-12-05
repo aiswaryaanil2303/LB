@@ -105,6 +105,18 @@ def faq():
     return render_template("faq.html", country=g.selected_country, phone=g.phone, mail=g.mail)
 
 
+@app.route('/individuals')
+def individuals():
+    return render_template('individuals.html', country=g.selected_country, phone=g.phone, mail=g.mail)
+
+@app.route('/businesses')
+def businesses():
+    return render_template('businesses.html', country=g.selected_country, phone=g.phone, mail=g.mail)
+
+@app.route('/governments')
+def governments():
+    return render_template('governments.html', country=g.selected_country, phone=g.phone, mail=g.mail)
+
 @app.route('/feedback')
 def feedback():
     return render_template("feedback.html", country=g.selected_country, phone=g.phone, mail=g.mail)
