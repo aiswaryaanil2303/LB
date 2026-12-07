@@ -634,4 +634,82 @@
   })();
 </script>
 
+
+
+<style>
+  .lb-jump-strip .lb-jump-tile {
+    background-color: #f1f5f9 !important;
+    color: #0A2E46 !important;
+    border: none !important;
+    font-weight: 600 !important;
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease, outline-color 0.25s ease;
+  }
+
+  .lb-jump-strip .lb-jump-tile.is-auto-focused {
+    background-color: #22c55e !important;
+    color: #ffffff !important;
+    font-weight: 800 !important;
+    outline: 2px solid #0A2E46;
+    outline-offset: 2px;
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 6px 14px rgba(34, 197, 94, 0.35);
+  }
+</style>
+
+<script>
+  (function initJumpStrips() {
+    function start() {
+      const strips = document.querySelectorAll('.lb-jump-strip, #bizJumpStrip, #govJumpStrip');
+      strips.forEach(function (strip) {
+        if (strip.dataset.jumpInitialized === 'true') return;
+        strip.dataset.jumpInitialized = 'true';
+
+        const tiles = Array.from(strip.querySelectorAll('a'));
+        if (!tiles.length) return;
+
+        let currentIndex = 0;
+        let paused = false;
+
+        function setActive(index) {
+          tiles.forEach(function (tile, i) {
+            tile.classList.add('lb-jump-tile');
+            tile.classList.toggle('is-auto-focused', i === index);
+          });
+        }
+
+        setActive(currentIndex);
+
+        setInterval(function () {
+          if (paused) return;
+          currentIndex = (currentIndex + 1) % tiles.length;
+          setActive(currentIndex);
+        }, 1200);
+
+        strip.addEventListener('mouseenter', function () {
+          paused = true;
+        });
+
+        strip.addEventListener('mouseleave', function () {
+          paused = false;
+        });
+
+        tiles.forEach(function (tile, index) {
+          tile.addEventListener('click', function () {
+            currentIndex = index;
+            setActive(currentIndex);
+          });
+        });
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', start);
+    } else {
+      start();
+    }
+  })();
+</script>
+
 {% endblock %}
