@@ -80,7 +80,7 @@
           <li class="nav-item lb-dd lb-mega-parent">
             <a class="nav-link styled-link lb-dd-trigger {% if request.path == '/services' %}active-link{% endif %}"
               href="/services">
-              Services <i class="fa-solid fa-caret-down ms-1 small-caret"></i>
+              <span>Services</span> <i class="fa-solid fa-caret-down ms-1 small-caret"></i>
             </a>
 
             <div class="lb-dd-panel lb-mega-mirror">
@@ -140,7 +140,7 @@
           <li class="nav-item lb-dd">
             <a class="nav-link styled-link lb-dd-trigger {% if request.path == '/training-courses' %}active-link{% endif %}"
               href="/training-courses">
-              Training <i class="fa-solid fa-caret-down ms-1 small-caret"></i>
+              <span>Training</span> <i class="fa-solid fa-caret-down ms-1 small-caret"></i>
             </a>
             <div class="lb-dd-panel lb-small-panel lb-mirror-surface">
               <a class="lb-panel-item" href="/training-courses">
@@ -172,7 +172,7 @@
           <li class="nav-item lb-dd">
             <a class="nav-link styled-link lb-dd-trigger {% if request.path == '/news-blogs' %}active-link{% endif %}"
               href="/news-blogs">
-              Resources <i class="fa-solid fa-caret-down ms-1 small-caret"></i>
+              <span>Resources</span> <i class="fa-solid fa-caret-down ms-1 small-caret"></i>
             </a>
             <div class="lb-dd-panel lb-small-panel lb-mirror-surface">
               <a class="lb-panel-item" href="/news-blogs">
@@ -404,6 +404,29 @@
       document.documentElement.style.removeProperty('overflow');
       syncSegmentFromState();
     }
+
+    function injectMobileCloseButtons() {
+      dropdowns.forEach(function (dd) {
+        const panel = dd.querySelector('.lb-dd-panel');
+        if (!panel || panel.querySelector('.lb-mobile-panel-close')) return;
+
+        const closeBtn = document.createElement('button');
+        closeBtn.type = 'button';
+        closeBtn.className = 'lb-mobile-panel-close d-lg-none';
+        closeBtn.setAttribute('aria-label', 'Close menu');
+        closeBtn.innerHTML = '<i class="fa-solid fa-arrow-left me-1"></i> Back / Close';
+
+        closeBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          dd.classList.remove('lb-open');
+        });
+
+        panel.prepend(closeBtn);
+      });
+    }
+
+    injectMobileCloseButtons();
 
     dropdowns.forEach(function (dd) {
       const trigger = dd.querySelector('.lb-dd-trigger');
@@ -652,11 +675,67 @@
   @media (max-width: 991px) {
     .nav-inner-container { padding-left: 16px; padding-right: 16px; }
     .main-navbar { min-height: 68px; padding-top: 8px !important; padding-bottom: 8px !important; }
-    #lbFixedHeader .navbar-collapse { max-height: 75vh; overflow-y: auto !important; padding-top: 10px; padding-bottom: 14px; }
-    .custom-nav-list { gap: 4px; text-align: left; }
+    #lbFixedHeader .navbar-collapse {
+      width: 100% !important;
+      max-height: 75vh;
+      overflow-y: auto !important;
+      overflow-x: hidden !important;
+      padding-top: 10px;
+      padding-bottom: 14px;
+    }
+    .custom-nav-list {
+      width: 100% !important;
+      gap: 4px;
+      text-align: left;
+      padding-left: 0 !important;
+      margin-left: 0 !important;
+    }
+    #lbFixedHeader .custom-nav-list > .nav-item,
+    #lbFixedHeader .lb-dd,
+    #lbFixedHeader .lb-dd-trigger {
+      width: 100% !important;
+      max-width: 100% !important;
+      margin-left: 0 !important;
+      padding-left: 0 !important;
+      left: 0 !important;
+      transform: none !important;
+      box-sizing: border-box !important;
+    }
+    #lbFixedHeader .main-navbar .styled-link {
+      display: flex !important;
+      align-items: center;
+      justify-content: space-between;
+      width: 100% !important;
+      padding: 10px 4px !important;
+      white-space: normal !important;
+    }
     .main-navbar .active-link::after { display: none; }
-    .lb-dd-panel, .lb-mega-mirror { position: static !important; transform: none !important; width: 100% !important; margin-top: 6px; margin-bottom: 8px; padding: 12px; }
+    .lb-dd-panel, .lb-mega-mirror {
+      position: static !important;
+      transform: none !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      left: 0 !important;
+      margin-top: 6px;
+      margin-bottom: 8px;
+      padding: 12px;
+      box-sizing: border-box !important;
+    }
     .lb-mega-grid { grid-template-columns: 1fr; gap: 8px; }
+    .lb-mobile-panel-close {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 10px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #0A2E46;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      cursor: pointer;
+    }
 
     .who-links-group {
       width: 100%;
