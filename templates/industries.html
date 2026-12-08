@@ -1,0 +1,733 @@
+{% extends 'base.html' %}
+{% block title %}Industries | L B Certifications Pvt. Ltd{% endblock %}
+{% block content %}
+
+<!-- HERO BANNER -->
+<section class="ind-hero position-relative overflow-hidden">
+    <div class="ind-hero-overlay"></div>
+    <div class="container position-relative py-5" style="z-index: 2;">
+        <div class="row align-items-center py-4">
+            <div class="col-lg-8 text-white" data-aos="fade-up">
+                <span class="ind-eyebrow">Industries We Serve</span>
+                <h1 class="display-5 fw-bold mt-2 mb-3">
+                    Assurance, Inspection &amp; Competency for Safety-Critical Sectors
+                </h1>
+                <p class="lead mb-4" style="color: rgba(255, 255, 255, 0.88); max-width: 720px; line-height: 1.75;">
+                    Lloyds Bureau partners with operators, EPC contractors, asset owners, and regulatory bodies across high-risk industries—delivering independent technical verification, engineering consultancy, and workforce competency programs.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="#industries-grid" class="ind-btn-primary lb-arrow-btn">
+                        Explore Sectors <i class="fa-solid fa-arrow-right ms-2"></i>
+                    </a>
+                    <a href="/contact" class="ind-btn-outline lb-arrow-btn">
+                        Request Consultation <i class="fa-solid fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- KEY METRICS STRIP -->
+<section class="ind-stats-strip py-4">
+    <div class="container">
+        <div class="row g-3 text-center">
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+                <div class="ind-stat-box">
+                    <h3 class="fw-bold mb-1">8+</h3>
+                    <p class="mb-0 text-muted small fw-semibold">Core Industrial Sectors</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="75">
+                <div class="ind-stat-box">
+                    <h3 class="fw-bold mb-1">4 Hubs</h3>
+                    <p class="mb-0 text-muted small fw-semibold">Canada, UK, Qatar &amp; India</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="150">
+                <div class="ind-stat-box">
+                    <h3 class="fw-bold mb-1">100%</h3>
+                    <p class="mb-0 text-muted small fw-semibold">ISO &amp; Statutory Aligned</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="225">
+                <div class="ind-stat-box">
+                    <h3 class="fw-bold mb-1">Full Lifecycle</h3>
+                    <p class="mb-0 text-muted small fw-semibold">Design to Decommissioning</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- INDUSTRIES GRID WITH CATEGORY FILTER -->
+<section class="container py-5" id="industries-grid">
+    <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4">
+        <div>
+            <span class="ind-section-tag">Sector Expertise</span>
+            <h2 class="fw-bold mt-1 mb-2 ind-heading-hover">Tailored Technical Solutions Across Industries</h2>
+            <p class="text-muted mb-0" style="max-width: 680px;">
+                Filter by sector group or explore each industry to view our core inspection, certification, and training deliverables.
+            </p>
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="d-flex flex-wrap gap-2" id="industryFilters">
+            <button type="button" class="ind-filter-btn active" data-filter="all">All Sectors</button>
+            <button type="button" class="ind-filter-btn" data-filter="energy">Energy &amp; Marine</button>
+            <button type="button" class="ind-filter-btn" data-filter="infra">Infrastructure &amp; Heavy</button>
+            <button type="button" class="ind-filter-btn" data-filter="industrial">Manufacturing &amp; Digital</button>
+        </div>
+    </div>
+
+    <div class="row g-4" id="industryCardsContainer">
+
+        <!-- 1. Oil & Gas -->
+        <div class="col-lg-4 col-md-6 ind-card-col" data-category="energy" data-aos="fade-up" data-aos-delay="0">
+            <div class="ind-card h-100">
+                <div class="ind-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&q=80" alt="Oil and Gas">
+                    <span class="ind-card-badge">Energy &amp; Marine</span>
+                </div>
+                <div class="ind-card-body">
+                    <div class="ind-icon-circle"><i class="fa-solid fa-oil-well"></i></div>
+                    <h4>Oil &amp; Gas (Upstream, Midstream &amp; Downstream)</h4>
+                    <p class="text-muted">
+                        Asset integrity management, Risk-Based Inspection (RBI), mechanical joint integrity (ECITB IMJI), and statutory lifting examinations for refineries, pipelines, and processing plants.
+                    </p>
+                    <ul class="ind-scope-list">
+                        <li>Pressure vessel, piping &amp; storage tank inspections</li>
+                        <li>NDT, welding surveillance &amp; vendor expediting</li>
+                        <li>HSE &amp; technical workforce competency verification</li>
+                    </ul>
+                    <a href="/services" class="ind-card-link lb-arrow-btn">
+                        Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Marine & Offshore -->
+        <div class="col-lg-4 col-md-6 ind-card-col" data-category="energy" data-aos="fade-up" data-aos-delay="75">
+            <div class="ind-card h-100">
+                <div class="ind-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80" alt="Marine and Offshore">
+                    <span class="ind-card-badge">Energy &amp; Marine</span>
+                </div>
+                <div class="ind-card-body">
+                    <div class="ind-icon-circle"><i class="fa-solid fa-ship"></i></div>
+                    <h4>Marine &amp; Offshore Operations</h4>
+                    <p class="text-muted">
+                        Vessel-based onboard training, offshore crane and rigging certification, structural surveys, and crew competency assurance tailored to marine and subsea environments.
+                    </p>
+                    <ul class="ind-scope-list">
+                        <li>Onboard vessel &amp; offshore rig safety drills</li>
+                        <li>Offshore lifting gear &amp; winch thorough examinations</li>
+                        <li>Crew Resource Management (CRM) &amp; human factors</li>
+                    </ul>
+                    <a href="/services" class="ind-card-link lb-arrow-btn">
+                        Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Power & Renewable Energy -->
+        <div class="col-lg-4 col-md-6 ind-card-col" data-category="energy" data-aos="fade-up" data-aos-delay="150">
+            <div class="ind-card h-100">
+                <div class="ind-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80" alt="Power and Renewable Energy">
+                    <span class="ind-card-badge">Energy &amp; Marine</span>
+                </div>
+                <div class="ind-card-body">
+                    <div class="ind-icon-circle"><i class="fa-solid fa-bolt"></i></div>
+                    <h4>Power Generation &amp; Renewable Energy</h4>
+                    <p class="text-muted">
+                        Third-party QA/QC, design appraisal, electrical &amp; working-at-height safety training, and lifecycle reliability audits across thermal, wind, solar, and hydrogen assets.
+                    </p>
+                    <ul class="ind-scope-list">
+                        <li>Turbine, boiler &amp; balance-of-plant inspections</li>
+                        <li>Working at height, confined space &amp; emergency response</li>
+                        <li>ISO 9001, 14001 &amp; 45001 readiness audits</li>
+                    </ul>
+                    <a href="/services" class="ind-card-link lb-arrow-btn">
+                        Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. Construction & Civil Infrastructure -->
+        <div class="col-lg-4 col-md-6 ind-card-col" data-category="infra" data-aos="fade-up" data-aos-delay="0">
+            <div class="ind-card h-100">
+                <div class="ind-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="Construction and Infrastructure">
+                    <span class="ind-card-badge">Infrastructure &amp; Heavy</span>
+                </div>
+                <div class="ind-card-body">
+                    <div class="ind-icon-circle"><i class="fa-solid fa-helmet-safety"></i></div>
+                    <h4>Construction &amp; Civil Infrastructure</h4>
+                    <p class="text-muted">
+                        Heavy lifting engineering plans, tower crane and earthmoving equipment inspections, structural steel verification, and site-wide HSE supervision programs.
+                    </p>
+                    <ul class="ind-scope-list">
+                        <li>Critical lifting plans &amp; rigging engineering studies</li>
+                        <li>Mobile/tower crane &amp; lifting accessory certification</li>
+                        <li>NEBOSH &amp; behavioral safety leadership for site teams</li>
+                    </ul>
+                    <a href="/services" class="ind-card-link lb-arrow-btn">
+                        Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. Manufacturing & Heavy Engineering -->
+        <div class="col-lg-4 col-md-6 ind-card-col" data-category="industrial" data-aos="fade-up" data-aos-delay="75">
+            <div class="ind-card h-100">
+                <div class="ind-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80" alt="Manufacturing and Heavy Engineering">
+                    <span class="ind-card-badge">Manufacturing &amp; Digital</span>
+                </div>
+                <div class="ind-card-body">
+                    <div class="ind-icon-circle"><i class="fa-solid fa-industry"></i></div>
+                    <h4>Manufacturing &amp; Heavy Engineering</h4>
+                    <p class="text-muted">
+                        Shop-floor fabrication surveillance, WPS/PQR welding qualification, pressure equipment conformity reviews, and practical trade testing for skilled technicians.
+                    </p>
+                    <ul class="ind-scope-list">
+                        <li>Fabrication quality surveillance &amp; factory acceptance tests</li>
+                        <li>Welder qualification &amp; practical trade assessments</li>
+                        <li>Machine safety, lockout/tagout &amp; fire safety training</li>
+                    </ul>
+                    <a href="/services" class="ind-card-link lb-arrow-btn">
+                        Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. Petrochemicals & Process Industries -->
+        <div class="col-lg-4 col-md-6 ind-card-col" data-category="infra" data-aos="fade-up" data-aos-delay="150">
+            <div class="ind-card h-100">
+                <div class="ind-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?w=800&q=80" alt="Petrochemicals and Process">
+                    <span class="ind-card-badge">Infrastructure &amp; Heavy</span>
+                </div>
+                <div class="ind-card-body">
+                    <div class="ind-icon-circle"><i class="fa-solid fa-flask-vial"></i></div>
+                    <h4>Petrochemicals &amp; Process Plants</h4>
+                    <p class="text-muted">
+                        Turnaround inspection support, flange management, corrosion monitoring, hazardous materials handling, and permit-to-work governance for continuous process facilities.
+                    </p>
+                    <ul class="ind-scope-list">
+                        <li>Shutdown &amp; turnaround QA/QC inspection teams</li>
+                        <li>Hydraulic torque, bolt tensioning &amp; valve integrity</li>
+                        <li>Hazardous materials &amp; process safety compliance</li>
+                    </ul>
+                    <a href="/services" class="ind-card-link lb-arrow-btn">
+                        Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7. Logistics, Ports & Warehousing -->
+        <div class="col-lg-4 col-md-6 ind-card-col" data-category="infra" data-aos="fade-up" data-aos-delay="0">
+            <div class="ind-card h-100">
+                <div class="ind-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80" alt="Ports and Logistics">
+                    <span class="ind-card-badge">Infrastructure &amp; Heavy</span>
+                </div>
+                <div class="ind-card-body">
+                    <div class="ind-icon-circle"><i class="fa-solid fa-container-storage"></i></div>
+                    <h4>Ports, Terminals &amp; Heavy Logistics</h4>
+                    <p class="text-muted">
+                        Gantry crane, reach stacker, forklift, and cargo handling gear certification paired with operator competency assessments and terminal HSE audits.
+                    </p>
+                    <ul class="ind-scope-list">
+                        <li>Port crane, spreader &amp; material handling inspections</li>
+                        <li>Operator &amp; banksman/slinger competency verification</li>
+                        <li>Terminal risk assessments &amp; traffic management audits</li>
+                    </ul>
+                    <a href="/services" class="ind-card-link lb-arrow-btn">
+                        Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8. Smart Industrial & AI-Enabled Operations -->
+        <div class="col-lg-4 col-md-6 ind-card-col" data-category="industrial" data-aos="fade-up" data-aos-delay="75">
+            <div class="ind-card h-100">
+                <div class="ind-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80" alt="Digital and AI Operations">
+                    <span class="ind-card-badge">Manufacturing &amp; Digital</span>
+                </div>
+                <div class="ind-card-body">
+                    <div class="ind-icon-circle"><i class="fa-solid fa-microchip"></i></div>
+                    <h4>Digital &amp; AI-Enabled Industrial Enterprises</h4>
+                    <p class="text-muted">
+                        AI-assisted inspection reporting, predictive maintenance analytics, digital competency registries, and live virtual classrooms for globally distributed teams.
+                    </p>
+                    <ul class="ind-scope-list">
+                        <li>Automated inspection data &amp; anomaly trend analytics</li>
+                        <li>Digital competency tracking &amp; skill-gap intelligence</li>
+                        <li>Custom compliance &amp; safety workflow automation</li>
+                    </ul>
+                    <a href="/services" class="ind-card-link lb-arrow-btn">
+                        Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 9. Government & Regulatory Authorities -->
+        <div class="col-lg-4 col-md-6 ind-card-col" data-category="industrial" data-aos="fade-up" data-aos-delay="150">
+            <div class="ind-card h-100">
+                <div class="ind-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80" alt="Government and Public Sector">
+                    <span class="ind-card-badge">Manufacturing &amp; Digital</span>
+                </div>
+                <div class="ind-card-body">
+                    <div class="ind-icon-circle"><i class="fa-solid fa-landmark"></i></div>
+                    <h4>Government &amp; Public Infrastructure Bodies</h4>
+                    <p class="text-muted">
+                        Independent third-party conformity verification, public asset safety audits, national workforce upskilling initiatives, and transparent regulatory reporting.
+                    </p>
+                    <ul class="ind-scope-list">
+                        <li>Independent conformity &amp; statutory compliance audits</li>
+                        <li>Large-scale workforce certification &amp; assessment schemes</li>
+                        <li>Traceable audit records &amp; impartial technical reporting</li>
+                    </ul>
+                    <a href="/governments" class="ind-card-link lb-arrow-btn">
+                        Government Solutions <i class="fa-solid fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY ORGANIZATIONS PARTNER WITH LLOYDS BUREAU -->
+<section class="ind-approach-section py-5">
+    <div class="container">
+        <div class="row g-4 align-items-center">
+            <div class="col-lg-5" data-aos="fade-right">
+                <span class="ind-section-tag">Our Delivery Model</span>
+                <h2 class="fw-bold mt-1 mb-3">Consistent Governance Across Every Sector</h2>
+                <p class="text-muted mb-4" style="line-height: 1.75;">
+                    Whether supporting a single facility or a multi-country capital project, Lloyds Bureau combines local field execution with international technical oversight.
+                </p>
+                <a href="/about-us" class="ind-btn-primary lb-arrow-btn">
+                    Learn About Us <i class="fa-solid fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+
+            <div class="col-lg-7" data-aos="fade-left">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="ind-pillar-card h-100">
+                            <span class="ind-pillar-num">01</span>
+                            <h5 class="fw-bold">Risk-Based Execution</h5>
+                            <p class="text-muted small mb-0">
+                                Inspection and assurance scopes prioritized around asset criticality, failure modes, and statutory obligations.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="ind-pillar-card h-100">
+                            <span class="ind-pillar-num">02</span>
+                            <h5 class="fw-bold">Verified Competence</h5>
+                            <p class="text-muted small mb-0">
+                                Engineers, inspectors, and accredited trainers qualified under documented competency frameworks.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="ind-pillar-card h-100">
+                            <span class="ind-pillar-num">03</span>
+                            <h5 class="fw-bold">Impartial &amp; Auditable</h5>
+                            <p class="text-muted small mb-0">
+                                Objective, conflict-free technical reporting backed by traceable quality management records.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="ind-pillar-card h-100">
+                            <span class="ind-pillar-num">04</span>
+                            <h5 class="fw-bold">Flexible Delivery</h5>
+                            <p class="text-muted small mb-0">
+                                On-site field teams, vessel-based onboard training, and live virtual classrooms aligned to shift schedules.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BOTTOM CTA BANNER -->
+<section class="container py-5">
+    <div class="ind-cta-banner" data-aos="zoom-in">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+                <h2 class="fw-bold text-white mb-2">Need Sector-Specific Inspection, Certification, or Training?</h2>
+                <p class="mb-0" style="color: rgba(255, 255, 255, 0.85);">
+                    Connect with our technical specialists in Canada, the United Kingdom, Qatar, or India to scope a tailored solution for your operations.
+                </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+                <a href="/contact" class="ind-btn-green lb-arrow-btn">
+                    Get a Quote <i class="fa-solid fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Hero */
+    .ind-hero {
+        background: url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=1600&q=80') center center / cover no-repeat;
+        min-height: 410px;
+        display: flex;
+        align-items: center;
+    }
+
+    .ind-hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(95deg, rgba(10, 46, 70, 0.95) 0%, rgba(10, 46, 70, 0.84) 58%, rgba(10, 46, 70, 0.45) 100%);
+        z-index: 1;
+    }
+
+    .ind-eyebrow {
+        display: inline-block;
+        font-size: 0.8rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #22c55e;
+        background: rgba(34, 197, 94, 0.14);
+        border: 1px solid rgba(34, 197, 94, 0.35);
+        padding: 5px 14px;
+        border-radius: 999px;
+    }
+
+    /* Buttons with 360 Arrow Spin */
+    .ind-btn-primary,
+    .ind-btn-outline,
+    .ind-btn-green {
+        display: inline-flex;
+        align-items: center;
+        font-weight: 600;
+        font-size: 0.95rem;
+        padding: 12px 24px;
+        border-radius: 8px;
+        text-decoration: none !important;
+        transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .ind-btn-primary {
+        background-color: #0A2E46;
+        color: #ffffff !important;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        box-shadow: 0 6px 16px rgba(10, 46, 70, 0.24);
+    }
+
+    .ind-btn-primary:hover {
+        background-color: #22c55e;
+        border-color: #22c55e;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(34, 197, 94, 0.32);
+    }
+
+    .ind-btn-outline {
+        background-color: rgba(255, 255, 255, 0.1);
+        color: #ffffff !important;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(6px);
+    }
+
+    .ind-btn-outline:hover {
+        background-color: #22c55e;
+        border-color: #22c55e;
+        transform: translateY(-2px);
+    }
+
+    .ind-btn-green {
+        background-color: #22c55e;
+        color: #ffffff !important;
+        border: 1px solid #22c55e;
+        box-shadow: 0 6px 18px rgba(34, 197, 94, 0.35);
+    }
+
+    .ind-btn-green:hover {
+        background-color: #16a34a;
+        border-color: #16a34a;
+        transform: translateY(-2px);
+    }
+
+    .lb-arrow-btn i.fa-arrow-right {
+        display: inline-block;
+        transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .lb-arrow-btn:hover i.fa-arrow-right {
+        transform: rotate(360deg) !important;
+    }
+
+    /* Stats Strip */
+    .ind-stats-strip {
+        background-color: #EDF4F8;
+        border-bottom: 1px solid #D8E4EC;
+    }
+
+    .ind-stat-box {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 18px 14px;
+        box-shadow: 0 4px 12px rgba(10, 46, 70, 0.05);
+    }
+
+    .ind-stat-box h3 {
+        color: #0A2E46;
+        font-size: 1.55rem;
+    }
+
+    /* Section Tags & Headings */
+    .ind-section-tag {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #16a34a;
+    }
+
+    .ind-heading-hover {
+        color: #0A2E46;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    .ind-heading-hover:hover {
+        color: #22c55e;
+        transform: translateX(4px);
+    }
+
+    /* Filter Buttons */
+    .ind-filter-btn {
+        background: #f1f5f9;
+        color: #0A2E46;
+        border: 1px solid #cbd5e1;
+        font-size: 0.86rem;
+        font-weight: 600;
+        padding: 8px 16px;
+        border-radius: 999px;
+        cursor: pointer;
+        transition: all 0.22s ease;
+    }
+
+    .ind-filter-btn:hover,
+    .ind-filter-btn.active {
+        background: #0A2E46;
+        color: #ffffff;
+        border-color: #0A2E46;
+    }
+
+    /* Industry Cards */
+    .ind-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 6px 20px rgba(10, 46, 70, 0.06);
+        transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .ind-card:hover {
+        transform: translateY(-5px);
+        border-color: #22c55e;
+        box-shadow: 0 14px 30px rgba(10, 46, 70, 0.13);
+    }
+
+    .ind-card-img-wrap {
+        position: relative;
+        height: 195px;
+        overflow: hidden;
+    }
+
+    .ind-card-img-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.45s ease;
+    }
+
+    .ind-card:hover .ind-card-img-wrap img {
+        transform: scale(1.06);
+    }
+
+    .ind-card-badge {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: rgba(10, 46, 70, 0.88);
+        color: #ffffff;
+        font-size: 0.72rem;
+        font-weight: 700;
+        padding: 4px 11px;
+        border-radius: 999px;
+        backdrop-filter: blur(4px);
+    }
+
+    .ind-card-body {
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .ind-icon-circle {
+        width: 44px;
+        height: 44px;
+        border-radius: 10px;
+        background: rgba(34, 197, 94, 0.14);
+        color: #16a34a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.15rem;
+        margin-bottom: 14px;
+    }
+
+    .ind-card-body h4 {
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: #0A2E46;
+        margin-bottom: 10px;
+        line-height: 1.35;
+    }
+
+    .ind-card-body p {
+        font-size: 0.9rem;
+        line-height: 1.65;
+        margin-bottom: 14px;
+    }
+
+    .ind-scope-list {
+        padding-left: 18px;
+        margin-bottom: 18px;
+        font-size: 0.85rem;
+        color: #334155;
+        line-height: 1.6;
+    }
+
+    .ind-scope-list li::marker {
+        color: #22c55e;
+    }
+
+    .ind-card-link {
+        margin-top: auto;
+        align-self: flex-start;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background-color: #0A2E46;
+        color: #ffffff !important;
+        font-size: 0.88rem;
+        font-weight: 600;
+        padding: 9px 18px;
+        border-radius: 8px;
+        text-decoration: none !important;
+        transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .ind-card-link:hover {
+        background-color: #22c55e;
+        transform: translateY(-2px);
+    }
+
+    /* Approach Section */
+    .ind-approach-section {
+        background-color: #f8fafc;
+        border-top: 1px solid #e2e8f0;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .ind-pillar-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-left: 4px solid #0A2E46;
+        border-radius: 12px;
+        padding: 20px;
+        transition: border-left-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .ind-pillar-card:hover {
+        border-left-color: #22c55e;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 22px rgba(10, 46, 70, 0.08);
+    }
+
+    .ind-pillar-num {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 800;
+        color: #16a34a;
+        background: rgba(34, 197, 94, 0.14);
+        padding: 3px 10px;
+        border-radius: 999px;
+        margin-bottom: 8px;
+    }
+
+    .ind-pillar-card h5 {
+        color: #0A2E46;
+        font-size: 1.02rem;
+    }
+
+    /* Bottom CTA Banner */
+    .ind-cta-banner {
+        background: linear-gradient(120deg, #0A2E46 0%, #154769 100%);
+        border-radius: 18px;
+        padding: 40px 36px;
+        box-shadow: 0 16px 36px rgba(10, 46, 70, 0.2);
+    }
+
+    @media (max-width: 767px) {
+        .ind-hero {
+            min-height: 340px;
+        }
+        .ind-cta-banner {
+            padding: 28px 22px;
+        }
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const filterButtons = document.querySelectorAll('#industryFilters .ind-filter-btn');
+        const cards = document.querySelectorAll('#industryCardsContainer .ind-card-col');
+
+        filterButtons.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const selected = btn.getAttribute('data-filter');
+                cards.forEach(function (card) {
+                    const matches = selected === 'all' || card.getAttribute('data-category') === selected;
+                    card.style.display = matches ? '' : 'none';
+                });
+            });
+        });
+    });
+</script>
+
+{% endblock %}

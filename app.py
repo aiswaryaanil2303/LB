@@ -117,6 +117,10 @@ def businesses():
 def governments():
     return render_template('governments.html', country=g.selected_country, phone=g.phone, mail=g.mail)
 
+@app.route('/industries')
+def industries():
+    return render_template('industries.html', country=g.selected_country, phone=g.phone, mail=g.mail)
+
 @app.route('/feedback')
 def feedback():
     return render_template("feedback.html", country=g.selected_country, phone=g.phone, mail=g.mail)
