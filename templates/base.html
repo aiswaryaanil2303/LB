@@ -107,20 +107,86 @@
         }
       }
 
+      /* Change ONLY the Worldwide Presence globe outline inside #heroHighlightsStrip to green */
+      #heroHighlightsStrip .fa-globe,
+      #heroHighlightsStrip .fa-earth-americas,
+      #heroHighlightsStrip .fa-earth-europe,
+      #heroHighlightsStrip .fa-earth-asia,
+      #heroHighlightsStrip [class*="ri-global"],
+      #heroHighlightsStrip [class*="bx-globe"],
+      #heroHighlightsStrip [class*="bi-globe"] {
+        color: #75D457 !important;
+      }
 
-/* Change ONLY the Worldwide Presence globe outline inside #heroHighlightsStrip to green */
-#heroHighlightsStrip .fa-globe,
-#heroHighlightsStrip .fa-earth-americas,
-#heroHighlightsStrip .fa-earth-europe,
-#heroHighlightsStrip .fa-earth-asia,
-#heroHighlightsStrip [class*="ri-global"],
-#heroHighlightsStrip [class*="bx-globe"],
-#heroHighlightsStrip [class*="bi-globe"] {
-  color: #75D457 !important;
-}
+      /* Mobile Navbar Dropdown Clipping & Close Button */
+      @media (max-width: 991px) {
+        header .navbar-collapse,
+        header .navbar-nav,
+        header .nav-item,
+        header .dropdown,
+        header .dropdown-menu,
+        header .mega-menu,
+        header .sub-menu {
+          max-width: 100% !important;
+          box-sizing: border-box !important;
+        }
 
+        header .dropdown-menu,
+        header .mega-menu,
+        header .sub-menu {
+          position: static !important;
+          float: none !important;
+          width: 100% !important;
+          left: 0 !important;
+          right: 0 !important;
+          margin-left: 0 !important;
+          margin-right: 0 !important;
+          transform: none !important;
+          overflow-x: hidden !important;
+        }
 
+        header .nav-link,
+        header .dropdown-toggle,
+        header .dropdown-item {
+          position: static !important;
+          left: auto !important;
+          right: auto !important;
+          margin-left: 0 !important;
+          transform: none !important;
+          white-space: normal !important;
+          word-break: break-word !important;
+        }
 
+        .lb-mobile-dropdown-bar {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 8px 12px;
+          margin-bottom: 8px;
+          background-color: #f8fafc;
+          border-bottom: 1px solid #e2e8f0;
+        }
+
+        .lb-mobile-dropdown-close {
+          display: inline-flex;
+          align-items: center;
+          gap: 6px;
+          padding: 6px 12px;
+          font-size: 0.85rem;
+          font-weight: 600;
+          color: #0A2E46;
+          background-color: #ffffff;
+          border: 1px solid #cbd5e1;
+          border-radius: 6px;
+          cursor: pointer;
+        }
+      }
+
+      @media (min-width: 992px) {
+        .lb-mobile-dropdown-bar {
+          display: none !important;
+        }
+      }
     </style>
 </head>
 
@@ -210,8 +276,6 @@
     setTimeout(recolorWorldwideGlobeOnly, 200);
   })();
 
-
-
   (function () {
     function colorOnlyWorldwideGlobeInStrip() {
       const strip = document.getElementById('heroHighlightsStrip') || document.querySelector('.hero-highlights-strip');
@@ -261,8 +325,73 @@
     setTimeout(colorOnlyWorldwideGlobeInStrip, 200);
   })();
 
+  (function () {
+    function closeDropdownContainer(dropdownEl) {
+      if (!dropdownEl) return;
+      dropdownEl.classList.remove("show", "open", "active");
+      const toggle = dropdownEl.querySelector('[data-bs-toggle="dropdown"], .dropdown-toggle, > a, > button');
+      if (toggle) {
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.classList.remove("show", "active");
+      }
+      dropdownEl.querySelectorAll(".dropdown-menu, .mega-menu, .sub-menu").forEach(function (menu) {
+        menu.classList.remove("show", "open", "active");
+        menu.style.removeProperty("display");
+      });
+    }
 
+    function setupMobileDropdowns() {
+      if (window.innerWidth > 991) return;
 
+      document.querySelectorAll("header .dropdown-menu, header .mega-menu, header .sub-menu").forEach(function (menu) {
+        if (menu.querySelector(".lb-mobile-dropdown-close")) return;
+
+        const bar = document.createElement("div");
+        bar.className = "lb-mobile-dropdown-bar";
+
+        const closeBtn = document.createElement("button");
+        closeBtn.type = "button";
+        closeBtn.className = "lb-mobile-dropdown-close";
+        closeBtn.setAttribute("aria-label", "Close dropdown");
+        closeBtn.innerHTML = "&larr; Back / Close";
+
+        closeBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          closeDropdownContainer(menu.closest(".dropdown, .nav-item, .menu-item"));
+        });
+
+        bar.appendChild(closeBtn);
+        menu.prepend(bar);
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", setupMobileDropdowns);
+    window.addEventListener("resize", setupMobileDropdowns);
+
+    document.addEventListener("click", function (e) {
+      if (window.innerWidth > 991) return;
+      const toggle = e.target.closest("header .dropdown-toggle, header [data-bs-toggle='dropdown']");
+      if (!toggle) return;
+
+      const parent = toggle.closest(".dropdown, .nav-item, .menu-item");
+      const menu = parent ? parent.querySelector(".dropdown-menu, .mega-menu, .sub-menu") : null;
+      const isAlreadyOpen =
+        (parent && (parent.classList.contains("show") || parent.classList.contains("open"))) ||
+        (menu && (menu.classList.contains("show") || menu.classList.contains("open") || getComputedStyle(menu).display !== "none"));
+
+      if (isAlreadyOpen && toggle.dataset.lbJustOpened !== "true") {
+        e.preventDefault();
+        e.stopPropagation();
+        closeDropdownContainer(parent);
+      } else if (parent) {
+        toggle.dataset.lbJustOpened = "true";
+        setTimeout(function () {
+          delete toggle.dataset.lbJustOpened;
+        }, 250);
+      }
+    }, true);
+  })();
 </script>
 </body>
 </html>
