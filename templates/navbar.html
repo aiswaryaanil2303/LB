@@ -80,7 +80,7 @@
           <li class="nav-item lb-dd lb-mega-parent">
             <a class="nav-link styled-link lb-dd-trigger {% if request.path == '/services' %}active-link{% endif %}"
               href="/services">
-              <span>Services</span> <i class="fa-solid fa-caret-down ms-1 small-caret"></i>
+              <span>Services</span> <i class="fa-solid fa-caret-down ms-1 small-caret lb-dd-arrow"></i>
             </a>
 
             <div class="lb-dd-panel lb-mega-mirror">
@@ -140,7 +140,7 @@
           <li class="nav-item lb-dd">
             <a class="nav-link styled-link lb-dd-trigger {% if request.path == '/training-courses' %}active-link{% endif %}"
               href="/training-courses">
-              <span>Training</span> <i class="fa-solid fa-caret-down ms-1 small-caret"></i>
+              <span>Training</span> <i class="fa-solid fa-caret-down ms-1 small-caret lb-dd-arrow"></i>
             </a>
             <div class="lb-dd-panel lb-small-panel lb-mirror-surface">
               <a class="lb-panel-item" href="/training-courses">
@@ -172,7 +172,7 @@
           <li class="nav-item lb-dd">
             <a class="nav-link styled-link lb-dd-trigger {% if request.path == '/news-blogs' %}active-link{% endif %}"
               href="/news-blogs">
-              <span>Resources</span> <i class="fa-solid fa-caret-down ms-1 small-caret"></i>
+              <span>Resources</span> <i class="fa-solid fa-caret-down ms-1 small-caret lb-dd-arrow"></i>
             </a>
             <div class="lb-dd-panel lb-small-panel lb-mirror-surface">
               <a class="lb-panel-item" href="/news-blogs">
@@ -191,7 +191,7 @@
             <div class="lb-dd mb-2">
               <button type="button" class="customer-hub-btn lb-dd-trigger w-100 d-flex align-items-center justify-content-between">
                 <span><i class="fa-solid fa-users me-2"></i> Customer Hub</span>
-                <i class="fa-solid fa-caret-down small-caret"></i>
+                <i class="fa-solid fa-caret-down small-caret lb-dd-arrow"></i>
               </button>
               <div class="lb-dd-panel lb-mirror-surface mt-2">
                 <a class="lb-panel-item" href="#"><i class="fa-solid fa-graduation-cap me-2"></i> Students Portal</a>
@@ -243,7 +243,7 @@
           <button type="button" class="customer-hub-btn lb-dd-trigger d-flex align-items-center gap-2">
             <i class="fa-solid fa-users hub-icon"></i>
             <span>Customer Hub</span>
-            <i class="fa-solid fa-caret-down small-caret"></i>
+            <i class="fa-solid fa-caret-down small-caret lb-dd-arrow"></i>
           </button>
           <div class="lb-dd-panel lb-hub-panel lb-mirror-surface">
             <a class="lb-panel-item" href="#"><i class="fa-solid fa-graduation-cap me-2"></i> Students Portal</a>
@@ -405,31 +405,9 @@
       syncSegmentFromState();
     }
 
-    function injectMobileCloseButtons() {
-      dropdowns.forEach(function (dd) {
-        const panel = dd.querySelector('.lb-dd-panel');
-        if (!panel || panel.querySelector('.lb-mobile-panel-close')) return;
-
-        const closeBtn = document.createElement('button');
-        closeBtn.type = 'button';
-        closeBtn.className = 'lb-mobile-panel-close d-lg-none';
-        closeBtn.setAttribute('aria-label', 'Close menu');
-        closeBtn.innerHTML = '<i class="fa-solid fa-arrow-left me-1"></i> Back / Close';
-
-        closeBtn.addEventListener('click', function (e) {
-          e.preventDefault();
-          e.stopPropagation();
-          dd.classList.remove('lb-open');
-        });
-
-        panel.prepend(closeBtn);
-      });
-    }
-
-    injectMobileCloseButtons();
-
     dropdowns.forEach(function (dd) {
       const trigger = dd.querySelector('.lb-dd-trigger');
+      const arrow = dd.querySelector('.lb-dd-arrow');
       let closeTimer;
 
       dd.addEventListener('mouseenter', function () {
@@ -448,14 +426,26 @@
         }
       });
 
+      if (arrow) {
+        arrow.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          e.stopImmediatePropagation();
+          const willOpen = !dd.classList.contains('lb-open');
+          closeAll(dd);
+          dd.classList.toggle('lb-open', willOpen);
+        });
+      }
+
       if (trigger) {
         trigger.addEventListener('click', function (e) {
+          if (e.target.closest('.lb-dd-arrow')) return;
           if (trigger.tagName === 'BUTTON' || trigger.getAttribute('href') === '#' || window.innerWidth < 992) {
             e.preventDefault();
             e.stopPropagation();
-            const isOpen = dd.classList.contains('lb-open');
+            const willOpen = !dd.classList.contains('lb-open');
             closeAll(dd);
-            if (!isOpen) dd.classList.add('lb-open');
+            dd.classList.toggle('lb-open', willOpen);
           }
         });
       }
@@ -537,7 +527,8 @@
   .custom-nav-list { gap: 24px; }
   .main-navbar .styled-link { color: #0A2E46 !important; font-weight: 600 !important; font-size: 15px; letter-spacing: -0.01em; padding: 10px 4px !important; position: relative; white-space: nowrap; }
   .main-navbar .styled-link:hover { color: #4EB838 !important; }
-  .small-caret { font-size: 11px; vertical-align: middle; }
+  .small-caret { font-size: 11px; vertical-align: middle; cursor: pointer; padding: 4px; transition: transform 0.25s ease; }
+  .lb-dd.lb-open > .lb-dd-trigger .small-caret { transform: rotate(180deg); }
   .main-navbar .active-link { color: #4EB838 !important; font-weight: 700 !important; }
   .main-navbar .active-link::after { content: ""; position: absolute; left: 2px; right: 2px; bottom: -1px; height: 3px; background-color: #6AD053; border-radius: 2px; }
 
@@ -722,20 +713,6 @@
       box-sizing: border-box !important;
     }
     .lb-mega-grid { grid-template-columns: 1fr; gap: 8px; }
-    .lb-mobile-panel-close {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 10px;
-      padding: 6px 12px;
-      font-size: 13px;
-      font-weight: 700;
-      color: #0A2E46;
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 6px;
-      cursor: pointer;
-    }
 
     .who-links-group {
       width: 100%;
