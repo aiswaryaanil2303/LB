@@ -1517,9 +1517,9 @@
         font-weight: 600 !important;
         font-size: 0.95rem !important;
         padding: 11px 22px !important;
-        border-radius: 6px !important;
+        border-radius: 8px !important;
         border: 1px solid #0A2E46 !important;
-        box-shadow: 0 4px 12px rgba(10, 46, 70, 0.16) !important;
+        box-shadow: 0 4px 12px rgba(10, 46, 70, 0.18) !important;
         text-decoration: none !important;
         transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease !important;
     }
@@ -1531,8 +1531,8 @@
         background-color: #22c55e !important;
         border-color: #22c55e !important;
         color: #ffffff !important;
-        transform: translateY(-3px) !important;
-        box-shadow: 0 8px 18px rgba(34, 197, 94, 0.32) !important;
+        transform: translateY(-2px) !important;
+        box-shadow: 0 8px 18px rgba(34, 197, 94, 0.3) !important;
     }
 
     div.threecol-section a.cta-link .arrow,
@@ -1541,36 +1541,29 @@
         display: inline-flex !important;
         align-items: center !important;
         justify-content: center !important;
-        width: 16px !important;
-        height: 16px !important;
+        width: auto !important;
+        height: auto !important;
     }
 
-    div.threecol-section a.cta-link .arrow i,
-    div.threecol-section a.card-link .arrow i {
-        display: inline-block !important;
-        position: static !important;
-        opacity: 1 !important;
-        color: #ffffff !important;
-        transform-origin: center center !important;
+    div.threecol-section a.cta-link .arrow .arrow-up,
+    div.threecol-section a.card-link .arrow .arrow-up {
+        display: none !important;
     }
 
     div.threecol-section a.cta-link .arrow .arrow-right,
     div.threecol-section a.card-link .arrow .arrow-right {
-        display: none !important;
+        position: static !important;
+        display: inline-block !important;
+        opacity: 1 !important;
+        color: #ffffff !important;
+        transform: rotate(0deg) !important;
+        transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1) !important;
     }
 
-    @keyframes careersArrowSpin360 {
-        0% {
-            transform: rotate(0deg);
-        }
-        100% {
-            transform: rotate(360deg);
-        }
-    }
-
-    div.threecol-section a.cta-link:hover .arrow i,
-    div.threecol-section a.card-link:hover .arrow i {
-        animation: careersArrowSpin360 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards !important;
+    div.threecol-section a.cta-link:hover .arrow .arrow-right,
+    div.threecol-section a.card-link:hover .arrow .arrow-right {
+        animation: none !important;
+        transform: rotate(360deg) !important;
     }
 </style>
 
@@ -1650,13 +1643,12 @@
         }, 2000);
     }
 </script>
-
 <!-- SOCIAL MEDIA PRESENCE & ABOUT LLOYDS BUREAU -->
 <section class="about-social-presence py-5" id="social-presence">
     <div class="container">
         <div class="text-center mb-4" data-aos="fade-up">
             <h2 class="fw-bold">Lloyds Bureau social media presence</h2>
-            <p class="text-muted mb-0">
+            <p class="text-muted mb-0 lb-social-subtitle">
                 Follow our updates, training highlights, and stories from across the Lloyds Bureau community.
             </p>
         </div>
@@ -1664,6 +1656,20 @@
         <!-- TEAM BANNER (full width, on top) -->
         <div class="about-social-card about-social-banner mb-4" data-aos="fade-up">
             <img src="/static/images/image.png" alt="The Lloyds Bureau team">
+
+            <!-- Direct LinkedIn link over the 'in' icon -->
+            <a href="https://www.linkedin.com/in/dalappatt"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="lb-banner-icon-hotspot lb-banner-linkedin"
+               title="Open LinkedIn: linkedin.com/in/dalappatt"
+               aria-label="Davis Chacko LinkedIn"></a>
+
+            <!-- Direct Email link over the mail icon -->
+            <a href="mailto:dvais@lloydsbureau.com"
+               class="lb-banner-icon-hotspot lb-banner-email"
+               title="Send Email: dvais@lloydsbureau.com"
+               aria-label="Email Davis Chacko"></a>
         </div>
 
         <div class="row g-4 align-items-start">
@@ -1671,11 +1677,11 @@
             <!-- LEFT: text + LinkedIn link -->
             <div class="col-lg-5" data-aos="fade-right">
                 <div class="about-social-profile">
-                    <img src="/static/images/logo.png" alt="Lloyds Bureau">
+                    <!-- <img src="/static/images/logo.png" alt="Lloyds Bureau">
                     <div>
                         <h3 class="h5 fw-bold mb-1">Lloyds Bureau</h3>
                         <span class="text-muted small">Company updates and messages</span>
-                    </div>
+                    </div> -->
                 </div>
                 <h4 class="h5 fw-bold">Stay connected with our team</h4>
                 <p class="text-muted">
@@ -1689,12 +1695,14 @@
             </div>
 
             <!-- RIGHT: LinkedIn posts appear here -->
-<div class="col-lg-7" data-aos="fade-left">
-    <div class="linkedin-posts-box" id="linkedin-posts">
-        <div class="sk-ww-linkedin-page-post" data-embed-id="25733906"></div>
-        <script src="https://widgets.sociablekit.com/linkedin-page-posts/widget.js" defer></script>
-    </div>
-</div>
+            <div class="col-lg-7" data-aos="fade-left">
+                <div class="linkedin-posts-box" id="linkedin-posts">
+                    <div class="sk-ww-linkedin-page-post" data-embed-id="25733906"></div>
+                    <script src="https://widgets.sociablekit.com/linkedin-page-posts/widget.js" defer></script>
+                </div>
+            </div>
+
+        </div>
 
         <div class="about-brand-card mt-4" data-aos="fade-up">
             <img src="/static/images/lloyds-bureau-horizontal-logo-color-2-rgb-1900px-w-72ppi.png"
@@ -1714,6 +1722,74 @@
 </section>
 
 <style>
+    /* Hover effect on subtitle */
+    .lb-social-subtitle {
+        display: inline-block;
+        cursor: pointer;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    .lb-social-subtitle:hover {
+        color: #0A2E46 !important;
+        transform: translateY(-2px);
+    }
+
+    /* Team banner locked to natural image ratio so icon hotspots never drift */
+    .about-social-banner {
+        position: relative !important;
+        overflow: hidden;
+        padding: 0 !important;
+        border-radius: 14px;
+    }
+
+    .about-social-banner img {
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        max-height: none !important;
+    }
+
+    /* Clickable + hoverable icon overlays directly over 'in' and Email icons */
+.lb-banner-icon-hotspot {
+    position: absolute;
+    display: block;
+    top: 71.0%;
+    width: 2.2%;
+    min-width: 18px;
+    aspect-ratio: 1 / 1;
+    border-radius: 5px;
+    z-index: 10;
+    cursor: pointer;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.lb-banner-linkedin {
+    left: 77.1%;
+}
+
+.lb-banner-email {
+    left: 79.9%;
+}
+
+.lb-banner-icon-hotspot:hover {
+    transform: scale(1.18);
+    background-color: rgba(34, 197, 94, 0.22);
+    box-shadow: 0 0 0 2px #22c55e, 0 4px 12px rgba(10, 46, 70, 0.28);
+}
+
+    /* Hover effect on "Follow Lloyds Bureau on LinkedIn" */
+    .about-social-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    .about-social-link:hover {
+        color: #22c55e !important;
+        transform: translateX(4px);
+    }
+
     .about-cta-btn {
         display: inline-flex !important;
         align-items: center;
@@ -1734,20 +1810,6 @@
         color: #ffffff !important;
         transform: translateY(-2px);
         box-shadow: 0 8px 18px rgba(34, 197, 94, 0.3);
-    }
-
-    /* Social section: team banner + LinkedIn posts box */
-    .about-social-banner {
-        overflow: hidden;
-        padding: 0;
-    }
-
-    .about-social-banner img {
-        display: block;
-        width: 100%;
-        max-height: 380px;
-        object-fit: cover;
-        object-position: top center;
     }
 
     .linkedin-posts-box {
@@ -1773,7 +1835,6 @@
         }
     }
 </style>
-
 <!-- 1. OUR CLIENTS -->
 <section class="py-5">
     <h2 class="text-center mb-4">Our Clients</h2>
@@ -1929,13 +1990,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                <!-- <div class="col-md-4 col-sm-6" data-aos="fade-up">
                     <div class="explore-card">
                         <img src="/static/images/2148784052.jpg" class="card-img" alt="New">
                         <div class="overlay">
                             <h5>New</h5>
                             <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div>
+                        </div> -->
                     </div>
                 </div>
             </div>

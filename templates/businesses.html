@@ -28,8 +28,7 @@
         </p>
 
         <div class="d-flex flex-wrap gap-3 pt-1">
-          <a href="/contact" class="btn btn-lg px-4 py-3 fw-semibold d-inline-flex align-items-center gap-2 lb-cta-btn lb-arrow-btn"
-            style="background-color: #22c55e; color: #ffffff; border: none; border-radius: 10px;">
+          <a href="/contact" class="btn btn-lg px-4 py-3 fw-semibold d-inline-flex align-items-center gap-2 lb-cta-btn lb-arrow-btn lb-biz-primary-btn">
             <span>Request a Consultation</span>
             <i class="fa-solid fa-arrow-right lb-cta-arrow lb-btn-arrow"></i>
           </a>
@@ -80,16 +79,16 @@
 </section>
 
 <!-- QUICK SUBPAGE JUMP STRIP -->
-<div class="bg-white border-bottom sticky-top" style="top: 0; z-index: 40;" id="bizJumpStrip">
+<div class="bg-white border-bottom sticky-top lb-jump-strip" style="top: 0; z-index: 40;" id="bizJumpStrip">
   <div class="container">
-    <div class="d-flex flex-nowrap overflow-auto gap-2 py-3 small fw-semibold" style="scrollbar-width: none;">
-      <a href="#risk-competence" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile" style="background:#f1f5f9; color:#0A2E46;">Risk &amp; Competence</a>
-      <a href="#integrated-services" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile" style="background:#f1f5f9; color:#0A2E46;">Integrated Services</a>
-      <a href="#tna-capability" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile" style="background:#f1f5f9; color:#0A2E46;">TNA &amp; Capability</a>
-      <a href="#bespoke-delivery" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile" style="background:#f1f5f9; color:#0A2E46;">Bespoke Delivery</a>
-      <a href="#multi-site-compliance" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile" style="background:#f1f5f9; color:#0A2E46;">Multi-Site Compliance</a>
-      <a href="#audit-records" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile" style="background:#f1f5f9; color:#0A2E46;">Audit-Ready Records</a>
-      <a href="#business-value" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile" style="background:#f1f5f9; color:#0A2E46;">Business Value</a>
+    <div class="d-flex flex-nowrap overflow-auto gap-2 py-3 small fw-semibold lb-jump-row" dir="ltr" style="scrollbar-width: none;">
+      <a href="#risk-competence" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile">Risk &amp; Competence</a>
+      <a href="#integrated-services" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile">Integrated Services</a>
+      <a href="#tna-capability" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile">TNA &amp; Capability</a>
+      <a href="#bespoke-delivery" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile">Bespoke Delivery</a>
+      <a href="#multi-site-compliance" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile">Multi-Site Compliance</a>
+      <a href="#audit-records" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile">Audit-Ready Records</a>
+      <a href="#business-value" class="btn btn-sm rounded-pill px-3 flex-shrink-0 lb-jump-tile">Business Value</a>
     </div>
   </div>
 </div>
@@ -431,12 +430,27 @@
     transform: translateY(-2px);
   }
 
+  /* Match primary CTA button to active Businesses green styling */
+  .lb-biz-primary-btn {
+    background-color: #22c55e !important;
+    color: #ffffff !important;
+    border: 1px solid #4ade80 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 6px 18px rgba(34, 197, 94, 0.32);
+  }
+  .lb-biz-primary-btn:hover {
+    background-color: #16a34a !important;
+    color: #ffffff !important;
+    border-color: #86efac !important;
+    box-shadow: 0 10px 24px rgba(34, 197, 94, 0.42);
+  }
+
   /* Borderless cards */
   .lb-biz-card {
     border: none !important;
   }
 
-  /* Business Value Delivered banner matching Individual outcomes banner */
+  /* Business Value Delivered banner */
   .lb-outcomes-box {
     background: linear-gradient(135deg, #0A2E46 0%, #103f5e 100%);
     border-radius: 18px;
@@ -508,13 +522,13 @@
   .lb-stack-primary {
     background-color: #22c55e;
     color: #ffffff !important;
-    border: 1px solid #22c55e;
+    border: 1px solid #4ade80;
     box-shadow: 0 6px 18px rgba(34, 197, 94, 0.28);
   }
 
   .lb-stack-primary:hover {
     background-color: #16a34a;
-    border-color: #16a34a;
+    border-color: #86efac;
   }
 
   .lb-stack-white {
@@ -532,12 +546,12 @@
   .lb-stack-green {
     background-color: #22c55e;
     color: #ffffff !important;
-    border: 1px solid #22c55e;
+    border: 1px solid #4ade80;
   }
 
   .lb-stack-green:hover {
     background-color: #16a34a;
-    border-color: #16a34a;
+    border-color: #86efac;
   }
 
   /* Card lift + icon highlight hover effect */
@@ -571,17 +585,37 @@
     background-color: rgba(34, 197, 94, 0.12) !important;
   }
 
-  /* Left-to-right auto-focus jump strip */
-  .lb-jump-tile {
-    font-weight: 600;
-    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  /* Left-to-right auto-focus jump strip in logo navy blue (#0A2E46) */
+  .lb-jump-strip .lb-jump-row {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scrollbar-width: none;
   }
-  .lb-jump-tile.is-auto-focused {
-    font-weight: 800 !important;
-    background-color: #22c55e !important;
+  .lb-jump-strip .lb-jump-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .lb-jump-strip .lb-jump-tile {
+    background-color: #f1f5f9 !important;
+    color: #0A2E46 !important;
+    border: none !important;
+    font-weight: 600 !important;
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease, outline-color 0.25s ease;
+  }
+
+  .lb-jump-strip .lb-jump-tile:hover,
+  .lb-jump-strip .lb-jump-tile.is-auto-focused {
+    background-color: #0A2E46 !important;
     color: #ffffff !important;
-    transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.32);
+    font-weight: 800 !important;
+    outline: 2px solid rgba(10, 46, 70, 0.28);
+    outline-offset: 2px;
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 6px 14px rgba(10, 46, 70, 0.3);
   }
 
   @media (max-width: 768px) {
@@ -593,121 +627,61 @@
 
 <script>
   (function () {
-    const strip = document.getElementById('bizJumpStrip');
-    if (!strip) return;
-
-    const tiles = Array.from(strip.querySelectorAll('.lb-jump-tile'));
-    if (!tiles.length) return;
-
-    let currentIndex = 0;
-    let paused = false;
-    const stepDelay = 1300;
-
-    function highlightTile(index) {
-      tiles.forEach((tile, i) => {
-        tile.classList.toggle('is-auto-focused', i === index);
-      });
+    if (window.__lbJumpStripInterval) {
+      clearInterval(window.__lbJumpStripInterval);
+      window.__lbJumpStripInterval = null;
     }
 
-    highlightTile(currentIndex);
+    function initLeftToRightStrip() {
+      const strip = document.querySelector('#bizJumpStrip, #govJumpStrip, .lb-jump-strip');
+      if (!strip) return;
 
-    setInterval(() => {
-      if (paused) return;
-      currentIndex = (currentIndex + 1) % tiles.length;
-      highlightTile(currentIndex);
-    }, stepDelay);
+      const row = strip.querySelector('.lb-jump-row') || strip.querySelector('.d-flex');
+      const tiles = Array.from(strip.querySelectorAll('a.lb-jump-tile'));
+      if (!tiles.length) return;
 
-    strip.addEventListener('mouseenter', () => {
-      paused = true;
-    });
+      let index = 0;
+      let paused = false;
 
-    strip.addEventListener('mouseleave', () => {
-      paused = false;
-    });
+      function applyFocus(activeIdx) {
+        tiles.forEach((tile, i) => {
+          tile.classList.toggle('is-auto-focused', i === activeIdx);
+        });
 
-    tiles.forEach((tile, index) => {
-      tile.addEventListener('click', () => {
-        currentIndex = index;
-        highlightTile(currentIndex);
-      });
-    });
-  })();
-</script>
-
-
-
-<style>
-  .lb-jump-strip .lb-jump-tile {
-    background-color: #f1f5f9 !important;
-    color: #0A2E46 !important;
-    border: none !important;
-    font-weight: 600 !important;
-    outline: 2px solid transparent;
-    outline-offset: 2px;
-    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease, outline-color 0.25s ease;
-  }
-
-  .lb-jump-strip .lb-jump-tile.is-auto-focused {
-    background-color: #22c55e !important;
-    color: #ffffff !important;
-    font-weight: 800 !important;
-    outline: 2px solid #0A2E46;
-    outline-offset: 2px;
-    transform: translateY(-2px) scale(1.03);
-    box-shadow: 0 6px 14px rgba(34, 197, 94, 0.35);
-  }
-</style>
-
-<script>
-  (function initJumpStrips() {
-    function start() {
-      const strips = document.querySelectorAll('.lb-jump-strip, #bizJumpStrip, #govJumpStrip');
-      strips.forEach(function (strip) {
-        if (strip.dataset.jumpInitialized === 'true') return;
-        strip.dataset.jumpInitialized = 'true';
-
-        const tiles = Array.from(strip.querySelectorAll('a'));
-        if (!tiles.length) return;
-
-        let currentIndex = 0;
-        let paused = false;
-
-        function setActive(index) {
-          tiles.forEach(function (tile, i) {
-            tile.classList.add('lb-jump-tile');
-            tile.classList.toggle('is-auto-focused', i === index);
+        const activeTile = tiles[activeIdx];
+        if (row && activeTile) {
+          const targetScrollLeft =
+            activeTile.offsetLeft - row.clientWidth / 2 + activeTile.clientWidth / 2;
+          row.scrollTo({
+            left: Math.max(0, targetScrollLeft),
+            behavior: 'smooth'
           });
         }
+      }
 
-        setActive(currentIndex);
+      applyFocus(index);
 
-        setInterval(function () {
-          if (paused) return;
-          currentIndex = (currentIndex + 1) % tiles.length;
-          setActive(currentIndex);
-        }, 1200);
+      window.__lbJumpStripInterval = setInterval(() => {
+        if (paused) return;
+        index = (index + 1) % tiles.length;
+        applyFocus(index);
+      }, 1200);
 
-        strip.addEventListener('mouseenter', function () {
-          paused = true;
-        });
+      strip.onmouseenter = () => { paused = true; };
+      strip.onmouseleave = () => { paused = false; };
 
-        strip.addEventListener('mouseleave', function () {
-          paused = false;
-        });
-
-        tiles.forEach(function (tile, index) {
-          tile.addEventListener('click', function () {
-            currentIndex = index;
-            setActive(currentIndex);
-          });
-        });
+      tiles.forEach((tile, i) => {
+        tile.onclick = () => {
+          index = i;
+          applyFocus(index);
+        };
       });
     }
 
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', start);
+      document.addEventListener('DOMContentLoaded', initLeftToRightStrip, { once: true });
     } else {
-      start();
+      initLeftToRightStrip();
     }
   })();
 </script>
