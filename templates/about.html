@@ -1438,10 +1438,7 @@
 
                 <a href="/careers" class="cta-link">
                     Explore
-                    <span class="arrow">
-                        <i class="ri-arrow-right-up-line arrow-up"></i>
-                        <i class="fa-solid fa-arrow-right arrow-right"></i>
-                    </span>
+                    <svg class="career-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 </a>
             </div>
 
@@ -1455,10 +1452,7 @@
                         <h2>Career opportunities</h2>
                         <a href="/careers" class="card-link">
                             Learn More
-                            <span class="arrow">
-                                <i class="ri-arrow-right-up-line arrow-up"></i>
-                                <i class="fa-solid fa-arrow-right arrow-right"></i>
-                            </span>
+                            <svg class="career-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                         </a>
                     </div>
                 </div>
@@ -1473,10 +1467,7 @@
                         <h2>Application <br> status</h2>
                         <a href="/careers" class="card-link">
                             Check Status
-                            <span class="arrow">
-                                <i class="ri-arrow-right-up-line arrow-up"></i>
-                                <i class="fa-solid fa-arrow-right arrow-right"></i>
-                            </span>
+                            <svg class="career-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                         </a>
                     </div>
                 </div>
@@ -1503,11 +1494,12 @@
         padding-bottom: 18px !important;
     }
 
+    /* Button: navy -> green, lift, glow */
     div.threecol-section a.cta-link,
     div.threecol-section a.card-link {
         display: inline-flex !important;
         align-items: center !important;
-        gap: 8px !important;
+        gap: 10px !important;
         white-space: nowrap !important;
         flex-shrink: 0 !important;
         position: relative !important;
@@ -1516,70 +1508,51 @@
         color: #ffffff !important;
         font-weight: 600 !important;
         font-size: 0.95rem !important;
-        padding: 11px 22px !important;
-        border-radius: 8px !important;
+        padding: 12px 22px !important;
+        border-radius: 10px !important;
         border: 1px solid #0A2E46 !important;
         box-shadow: 0 4px 12px rgba(10, 46, 70, 0.18) !important;
         text-decoration: none !important;
-        transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease !important;
+        transition: background-color 0.3s ease, border-color 0.3s ease,
+                    transform 0.3s ease, box-shadow 0.3s ease !important;
     }
 
     div.threecol-section a.cta-link:hover,
-    div.threecol-section a.cta-link:focus,
+    div.threecol-section a.cta-link:focus-visible,
     div.threecol-section a.card-link:hover,
-    div.threecol-section a.card-link:focus {
+    div.threecol-section a.card-link:focus-visible {
         background-color: #22c55e !important;
         border-color: #22c55e !important;
         color: #ffffff !important;
         transform: translateY(-2px) !important;
-        box-shadow: 0 8px 18px rgba(34, 197, 94, 0.3) !important;
+        box-shadow: 0 10px 24px rgba(34, 197, 94, 0.45) !important;
     }
 
-    div.threecol-section a.cta-link .arrow,
-    div.threecol-section a.card-link .arrow {
-        position: relative !important;
-        display: inline-flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        width: 16px !important;
-        height: 16px !important;
-    }
-
-    div.threecol-section a.cta-link .arrow .arrow-up,
-    div.threecol-section a.cta-link:hover .arrow .arrow-up,
-    div.threecol-section a.card-link .arrow .arrow-up,
-    div.threecol-section a.card-link:hover .arrow .arrow-up {
-        display: none !important;
-        opacity: 0 !important;
-    }
-
-    @keyframes careersSpin360 {
-        0% {
-            transform: rotate(0deg);
-        }
-        100% {
-            transform: rotate(360deg);
-        }
-    }
-
-    div.threecol-section a.cta-link .arrow .arrow-right,
-    div.threecol-section a.card-link .arrow .arrow-right {
-        position: static !important;
-        display: inline-flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        width: 16px !important;
-        height: 16px !important;
-        opacity: 1 !important;
+    /* Arrow: inline SVG, spins almost a full turn on hover and lands on up-right */
+    div.threecol-section svg.career-arrow {
+        display: block !important;
+        width: 18px !important;
+        height: 18px !important;
+        flex-shrink: 0;
         color: #ffffff !important;
-        transform-origin: center center !important;
+        transform-origin: center center;
         transform: rotate(0deg);
+        transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1) !important;
     }
 
-    div.threecol-section a.cta-link:hover .arrow .arrow-right,
-    div.threecol-section a.card-link:hover .arrow .arrow-right {
-        opacity: 1 !important;
-        animation: careersSpin360 0.45s cubic-bezier(0.22, 1, 0.36, 1) 1 !important;
+    div.threecol-section a.cta-link:hover svg.career-arrow,
+    div.threecol-section a.cta-link:focus-visible svg.career-arrow,
+    div.threecol-section a.card-link:hover svg.career-arrow,
+    div.threecol-section a.card-link:focus-visible svg.career-arrow {
+        transform: rotate(315deg) !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        div.threecol-section a.cta-link,
+        div.threecol-section a.card-link,
+        div.threecol-section svg.career-arrow {
+            transition: none !important;
+        }
     }
 </style>
 
@@ -2375,5 +2348,6 @@
         text-decoration: none !important;
     }
 </style>
+
 
 {% endblock %}
