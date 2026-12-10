@@ -171,7 +171,7 @@
         transform: translateX(4px) scale(1.03);
     }
 
-/* Move "Who we are" heading upward (CHANGED: -20px -> -45px) */
+    /* Move "Who we are" heading upward (CHANGED: -20px -> -45px) */
     section.about-section .text-content .who-we-are-heading {
         display: inline-block;
         cursor: pointer;
@@ -185,6 +185,12 @@
     section.about-section:hover .text-content .who-we-are-heading {
         color: #75D457 !important;
         transform: translateX(4px) scale(1.03);
+    }
+
+    /* Justify "Who we are" paragraphs across desktop and mobile */
+    section.about-section .text-content p {
+        text-align: justify !important;
+        text-justify: inter-word;
     }
 
     /* ADDED: new "Who we are" background image with navy overlay */
@@ -220,9 +226,26 @@
 
     /* ADDED: mobile fixes */
     @media (max-width: 767px) {
-        /* Keep heading in normal position so it never clips under the navbar */
+        /* Pull "Who we are" upward on mobile by reducing section top padding */
+        section.about-section {
+            padding-top: 28px !important;
+            align-items: flex-start !important;
+        }
+
+        section.about-section .text-content {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
+
         section.about-section .text-content .who-we-are-heading {
-            top: 0;
+            top: 0 !important;
+            margin-top: 0 !important;
+            margin-bottom: 14px !important;
+        }
+
+        section.about-section .text-content p {
+            text-align: justify !important;
+            text-justify: inter-word;
         }
 
         /* Darker, even overlay so text stays readable over the photo */
@@ -235,8 +258,6 @@
             display: none;
         }
     }
-
-    
 </style>
 
 <!-- WHAT WE DO (EXPANDED CONTENT & CLEAN TABS WITHOUT "FEATURED") -->
