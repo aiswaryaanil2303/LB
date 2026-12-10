@@ -226,9 +226,9 @@
 
     /* ADDED: mobile fixes */
     @media (max-width: 767px) {
-        /* Pull "Who we are" upward on mobile by reducing section top padding */
+        /* Clear the fixed mobile header without leaving a large empty gap */
         section.about-section {
-            padding-top: 28px !important;
+            padding-top: 78px !important;
             align-items: flex-start !important;
         }
 
@@ -264,8 +264,7 @@
 <section class="section-wrapper container what-we-do-section">
 
     <h2 class="fw-bold mb-3">What we do</h2>
-    <!-- CHANGED: added mx-auto text-center so the sentences are centered -->
-    <div class="mb-5 text-muted mx-auto text-center" style="max-width: 960px; line-height: 1.75;">
+    <div class="mb-5 text-muted mx-auto text-justify" style="max-width: 960px; line-height: 1.75;">
         <p>
             Lloyds Bureau delivers integrated technical services designed to protect people, assets, and the environment while supporting safe, compliant, and sustainable operations across safety-critical industries. We provide independent, risk-based solutions that support organisations throughout the full asset and operational lifecycle—from design review, procurement, and fabrication to commissioning, operation, maintenance, and decommissioning.
         </p>
@@ -2443,6 +2442,32 @@
     a:hover,
     a:focus {
         text-decoration: none !important;
+    }
+</style>
+
+<style>
+    /* Justify What we do (intro + tab descriptions), Our Quality Statement, and Our Strategic Partners */
+    section.what-we-do-section > div p,
+    section.what-we-do-section .tab-content-box > p,
+    section.quality-section .quality-text,
+    section.container.py-5 p.text-justify {
+        text-align: justify !important;
+        text-justify: inter-word;
+    }
+
+    @media (max-width: 767px) {
+        section.what-we-do-section > div p,
+        section.what-we-do-section .tab-content-box > p,
+        section.quality-section .quality-text,
+        section.container.py-5 p.text-justify {
+            text-align: justify !important;
+            text-justify: inter-word;
+        }
+
+        /* Remove manual <br> inside Our Strategic Partners so justified lines wrap cleanly on mobile */
+        section.container.py-5 p.text-justify br:not(:first-of-type) {
+            display: none;
+        }
     }
 </style>
 
