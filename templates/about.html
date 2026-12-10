@@ -167,16 +167,84 @@
     }
 
     section.about-section:hover .text-content .who-we-are-heading {
-        color: #22c55e !important;
+        color: #75D457 !important;
         transform: translateX(4px) scale(1.03);
     }
+
+/* Move "Who we are" heading upward (CHANGED: -20px -> -45px) */
+    section.about-section .text-content .who-we-are-heading {
+        display: inline-block;
+        cursor: pointer;
+        position: relative;
+        top: -45px;
+        margin-bottom: 12px !important;
+        transform-origin: left center;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    section.about-section:hover .text-content .who-we-are-heading {
+        color: #75D457 !important;
+        transform: translateX(4px) scale(1.03);
+    }
+
+    /* ADDED: new "Who we are" background image with navy overlay */
+    section.about-section {
+        position: relative;
+        background: url('/static/images/Gemini_Generated_Image_rjq782rjq782rjq7.png') center center / cover no-repeat !important;
+    }
+
+    section.about-section .overlay-blur {
+        position: absolute !important;
+        inset: 0 !important;
+        z-index: 1 !important;
+        pointer-events: none;
+        -webkit-backdrop-filter: none !important;
+        backdrop-filter: none !important;
+        background: linear-gradient(90deg, rgba(12, 51, 74, 0.88) 0%, rgba(12, 51, 74, 0.72) 50%, rgba(12, 51, 74, 0.45) 100%) !important;
+    }
+
+    section.about-section > .container {
+        position: relative;
+        z-index: 2;
+    }
+
+    /* ADDED: gap between the 4 accordion cards */
+    #aboutAccordion .accordion-item {
+        margin-bottom: 20px !important;
+        border-radius: 8px !important;
+    }
+
+    #aboutAccordion .accordion-item:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    /* ADDED: mobile fixes */
+    @media (max-width: 767px) {
+        /* Keep heading in normal position so it never clips under the navbar */
+        section.about-section .text-content .who-we-are-heading {
+            top: 0;
+        }
+
+        /* Darker, even overlay so text stays readable over the photo */
+        section.about-section .overlay-blur {
+            background: rgba(12, 51, 74, 0.86) !important;
+        }
+
+        /* Let the "Inspection & Asset Integrity" paragraph wrap naturally */
+        .what-we-do-section .tab-content-box p br {
+            display: none;
+        }
+    }
+
+    
 </style>
 
 <!-- WHAT WE DO (EXPANDED CONTENT & CLEAN TABS WITHOUT "FEATURED") -->
 <section class="section-wrapper container what-we-do-section">
 
     <h2 class="fw-bold mb-3">What we do</h2>
-    <div class="mb-5 text-muted" style="max-width: 960px; line-height: 1.75;">
+    <!-- CHANGED: added mx-auto text-center so the sentences are centered -->
+    <div class="mb-5 text-muted mx-auto text-center" style="max-width: 960px; line-height: 1.75;">
         <p>
             Lloyds Bureau delivers integrated technical services designed to protect people, assets, and the environment while supporting safe, compliant, and sustainable operations across safety-critical industries. We provide independent, risk-based solutions that support organisations throughout the full asset and operational lifecycle—from design review, procurement, and fabrication to commissioning, operation, maintenance, and decommissioning.
         </p>
@@ -252,7 +320,7 @@
                     </a>
                 </div>
                 <p>
-                    We provide independent inspection, non-destructive testing, and asset integrity management solutions that verify equipment reliability, prevent unplanned downtime, and ensure full compliance across critical industrial facilities.
+                    We provide independent inspection, non-destructive testing, and asset integrity <br>management solutions that verify equipment reliability, prevent unplanned downtime,<br> and ensure full compliance  across critical industrial facilities.
                 </p>
                 <h6 class="mt-4 mb-3 text-muted">— Core Scope</h6>
                 <ul>
@@ -767,25 +835,25 @@
         flex-shrink: 0;
         position: static !important;
         margin: 0 !important;
-        background-color: #0A2E46 !important;
+        background-color: #0C334A !important;
         color: #ffffff !important;
         font-weight: 600;
         font-size: 0.95rem;
         padding: 11px 22px;
         border-radius: 6px;
-        border: 1px solid #0A2E46 !important;
-        box-shadow: 0 4px 12px rgba(10, 46, 70, 0.16);
+        border: 1px solid #0C334A !important;
+        box-shadow: 0 4px 12px rgba(12, 51, 74, 0.16);
         text-decoration: none !important;
         transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease !important;
     }
 
     .section-wrapper .content-box .tab-learn-btn:hover,
     .section-wrapper .content-box .tab-learn-btn:focus {
-        background-color: #22c55e !important;
-        border-color: #22c55e !important;
+        background-color: #75D457 !important;
+        border-color: #75D457 !important;
         color: #ffffff !important;
         transform: translateY(-2px);
-        box-shadow: 0 6px 16px rgba(34, 197, 94, 0.32) !important;
+        box-shadow: 0 6px 16px rgba(117, 212, 87, 0.32) !important;
     }
 
     .lb-arrow-btn .lb-btn-arrow {
@@ -811,7 +879,7 @@
         gap: 14px;
         background: #f8fafc;
         border: 1px solid #e2e8f0;
-        border-left: 4px solid #0A2E46;
+        border-left: 4px solid #0C334A;
         border-radius: 10px;
         padding: 14px 16px;
         transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
@@ -819,10 +887,10 @@
 
     .wwd-v-card:hover {
         background: #ffffff;
-        border-color: #22c55e;
-        border-left-color: #22c55e;
+        border-color: #75D457;
+        border-left-color: #75D457;
         transform: translateX(4px);
-        box-shadow: 0 8px 18px rgba(34, 197, 94, 0.14);
+        box-shadow: 0 8px 18px rgba(117, 212, 87, 0.14);
     }
 
     .wwd-v-badge {
@@ -830,7 +898,7 @@
         font-size: 0.72rem;
         font-weight: 700;
         color: #16a34a;
-        background: rgba(34, 197, 94, 0.14);
+        background: rgba(117, 212, 87, 0.14);
         padding: 3px 9px;
         border-radius: 999px;
         margin-top: 2px;
@@ -838,7 +906,7 @@
 
     .wwd-v-card h6 {
         font-weight: 700;
-        color: #0A2E46;
+        color: #0C334A;
         margin-bottom: 4px;
     }
 
@@ -849,32 +917,36 @@
         margin-bottom: 0;
     }
 
-    /* Trigger "What we do" heading hover effect anywhere inside the What we do section */
+    /* Trigger "What we do" heading hover effect anywhere inside the What we do section
+       (CHANGED: added position: relative; top: -15px to move the heading slightly up) */
     section.what-we-do-section > h2 {
-        display: inline-block;
+        display: block;
+        text-align: center;
         cursor: pointer;
-        transform-origin: left center;
+        position: relative;
+        top: -15px;
+        transform-origin: center center;
         transition: color 0.25s ease, transform 0.25s ease;
     }
 
     section.what-we-do-section:hover > h2 {
-        color: #22c55e !important;
+        color: #75D457 !important;
         transform: translateX(4px) scale(1.03);
     }
 
-    /* What We Do Left Menu Arrows: Dark Navy Blue (#0A2E46) when unselected, Green (#22c55e) when selected */
+    /* What We Do Left Menu Arrows: Dark Navy Blue (#0C334A) when unselected, Green (#75D457) when selected */
     .what-we-do-body-row .left-menu .list-group-item .menu-icon {
-        color: #0A2E46 !important;
+        color: #0C334A !important;
         transition: color 0.25s ease, transform 0.25s ease !important;
     }
 
     .what-we-do-body-row .left-menu .list-group-item.active-tab .menu-icon,
     .what-we-do-body-row .left-menu .list-group-item .menu-icon.rotate-right {
-        color: #22c55e !important;
+        color: #75D457 !important;
     }
 
     .what-we-do-body-row .left-menu .list-group-item:hover .menu-icon {
-        color: #22c55e !important;
+        color: #75D457 !important;
     }
 </style>
 
@@ -936,7 +1008,7 @@
                     .quality-bg-overlay {
                         position: absolute;
                         inset: 0;
-                        background: linear-gradient(90deg, rgba(10, 46, 70, 0.94) 0%, rgba(10, 46, 70, 0.82) 55%, rgba(10, 46, 70, 0.25) 100%);
+                        background: linear-gradient(90deg, rgba(12, 51, 74, 0.94) 0%, rgba(12, 51, 74, 0.82) 55%, rgba(12, 51, 74, 0.25) 100%);
                         z-index: 1;
                         pointer-events: none;
                     }
@@ -1378,7 +1450,7 @@
 
     /* HSE Policy Button — Blue to Green Hover */
     .hse-hero .btn-main.hse-policy-btn {
-        background: #0A2E46 !important;
+        background: #0C334A !important;
         color: #ffffff !important;
         padding: 12px 24px;
         border-radius: 6px;
@@ -1390,10 +1462,10 @@
     }
 
     .hse-hero .btn-main.hse-policy-btn:hover {
-        background: #22c55e !important;
+        background: #75D457 !important;
         color: #ffffff !important;
         transform: translateY(-2px);
-        box-shadow: 0 8px 18px rgba(34, 197, 94, 0.32) !important;
+        box-shadow: 0 8px 18px rgba(117, 212, 87, 0.32) !important;
     }
 
     @media (max-width: 768px) {
@@ -1485,7 +1557,7 @@
     }
 
     .careers-story-heading:hover {
-        color: #22c55e !important;
+        color: #75D457 !important;
         transform: translateX(4px) scale(1.03);
     }
 
@@ -1504,14 +1576,14 @@
         flex-shrink: 0 !important;
         position: relative !important;
         margin: 10px 0 0 0 !important;
-        background-color: #0A2E46 !important;
+        background-color: #0C334A !important;
         color: #ffffff !important;
         font-weight: 600 !important;
         font-size: 0.95rem !important;
         padding: 12px 22px !important;
         border-radius: 10px !important;
-        border: 1px solid #0A2E46 !important;
-        box-shadow: 0 4px 12px rgba(10, 46, 70, 0.18) !important;
+        border: 1px solid #0C334A !important;
+        box-shadow: 0 4px 12px rgba(12, 51, 74, 0.18) !important;
         text-decoration: none !important;
         transition: background-color 0.3s ease, border-color 0.3s ease,
                     transform 0.3s ease, box-shadow 0.3s ease !important;
@@ -1521,11 +1593,11 @@
     div.threecol-section a.cta-link:focus-visible,
     div.threecol-section a.card-link:hover,
     div.threecol-section a.card-link:focus-visible {
-        background-color: #22c55e !important;
-        border-color: #22c55e !important;
+        background-color: #75D457 !important;
+        border-color: #75D457 !important;
         color: #ffffff !important;
         transform: translateY(-2px) !important;
-        box-shadow: 0 10px 24px rgba(34, 197, 94, 0.45) !important;
+        box-shadow: 0 10px 24px rgba(117, 212, 87, 0.45) !important;
     }
 
     /* Arrow: inline SVG, spins almost a full turn on hover and lands on up-right */
@@ -1664,7 +1736,7 @@
         <div class="row g-4 align-items-start">
 
             <!-- LEFT: text + LinkedIn link -->
-            <div class="col-lg-5" data-aos="fade-right">
+            <div class="col-12" data-aos="fade-right">
                 <div class="about-social-profile">
                     <!-- <img src="/static/images/logo.png" alt="Lloyds Bureau">
                     <div>
@@ -1684,7 +1756,7 @@
             </div>
 
             <!-- RIGHT: LinkedIn posts appear here -->
-            <div class="col-lg-7" data-aos="fade-left">
+            <div class="col-12" data-aos="fade-left">
                 <div class="linkedin-posts-box" id="linkedin-posts">
                     <div class="sk-ww-linkedin-page-post" data-embed-id="25733906"></div>
                     <script src="https://widgets.sociablekit.com/linkedin-page-posts/widget.js" defer></script>
@@ -1719,7 +1791,7 @@
     }
 
     .lb-social-subtitle:hover {
-        color: #0A2E46 !important;
+        color: #0C334A !important;
         transform: translateY(-2px);
     }
 
@@ -1760,10 +1832,14 @@
     left: 79.9%;
 }
 
-.lb-banner-icon-hotspot:hover {
-    transform: scale(1.18);
-    background-color: rgba(34, 197, 94, 0.22);
-    box-shadow: 0 0 0 2px #22c55e, 0 4px 12px rgba(10, 46, 70, 0.28);
+/* CHANGED: no green hover on the icons - they stay clickable, with no visual change */
+.lb-banner-icon-hotspot:hover,
+.lb-banner-icon-hotspot:focus,
+.lb-banner-icon-hotspot:active {
+    transform: none;
+    background-color: transparent;
+    box-shadow: none;
+    outline: none;
 }
 
     /* Hover effect on "Follow Lloyds Bureau on LinkedIn" */
@@ -1775,7 +1851,7 @@
     }
 
     .about-social-link:hover {
-        color: #22c55e !important;
+        color: #75D457 !important;
         transform: translateX(4px);
     }
 
@@ -1783,22 +1859,22 @@
         display: inline-flex !important;
         align-items: center;
         gap: 8px;
-        background-color: #0A2E46 !important;
+        background-color: #0C334A !important;
         color: #ffffff !important;
         font-weight: 600;
         font-size: 0.95rem;
         padding: 11px 22px;
         border-radius: 8px;
         text-decoration: none !important;
-        box-shadow: 0 4px 12px rgba(10, 46, 70, 0.18);
+        box-shadow: 0 4px 12px rgba(12, 51, 74, 0.18);
         transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
     }
 
     .about-cta-btn:hover {
-        background-color: #22c55e !important;
+        background-color: #75D457 !important;
         color: #ffffff !important;
         transform: translateY(-2px);
-        box-shadow: 0 8px 18px rgba(34, 197, 94, 0.3);
+        box-shadow: 0 8px 18px rgba(117, 212, 87, 0.3);
     }
 
     .linkedin-posts-box {
@@ -2049,7 +2125,7 @@
     }
 
     .explore-card:hover .overlay h5 {
-        color: #22c55e;
+        color: #75D457;
     }
 
     .learn-more {
@@ -2064,7 +2140,7 @@
     }
 
     .learn-more:hover {
-        color: #22c55e !important;
+        color: #75D457 !important;
         text-decoration: none;
     }
 
@@ -2286,7 +2362,7 @@
     .hub-img-back {
         position: absolute;
         inset: 0;
-        background: #22c55e;
+        background: #75D457;
         color: #fff;
         transform: rotateY(180deg);
         display: flex;
@@ -2302,7 +2378,7 @@
     }
 
     .hub-card:hover .hub-title {
-        color: #22c55e;
+        color: #75D457;
     }
 
     .visit-link {
