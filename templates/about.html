@@ -215,13 +215,16 @@
     }
 
     /* ADDED: gap between the 4 accordion cards */
-    #aboutAccordion .accordion-item {
-        margin-bottom: 20px !important;
-        border-radius: 8px !important;
+   /* Gap between the 4 accordion cards */
+    #aboutAccordion {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 28px !important;
     }
 
-    #aboutAccordion .accordion-item:last-child {
+    #aboutAccordion .accordion-item {
         margin-bottom: 0 !important;
+        border-radius: 8px !important;
     }
 
     /* ADDED: mobile fixes */
