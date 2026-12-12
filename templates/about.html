@@ -1146,7 +1146,8 @@
             <!-- RIGHT CONTENT -->
             <div class="col-lg-6">
                 <div class="impartiality-image-box" data-aos="flip-right">
-                    <img src="https://media.istockphoto.com/id/1262389979/photo/industrial-worker-at-factory.jpg?s=612x612&w=0&k=20&c=5CeOOSjItv4YULhDoartE7Hrf_f4KEOGJOfbCp8drNo="
+                    <!-- CHANGED: new image (file must be copied into LB/static/images/) -->
+                    <img src="/static/images/WhatsApp%20Image%202026-12-11%20at%2010.29.27%20AM.jpeg"
                         alt="Impartiality Image">
 
                     <style>
@@ -1217,8 +1218,8 @@
     </div>
 </section>
 
-<!-- OUR COMMITMENTS SECTION -->
-<section class="container py-5 mb-5 border rounded-5 no-bottom-gap" style="background-color: rgb(203, 233, 255);">
+<!-- OUR COMMITMENTS SECTION (CHANGED: expanded to full width on both sides) -->
+<section class="container-fluid py-5 mb-5 border-0 rounded-0 no-bottom-gap" style="background-color: rgb(203, 233, 255);">
     <div class="container text-center">
         <h2 class="fw-bold mb-3">Our Commitments</h2>
         <p class="commitments-text mx-auto text-justify">
@@ -1230,6 +1231,15 @@
         </p>
     </div>
 </section>
+
+<style>
+    /* Make sure the Commitments band touches both screen edges */
+    section.no-bottom-gap {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        width: 100%;
+    }
+</style>
 
 <!-- COMMITMENTS SWIPER -->
 <div class="swiper mySwiper">
@@ -1677,24 +1687,22 @@
     }
 </style>
 
-<!-- OUR STRATEGIC PARTNERS -->
-<section class="container py-5">
+<!-- OUR STRATEGIC PARTNERS (CHANGED: heading moved to the right in place of "Lloyds Bureau", section enlarged) -->
+<section class="container py-5 partners-section">
     <div class="row align-items-center">
 
-        <!-- LEFT COLUMN -->
+        <!-- LEFT: LOGO ONLY -->
         <div class="col-md-5 text-center">
-            <h2 class="heading fw-bold mb-4">Our Strategic Partners</h2>
-
             <div class="logo-rotator mx-auto">
                 <img src="/static/images/logo.png" class="rotate-logo active" alt="Lloyds Bureau logo">
                 <img src="/static/icons/3dlogo.png" class="rotate-logo" alt="Lloyds Bureau 3D logo">
             </div>
         </div>
 
-        <!-- RIGHT COLUMN -->
+        <!-- RIGHT: HEADING (moved here) + TEXT -->
         <div class="col-md-7 mt-4 mt-md-0">
-            <p class="mt-3 text-justify" style="font-size: 1.05rem; line-height: 1.85; max-width: 100%;">
-                <strong>Lloyds Bureau</strong><br>
+            <h2 class="heading fw-bold mb-3">Our Strategic Partners</h2>
+            <p class="text-justify" style="font-size: 1.15rem; line-height: 1.9; max-width: 100%;">
                 Our esteemed global partners amplify our capabilities, allowing us
                 to deliver superior quality and advanced technologies. These alliances
                 enable us to tackle a broader range of projects with precision, driving
@@ -1707,14 +1715,19 @@
 </section>
 
 <style>
+    .partners-section {
+        padding-top: 4rem !important;
+        padding-bottom: 4rem !important;
+    }
+
     .heading {
-        font-size: 1.5rem;
+        font-size: 2rem;
     }
 
     .logo-rotator {
         position: relative;
-        width: 220px;
-        height: 150px;
+        width: 300px;
+        height: 210px;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -1735,8 +1748,12 @@
 
     @media(max-width: 768px) {
         .logo-rotator {
-            width: 160px;
-            height: 120px;
+            width: 200px;
+            height: 140px;
+        }
+
+        .heading {
+            font-size: 1.6rem;
         }
     }
 </style>
@@ -1832,6 +1849,13 @@
 </section>
 
 <style>
+    /* CHANGED: white background for the LinkedIn follow section */
+    #social-presence,
+    #social-presence .about-social-profile,
+    #social-presence .col-12 {
+        background-color: #ffffff !important;
+    }
+
     /* Hover effect on subtitle */
     .lb-social-subtitle {
         display: inline-block;
@@ -2029,11 +2053,12 @@
     }
 </style>
 
-<!-- 2. EXPLORE MORE (10 CARDS) -->
+<!-- 2. EXPLORE MORE (9 CARDS) -->
 <section class="container py-5 about-spotlight" id="explore-more">
     <div class="row g-4">
         <div class="col-12">
-            <h2 class="mb-4 fw-bold">Explore more</h2>
+            <!-- CHANGED: new heading + green hover -->
+            <h2 class="mb-4 fw-bold explore-heading">Stay tuned for more insights</h2>
             <div class="row g-3">
                 <div class="col-md-4 col-sm-6" data-aos="fade-up">
                     <div class="explore-card">
@@ -2120,21 +2145,24 @@
                         </div>
                     </div>
                 </div>
-                <!-- <div class="col-md-4 col-sm-6" data-aos="fade-up">
-                    <div class="explore-card">
-                        <img src="/static/images/2148784052.jpg" class="card-img" alt="New">
-                        <div class="overlay">
-                            <h5>New</h5>
-                            <a href="/news-blogs" class="learn-more">Learn more <span class="arrow"><i class="ri-arrow-right-up-line arrow-up"></i><i class="ri-arrow-right-line arrow-right"></i></span></a>
-                        </div> -->
-                    </div>
-                </div>
             </div>
         </div>
     </div>
 </section>
 
 <style>
+    /* ADDED: Explore heading green hover */
+    .explore-heading {
+        display: inline-block;
+        cursor: pointer;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    .explore-heading:hover {
+        color: #75D457 !important;
+        transform: translateX(4px);
+    }
+
     .explore-card {
         position: relative;
         overflow: hidden;

@@ -120,15 +120,15 @@
                   <span class="lb-card-dot"></span>
                   <span class="lb-card-text">Soft Skills &amp; Human Performance Training</span>
                 </a>
-                <a href="/services" class="lb-mega-card lb-mega-new">
+                <a href="/services" class="lb-mega-card">
                   <span class="lb-card-dot"></span>
                   <span class="lb-card-text">Online Training Services</span>
                 </a>
-                <a href="/services" class="lb-mega-card lb-mega-new">
+                <a href="/services" class="lb-mega-card">
                   <span class="lb-card-dot"></span>
                   <span class="lb-card-text">AI Integration Services</span>
                 </a>
-                <a href="/services" class="lb-mega-card lb-mega-new">
+                <a href="/services" class="lb-mega-card">
                   <span class="lb-card-dot"></span>
                   <span class="lb-card-text">New</span>
                 </a>
@@ -270,10 +270,11 @@
 
       <!-- Left Links -->
       <div class="d-flex flex-wrap align-items-center who-links-group" role="navigation" aria-label="Who We Serve">
-        <a href="/partner-profile" id="whoWeServeRunningBtn" class="who-title-btn d-flex align-items-center gap-2" aria-label="Who We Serve">
+        <!-- Non-clickable label (no page opens) -->
+        <span id="whoWeServeRunningBtn" class="who-title-btn d-flex align-items-center gap-2">
           <i class="fa-solid fa-users"></i>
           <span class="who-running-word" id="whoWeServeRunningWord">Who We Serve</span>
-        </a>
+        </span>
         <span class="who-divider d-none d-sm-inline">|</span>
         <a href="/individuals" data-who-segment="individuals"
           class="who-link who-segment-link {% if request.path == '/individuals' %}is-selected-green{% endif %} d-flex align-items-center gap-2">
@@ -602,9 +603,21 @@
   .lb-mega-badge { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0A2E46; }
   .lb-mega-all-link { font-size: 13.5px; font-weight: 700; color: #0A2E46 !important; text-decoration: none; background: rgba(255, 255, 255, 0.65); padding: 4px 12px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.85); }
   .lb-mega-all-link:hover { background: #6AD053; color: #FFFFFF !important; }
-  .lb-mega-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; position: relative; z-index: 1; }
+
+  /* Mega dropdown grid: all 10 cards identical in size and style */
+  .lb-mega-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-auto-rows: 1fr;
+    align-items: stretch;
+    gap: 12px;
+    position: relative;
+    z-index: 1;
+  }
   .lb-mega-card {
-    position: relative; overflow: hidden; display: flex; align-items: flex-start; gap: 10px; padding: 14px 14px; border-radius: 12px; text-decoration: none;
+    position: relative; overflow: hidden; display: flex; align-items: flex-start; gap: 10px;
+    min-height: 72px; height: 100%; box-sizing: border-box;
+    padding: 14px 14px; border-radius: 12px; text-decoration: none;
     background: linear-gradient(145deg, rgba(255, 255, 255, 0.58), rgba(229, 236, 241, 0.34));
     backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.78);
@@ -614,7 +627,6 @@
   .lb-card-dot { width: 8px; height: 8px; border-radius: 50%; background-color: #6AD053; flex-shrink: 0; margin-top: 5px; transition: transform 0.22s ease, background-color 0.22s ease; }
   .lb-mega-card:hover { background: linear-gradient(145deg, #0A2E46, #3B5B71); color: #FFFFFF !important; border-color: rgba(106, 208, 83, 0.7); transform: translateY(-2px); box-shadow: 0 10px 22px rgba(10, 46, 70, 0.22); }
   .lb-mega-card:hover .lb-card-dot { background-color: #6AD053; transform: scale(1.25); }
-  .lb-mega-new { border-style: dashed; border-color: rgba(106, 208, 83, 0.7); }
 
   .quote-btn { background-color: #5EC84A !important; color: #FFFFFF !important; font-weight: 700; font-size: 14.5px; padding: 11px 22px; border-radius: 10px; border: none; white-space: nowrap; transition: background-color 0.25s ease, transform 0.25s ease; }
   .quote-btn:hover { background-color: #49B236 !important; color: #FFFFFF !important; transform: translateY(-1px); }
@@ -624,6 +636,7 @@
   .who-title-btn {
     background: transparent !important; border: none !important; box-shadow: none !important; padding: 0 !important;
     color: #0A2E46 !important; font-weight: 700; text-decoration: none;
+    cursor: default;
   }
   .who-running-word {
     display: inline-flex;
@@ -712,7 +725,8 @@
       padding: 12px;
       box-sizing: border-box !important;
     }
-    .lb-mega-grid { grid-template-columns: 1fr; gap: 8px; }
+    .lb-mega-grid { grid-template-columns: 1fr; grid-auto-rows: auto; gap: 8px; }
+    .lb-mega-card { min-height: 0; height: auto; }
 
     .who-links-group {
       width: 100%;

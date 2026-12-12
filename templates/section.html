@@ -434,13 +434,13 @@
     </div>
 </section>
 
-<!-- OUR SERVICES (3x3 Grid Layout Matching Reference) -->
+<!-- SERVICES AND SOLUTIONS (3x3 Grid Layout) -->
 <section class="lb-srv-grid-section mt-5 mb-5" id="ourServicesSection">
   <div class="container">
 
     <!-- Centered Heading -->
     <div class="text-center mb-4">
-      <h2 class="lb-srv-section-title">Our Services</h2>
+      <h2 class="lb-srv-section-title">Services and Solutions</h2>
       <p class="lb-srv-section-subtitle">
         Specialist inspection, engineering and training solutions for safer, stronger industrial operations
       </p>
@@ -1028,6 +1028,7 @@
   section.lb-scroll-section.is-section-open.is-section-hover .lb-srv-section-subtitle,
   section.lb-scroll-section.is-section-open.is-section-hover .lb-demanded-subtitle {
     color: #75D457 !important;
+    font-weight: 700 !important;
     transform: scale(1.04);
   }
 
@@ -1414,7 +1415,7 @@
     }
   }
 
-  /* ================= OUR SERVICES (3x3 REFERENCE GRID) ================= */
+  /* ================= SERVICES AND SOLUTIONS (3x3 GRID) ================= */
   .lb-srv-grid-section {
     font-family: 'Manrope', sans-serif;
     background-color: #F4F7FA;
@@ -1431,16 +1432,19 @@
   .lb-srv-section-subtitle {
     display: inline-block;
     font-size: clamp(0.95rem, 1.3vw, 1.125rem) !important;
+    font-weight: 400;
     color: #0C334A;
     opacity: 0.8;
     max-width: 620px;
     margin: 0 auto 28px;
     transform-origin: center center;
-    transition: transform 0.25s ease, color 0.25s ease, opacity 0.25s ease;
+    cursor: pointer;
+    transition: transform 0.25s ease, color 0.25s ease, opacity 0.25s ease, font-weight 0.25s ease;
   }
 
   .lb-srv-section-subtitle:hover {
     color: #75D457 !important;
+    font-weight: 700 !important;
     opacity: 1;
     transform: scale(1.05);
   }

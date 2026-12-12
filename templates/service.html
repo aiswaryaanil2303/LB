@@ -4,145 +4,227 @@
 {% block content %}
 <link rel="stylesheet" href="/static/css/service.css">
 
-<!-- OUR SERVICES (3x3 Grid Layout Matching Reference) -->
-<section class="lb-srv-grid-section" id="lbServicesSection">
-  <div class="container">
+<!-- OUR SERVICES: HERO SLIDER (9 cards, endless loop) -->
+<section class="lb-hs" id="lbServicesSection" aria-label="Our Services">
+  <h1 class="lb-hs-sr">Our Services</h1>
 
-    <!-- Centered Heading -->
-    <div class="text-center mb-4">
-      <h1 class="lb-srv-section-title">Our Services</h1>
-      <p class="lb-srv-section-subtitle">
-        Specialist inspection, engineering and training solutions for safer, stronger industrial operations
-      </p>
+  <div class="lb-hs-bgs" id="lbHsBgs"></div>
+  <div class="lb-hs-shade"></div>
+
+  <div class="lb-hs-inner">
+    <div class="lb-hs-copy" id="lbHsCopy">
+      <span class="lb-hs-bar"></span>
+      <p class="lb-hs-kicker" id="lbHsKicker"></p>
+      <h2 class="lb-hs-title" id="lbHsTitle"></h2>
+      <p class="lb-hs-desc" id="lbHsDesc"></p>
+      <div class="lb-hs-cta">
+        <span class="lb-hs-ico" id="lbHsIco"></span>
+        <a href="/contact" class="lb-hs-btn lb-arrow-btn">Discover Service <i class="fa-solid fa-arrow-right ms-1"></i></a>
+      </div>
     </div>
 
-    <!-- 3x3 Card Grid -->
-    <div class="row g-4">
-
-      <!-- 01 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <a href="/contact" class="lb-srv-ref-card">
-          <img src="/static/images/staticimagesservice-inspection.jpg" alt="Inspection & Asset Integrity Services">
-          <div class="lb-srv-ref-overlay"></div>
-          <div class="lb-srv-ref-content">
-            <span class="lb-srv-ref-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
-            <h3>Inspection &amp; Asset<br>Integrity Services</h3>
-          </div>
-        </a>
-      </div>
-
-      <!-- 02 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <a href="/contact" class="lb-srv-ref-card">
-          <img src="/static/images/02_Health_Safety_and_Environment_Trainings.png" alt="Health, Safety & Environment Trainings">
-          <div class="lb-srv-ref-overlay"></div>
-          <div class="lb-srv-ref-content">
-            <span class="lb-srv-ref-icon"><i class="fa-solid fa-shield-halved"></i></span>
-            <h3>Health, Safety &amp;<br>Environment Trainings</h3>
-          </div>
-        </a>
-      </div>
-
-      <!-- 03 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <a href="/contact" class="lb-srv-ref-card">
-          <img src="/static/images/03_Asset_Integrity_Training_Services.png" alt="Asset Integrity Training Services">
-          <div class="lb-srv-ref-overlay"></div>
-          <div class="lb-srv-ref-content">
-            <span class="lb-srv-ref-icon"><i class="fa-solid fa-circle-check"></i></span>
-            <h3>Asset Integrity<br>Training Services</h3>
-          </div>
-        </a>
-      </div>
-
-      <!-- 04 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <a href="/contact" class="lb-srv-ref-card">
-          <img src="/static/images/04_Workforce_Competency_Assurance_Services.png" alt="Workforce Competency Assurance Services">
-          <div class="lb-srv-ref-overlay"></div>
-          <div class="lb-srv-ref-content">
-            <span class="lb-srv-ref-icon"><i class="fa-solid fa-award"></i></span>
-            <h3>Workforce Competency<br>Assurance Services</h3>
-          </div>
-        </a>
-      </div>
-
-      <!-- 05 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <a href="/contact" class="lb-srv-ref-card">
-          <img src="/static/images/05_Onboard_Training.png" alt="Onboard Training">
-          <div class="lb-srv-ref-overlay"></div>
-          <div class="lb-srv-ref-content">
-            <span class="lb-srv-ref-icon"><i class="fa-solid fa-ship"></i></span>
-            <h3>Onboard Training</h3>
-          </div>
-        </a>
-      </div>
-
-      <!-- 06 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <a href="/contact" class="lb-srv-ref-card">
-          <img src="/static/images/06_Engineering_Consultancy_and_Technical_Certification.png" alt="Engineering Consultancy & Technical Certification">
-          <div class="lb-srv-ref-overlay"></div>
-          <div class="lb-srv-ref-content">
-            <span class="lb-srv-ref-icon"><i class="fa-solid fa-file-circle-check"></i></span>
-            <h3>Engineering Consultancy<br>&amp; Technical Certification</h3>
-          </div>
-        </a>
-      </div>
-
-      <!-- 07 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <a href="/contact" class="lb-srv-ref-card">
-          <img src="/static/images/07_Soft_Skills_and_Human_Performance_Training.png" alt="Soft Skills & Human Performance Training">
-          <div class="lb-srv-ref-overlay"></div>
-          <div class="lb-srv-ref-content">
-            <span class="lb-srv-ref-icon"><i class="fa-solid fa-users"></i></span>
-            <h3>Soft Skills &amp; Human<br>Performance Training</h3>
-          </div>
-        </a>
-      </div>
-
-      <!-- 08 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <a href="/contact" class="lb-srv-ref-card">
-          <img src="/static/images/08_Online_Training_Services.png" alt="Online Training Services">
-          <div class="lb-srv-ref-overlay"></div>
-          <div class="lb-srv-ref-content">
-            <span class="lb-srv-ref-icon"><i class="fa-solid fa-laptop"></i></span>
-            <h3>Online Training Services</h3>
-          </div>
-        </a>
-      </div>
-
-      <!-- 09 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <a href="/contact" class="lb-srv-ref-card">
-          <img src="/static/images/09_AI_Integration_Services.png" alt="AI Integration Services">
-          <div class="lb-srv-ref-overlay"></div>
-          <div class="lb-srv-ref-content">
-            <span class="lb-srv-ref-icon"><i class="fa-solid fa-microchip"></i></span>
-            <h3>AI Integration Services</h3>
-          </div>
-        </a>
-      </div>
-
+    <div class="lb-hs-rail">
+      <div class="lb-hs-track" id="lbHsTrack"></div>
     </div>
+  </div>
+
+  <div class="lb-hs-controls">
+    <button type="button" class="lb-hs-arrow" id="lbHsPrev" aria-label="Previous service"><i class="fa-solid fa-chevron-left"></i></button>
+    <button type="button" class="lb-hs-arrow" id="lbHsNext" aria-label="Next service"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="lb-hs-progress"><span id="lbHsFill"></span></div>
+    <div class="lb-hs-count" id="lbHsCount">1</div>
   </div>
 </section>
 
 <script>
   (function () {
-    const srvSection = document.getElementById('lbServicesSection');
+    var services = [
+      { t: "Inspection & Asset Integrity Services", k: "Inspection", i: "/static/images/01_Inspection_and_Asset_Integrity_Services.webp", f: "/static/images/staticimagesservice-inspection.jpg", pos: "68% center", ic: "fa-magnifying-glass", d: "Specialist inspection and asset integrity solutions that keep industrial assets safe, compliant and reliable." },
+      { t: "Health, Safety & Environment Trainings", k: "HSE Training", i: "/static/images/02_Health_Safety_and_Environment_Trainings.webp", f: "/static/images/02_Health_Safety_and_Environment_Trainings.png", pos: "66% center", ic: "fa-shield-halved", d: "Accredited health, safety and environment training that builds safer workplaces and stronger safety culture." },
+      { t: "Asset Integrity Training Services", k: "Asset Integrity", i: "/static/images/03_Asset_Integrity_Training_Services.webp", f: "/static/images/03_Asset_Integrity_Training_Services.png", pos: "70% center", ic: "fa-circle-check", d: "Practical training in corrosion, integrity management and inspection for technical teams." },
+      { t: "Workforce Competency Assurance Services", k: "Competency", i: "/static/images/04_Workforce_Competency_Assurance_Services.webp", f: "/static/images/04_Workforce_Competency_Assurance_Services.png", pos: "68% center", ic: "fa-award", d: "Assess, verify and certify workforce competence against recognised industry standards." },
+      { t: "Onboard Training", k: "Onboard", i: "/static/images/05_Onboard_Training.webp", f: "/static/images/05_Onboard_Training.png", pos: "68% center", ic: "fa-ship", d: "Training delivered where your crew works, tailored to vessels, rigs and operational sites." },
+      { t: "Engineering Consultancy & Technical Certification", k: "Engineering", i: "/static/images/06_Engineering_Consultancy_and_Technical_Certification.webp", f: "/static/images/06_Engineering_Consultancy_and_Technical_Certification.png", pos: "55% center", ic: "fa-file-circle-check", d: "Engineering consultancy and technical certification to support safe, compliant operations." },
+      { t: "Soft Skills & Human Performance Training", k: "Human Performance", i: "/static/images/07_Soft_Skills_and_Human_Performance_Training.webp", f: "/static/images/07_Soft_Skills_and_Human_Performance_Training.png", pos: "56% center", ic: "fa-users", d: "Develop communication, leadership and human performance skills that improve safety and teamwork." },
+      { t: "Online Training Services", k: "Online", i: "/static/images/08_Online_Training_Services.webp", f: "/static/images/08_Online_Training_Services.png", pos: "62% center", ic: "fa-laptop", d: "Flexible online courses that let your teams learn and certify from anywhere." },
+      { t: "AI Integration Services", k: "AI", i: "/static/images/09_AI_Integration_Services.webp", f: "/static/images/09_AI_Integration_Services.png", pos: "70% center", ic: "fa-microchip", d: "Practical AI integration to streamline inspection, reporting and training workflows." }
+    ];
+
+    var total = services.length;
+    var bgs = document.getElementById('lbHsBgs');
+    var track = document.getElementById('lbHsTrack');
+    var kicker = document.getElementById('lbHsKicker');
+    var title = document.getElementById('lbHsTitle');
+    var desc = document.getElementById('lbHsDesc');
+    var ico = document.getElementById('lbHsIco');
+    var copy = document.getElementById('lbHsCopy');
+    var fill = document.getElementById('lbHsFill');
+    var count = document.getElementById('lbHsCount');
+    var section = document.getElementById('lbServicesSection');
+    if (!bgs || !track) return;
+
+    var active = 0, busy = false;
+
+    function esc(s) { return s.replace(/&/g, '&amp;'); }
+
+    function candidates(s) {
+      var base = s.i.replace(/\.[A-Za-z0-9]+$/, '');
+      var list = [s.i, s.f, base + '.webp', base + '.png', base + '.jpg', base + '.jpeg'];
+      var seen = {}, out = [];
+      list.forEach(function (u) { if (u && !seen[u]) { seen[u] = 1; out.push(u); } });
+      return out;
+    }
+
+    function resolveImage(n, d) {
+      var s = services[n];
+      var list = candidates(s), k = 0;
+      (function tryNext() {
+        if (k >= list.length) { return; }
+        var url = list[k++];
+        var im = new Image();
+        im.onload = function () {
+          s.i = url;
+          d.style.backgroundImage = "url('" + url + "')";
+          var thumbs = document.querySelectorAll('.lb-hs-card[data-n="' + n + '"] img');
+          for (var q = 0; q < thumbs.length; q++) { thumbs[q].src = url; }
+        };
+        im.onerror = tryNext;
+        im.src = url;
+      })();
+    }
+
+    services.forEach(function (s, n) {
+      if (!s.f) { s.f = s.i; }
+      if (!s.pos) { s.pos = "70% center"; }
+      var d = document.createElement('div');
+      d.className = 'lb-hs-bg' + (n === 0 ? ' is-on' : '');
+      d.style.backgroundImage = "url('" + s.i + "')";
+      d.style.backgroundPosition = s.pos;
+      bgs.appendChild(d);
+
+      resolveImage(n, d);
+    });
+    var bgEls = bgs.children;
+
+    function card(n) {
+      var s = services[n];
+      var a = document.createElement('button');
+      a.type = 'button';
+      a.className = 'lb-hs-card';
+      a.setAttribute('data-n', n);
+      a.setAttribute('aria-label', s.t);
+
+      var im = document.createElement('img');
+      im.alt = '';
+      im.style.objectPosition = s.pos;
+      im.addEventListener('load', function () { im.classList.add('is-ok'); });
+      im.addEventListener('error', function () { im.classList.remove('is-ok'); });
+      im.src = s.i;
+      a.appendChild(im);
+
+      var tx = document.createElement('span');
+      tx.className = 'lb-hs-card-txt';
+      tx.innerHTML = '<small>' + esc(s.k) + '</small><b>' + esc(s.t) + '</b>';
+      a.appendChild(tx);
+
+      a.addEventListener('click', function () { goTo(n, a); start(); });
+      return a;
+    }
+
+    function stepWidth() {
+      var c = track.firstElementChild;
+      if (!c) return 0;
+      var gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 0;
+      return c.getBoundingClientRect().width + gap;
+    }
+
+    function renderTrack() {
+      track.innerHTML = '';
+      for (var k = 1; k <= total * 2; k++) { track.appendChild(card((active + k) % total)); }
+    }
+
+    function setText() {
+      var s = services[active];
+      copy.classList.remove('is-in');
+      void copy.offsetWidth;
+      kicker.textContent = s.k;
+      title.textContent = s.t;
+      desc.textContent = s.d;
+      ico.innerHTML = '<i class="fa-solid ' + s.ic + '"></i>';
+      copy.classList.add('is-in');
+      count.textContent = active + 1;
+      for (var n = 0; n < bgEls.length; n++) { bgEls[n].classList.toggle('is-on', n === active); }
+      fill.style.width = ((active + 1) / total * 100) + '%';
+    }
+
+    var DELAY = 4500, timer = null;
+
+    function slideBy(steps, newActive) {
+      if (busy || steps < 1) return;
+      busy = true;
+      active = newActive;
+      setText();
+      var w = stepWidth();
+      track.style.transition = 'transform .6s cubic-bezier(.22,1,.36,1)';
+      track.style.transform = 'translateX(' + (-w * steps) + 'px)';
+      setTimeout(function () {
+        track.style.transition = 'none';
+        track.style.transform = 'none';
+        for (var k = 0; k < steps; k++) { track.appendChild(track.firstElementChild); }
+        busy = false;
+      }, 620);
+    }
+
+    function next() { slideBy(1, (active + 1) % total); }
+
+    function prev() {
+      if (busy) return;
+      busy = true;
+      active = (active - 1 + total) % total;
+      setText();
+      var w = stepWidth();
+      track.style.transition = 'none';
+      track.insertBefore(track.lastElementChild, track.firstElementChild);
+      track.style.transform = 'translateX(' + (-w) + 'px)';
+      void track.offsetWidth;
+      track.style.transition = 'transform .6s cubic-bezier(.22,1,.36,1)';
+      track.style.transform = 'none';
+      setTimeout(function () { busy = false; }, 620);
+    }
+
+    function goTo(n, el) {
+      if (n === active || busy) return;
+      var idx = Array.prototype.indexOf.call(track.children, el);
+      slideBy(idx + 1, n);
+    }
+
+    function start() { stop(); timer = setInterval(next, DELAY); }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+
+    document.getElementById('lbHsNext').addEventListener('click', function () { next(); start(); });
+    document.getElementById('lbHsPrev').addEventListener('click', function () { prev(); start(); });
+
+    section.addEventListener('mouseenter', stop);
+    section.addEventListener('mouseleave', start);
+
+    var tx = 0;
+    section.addEventListener('touchstart', function (e) { tx = e.changedTouches[0].screenX; }, { passive: true });
+    section.addEventListener('touchend', function (e) {
+      var d = e.changedTouches[0].screenX - tx;
+      if (Math.abs(d) > 45) { if (d < 0) { next(); } else { prev(); } start(); }
+    }, { passive: true });
+
+    document.addEventListener('visibilitychange', function () { if (document.hidden) { stop(); } else { start(); } });
+
+    renderTrack();
+    setText();
+    start();
 
     function resetServicesOffset() {
-      if (srvSection) {
-        srvSection.style.setProperty('margin-top', '0px', 'important');
-      }
+      section.style.setProperty('margin-top', '0px', 'important');
       document.body.style.removeProperty('overflow');
       document.documentElement.style.removeProperty('overflow');
     }
-
     resetServicesOffset();
     window.addEventListener('load', resetServicesOffset);
     window.addEventListener('pageshow', resetServicesOffset);
@@ -150,116 +232,108 @@
 </script>
 
 <style>
-  /* ================= OUR SERVICES (3x3 REFERENCE GRID) ================= */
-  #lbServicesSection,
-  .lb-srv-grid-section {
+  /* ================= SERVICES HERO SLIDER ================= */
+  .lb-hs {
+    position: relative;
     font-family: 'Manrope', sans-serif;
-    background-color: #F4F7FA;
+    height: clamp(640px, 90vh, 820px);
     margin-top: 0 !important;
-    padding: 40px 0 64px !important;
+    overflow: hidden;
+    background: #0A2E46;
+    color: #FFFFFF;
   }
+  .lb-hs-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  .lb-hs-bgs, .lb-hs-bg, .lb-hs-shade { position: absolute; inset: 0; }
+  .lb-hs-bg {
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transform: scale(1.06);
+    transition: opacity .9s ease, transform 6s ease;
+  }
+  .lb-hs-bg.is-on { opacity: 1; transform: scale(1); }
+  .lb-hs-shade {
+    background: linear-gradient(90deg, rgba(10, 46, 70, 0.94) 0%, rgba(10, 46, 70, 0.72) 38%, rgba(10, 46, 70, 0.12) 100%),
+                linear-gradient(0deg, rgba(10, 46, 70, 0.65) 0%, rgba(10, 46, 70, 0) 40%);
+  }
+
+  .lb-hs-inner {
+    position: relative; z-index: 2; height: 100%;
+    display: flex; flex-direction: row; align-items: flex-end; justify-content: space-between; gap: 28px;
+    padding: 0 104px 34px 56px;
+  }
+
+  .lb-hs-copy { max-width: 470px; flex-shrink: 0; align-self: center; padding-bottom: 60px; }
+  .lb-hs-bar { display: block; width: 34px; height: 3px; background: #6AD053; margin-bottom: 14px; }
+  .lb-hs-kicker { font-size: 15px; font-weight: 600; letter-spacing: .04em; margin: 0 0 6px; color: #FFFFFF; opacity: .9; }
+  .lb-hs-title { font-size: clamp(32px, 4.4vw, 62px); font-weight: 800; line-height: 1.05; text-transform: uppercase; margin: 0 0 16px; color: #FFFFFF; }
+  .lb-hs-desc { font-size: 15px; line-height: 1.6; color: rgba(255, 255, 255, .88); margin: 0 0 22px; }
+  .lb-hs-cta { display: flex; align-items: center; gap: 14px; }
+  .lb-hs-ico {
+    width: 38px; height: 38px; border-radius: 50%; background: #6AD053; color: #0A2E46;
+    display: inline-flex; align-items: center; justify-content: center; font-size: 14px;
+  }
+  .lb-hs-btn {
+    border: 1.5px solid rgba(255, 255, 255, .85); color: #FFFFFF !important; text-decoration: none;
+    font-size: 13px; font-weight: 700; padding: 10px 20px; border-radius: 30px;
+    transition: background-color .25s ease, border-color .25s ease, color .25s ease;
+  }
+  .lb-hs-btn:hover { background: #6AD053; border-color: #6AD053; color: #0A2E46 !important; }
+  .lb-hs-btn i { display: inline-block; transition: transform .45s cubic-bezier(.22, 1, .36, 1); }
+  .lb-hs-btn:hover i { transform: rotate(360deg); }
+
+  .lb-hs-copy > * { opacity: 0; transform: translateY(18px); }
+  .lb-hs-copy.is-in > * { animation: lbHsRise .7s cubic-bezier(.22, 1, .36, 1) forwards; }
+  .lb-hs-copy.is-in > :nth-child(2) { animation-delay: .06s; }
+  .lb-hs-copy.is-in > :nth-child(3) { animation-delay: .12s; }
+  .lb-hs-copy.is-in > :nth-child(4) { animation-delay: .18s; }
+  .lb-hs-copy.is-in > :nth-child(5) { animation-delay: .24s; }
+  @keyframes lbHsRise { to { opacity: 1; transform: none; } }
+
+  .lb-hs-rail { flex: 1 1 auto; min-width: 0; max-width: 900px; align-self: flex-end; margin-left: auto; overflow: hidden; padding: 16px 0 14px; box-sizing: border-box; }
+  .lb-hs-track { display: flex; gap: 16px; width: max-content; will-change: transform; }
+  .lb-hs-card {
+    position: relative; flex: 0 0 auto; width: 190px; height: 250px; padding: 0; border: 0;
+    border-radius: 16px; overflow: hidden; cursor: pointer; background: #0A2E46;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .35); text-align: left;
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+  .lb-hs-card:hover { transform: translateY(-6px); box-shadow: 0 20px 38px rgba(0, 0, 0, .45); }
+  .lb-hs-card img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity .3s ease; }
+  .lb-hs-card img.is-ok { opacity: 1; }
+  .lb-hs-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(10, 46, 70, .92) 0%, rgba(10, 46, 70, 0) 62%); }
+  .lb-hs-card-txt { position: absolute; left: 12px; right: 10px; bottom: 12px; z-index: 1; color: #FFFFFF; display: block; }
+  .lb-hs-card-txt small { display: block; font-size: 11px; font-weight: 600; opacity: .85; margin-bottom: 3px; }
+  .lb-hs-card-txt b { display: block; font-size: 13.5px; font-weight: 800; line-height: 1.2; text-transform: uppercase; }
+
+  .lb-hs-controls {
+    position: absolute; z-index: 3; left: 56px; right: auto; bottom: 44px;
+    display: flex; align-items: center; justify-content: flex-start; gap: 14px;
+  }
+  .lb-hs-arrow {
+    width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, .6);
+    background: rgba(10, 46, 70, .35); color: #FFFFFF; font-size: 14px; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center;
+    transition: background-color .25s ease, border-color .25s ease, color .25s ease;
+  }
+  .lb-hs-arrow:hover { background: #6AD053; border-color: #6AD053; color: #0A2E46; }
+  .lb-hs-progress { flex: 0 1 200px; height: 3px; background: rgba(255, 255, 255, .3); border-radius: 2px; overflow: hidden; }
+  .lb-hs-progress span { display: block; height: 100%; width: 0; background: #6AD053; transition: width .6s ease; }
+    .lb-hs-count { font-size: 34px; font-weight: 800; line-height: 1; min-width: 36px; text-align: left; }
 
   @media (max-width: 991px) {
-    #lbServicesSection,
-    .lb-srv-grid-section {
-      padding-top: 26px !important;
-      padding-bottom: 48px !important;
-    }
-  }
-
-  .lb-srv-section-title {
-    font-size: clamp(28px, 2.8vw, 36px);
-    font-weight: 800;
-    color: #0A2E46;
-    margin-bottom: 8px;
-  }
-
-  .lb-srv-section-subtitle {
-    font-size: 14px;
-    color: #5C7282;
-    max-width: 640px;
-    margin: 0 auto 32px;
-  }
-
-  .lb-srv-ref-card {
-    position: relative;
-    display: block;
-    height: 195px;
-    border-radius: 14px;
-    overflow: hidden;
-    text-decoration: none;
-    background-color: #0A2E46;
-    box-shadow: 0 8px 22px rgba(10, 46, 70, 0.12);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-  }
-
-  .lb-srv-ref-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 16px 32px rgba(10, 46, 70, 0.22);
-  }
-
-  .lb-srv-ref-card img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: right center;
-    display: block;
-    transition: transform 0.45s ease;
-  }
-
-  .lb-srv-ref-card:hover img {
-    transform: scale(1.06);
-  }
-
-  .lb-srv-ref-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      90deg,
-      rgba(10, 46, 70, 0.94) 0%,
-      rgba(10, 46, 70, 0.78) 46%,
-      rgba(10, 46, 70, 0.12) 100%
-    );
-    z-index: 1;
-  }
-
-  .lb-srv-ref-content {
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 20px 22px;
-  }
-
-  .lb-srv-ref-icon {
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    border: 1.5px solid rgba(255, 255, 255, 0.75);
-    background: rgba(10, 46, 70, 0.45);
-    color: #FFFFFF;
-    font-size: 13px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 12px;
-    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
-  }
-
-  .lb-srv-ref-card:hover .lb-srv-ref-icon {
-    background-color: #6AD053;
-    border-color: #6AD053;
-    color: #0A2E46;
-  }
-
-  .lb-srv-ref-content h3 {
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 1.32;
-    color: #FFFFFF;
-    margin: 0;
+    .lb-hs { height: clamp(620px, 92vh, 760px); }
+    .lb-hs-inner { flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 18px; padding: 34px 0 84px 20px; }
+    .lb-hs-copy { max-width: 100%; padding-right: 20px; align-self: flex-start; padding-bottom: 0; }
+    .lb-hs-desc { font-size: 14px; }
+    .lb-hs-rail { width: 100%; max-width: none; flex: 0 0 auto; align-self: stretch; margin-left: 0; padding: 12px 0 20px; }
+    .lb-hs-card { width: 125px; height: 175px; border-radius: 13px; }
+    .lb-hs-card-txt b { font-size: 11px; }
+    .lb-hs-card-txt small { font-size: 10px; }
+    .lb-hs-controls { left: 20px; right: 20px; bottom: 20px; }
+    .lb-hs-progress { flex: 1 1 auto; }
+    .lb-hs-count { font-size: 28px; }
   }
 </style>
 
@@ -272,42 +346,42 @@
     </div>
 
     <div class="row g-4">
-      <div class="col-md-6 col-lg-3">
-        <div class="card border-0 shadow-sm h-100">
-          <div class="card-body text-center">
-            <i class="ri-global-line fs-2 text-success"></i>
-            <h5 class="mt-3">Global Recognition</h5>
-            <p class="text-muted">Internationally recognized certifications and accreditations</p>
+      <div class="col-12 col-md-6" data-aos="zoom-in" data-aos-delay="60">
+        <div class="role-card why-card h-100">
+          <div class="role-icon-wrap"><i class="fa-solid fa-earth-americas role-icon" aria-hidden="true"></i></div>
+          <div>
+            <p class="role-text">Global Recognition</p>
+            <p class="why-text">Internationally recognized certifications and accreditations</p>
           </div>
         </div>
       </div>
 
-      <div class="col-md-6 col-lg-3">
-        <div class="card border-0 shadow-sm h-100">
-          <div class="card-body text-center">
-            <i class="ri-team-line fs-2 text-success"></i>
-            <h5 class="mt-3">Expert Team</h5>
-            <p class="text-muted">Highly qualified professionals with industry expertise</p>
+      <div class="col-12 col-md-6" data-aos="zoom-in" data-aos-delay="120">
+        <div class="role-card why-card h-100">
+          <div class="role-icon-wrap"><i class="fa-solid fa-users-gear role-icon" aria-hidden="true"></i></div>
+          <div>
+            <p class="role-text">Expert Team</p>
+            <p class="why-text">Highly qualified professionals with industry expertise</p>
           </div>
         </div>
       </div>
 
-      <div class="col-md-6 col-lg-3">
-        <div class="card border-0 shadow-sm h-100">
-          <div class="card-body text-center">
-            <i class="ri-customer-service-2-line fs-2 text-success"></i>
-            <h5 class="mt-3">24/7 Support</h5>
-            <p class="text-muted">Round-the-clock customer support and assistance</p>
+      <div class="col-12 col-md-6" data-aos="zoom-in" data-aos-delay="180">
+        <div class="role-card why-card h-100">
+          <div class="role-icon-wrap"><i class="fa-solid fa-headset role-icon" aria-hidden="true"></i></div>
+          <div>
+            <p class="role-text">24/7 Support</p>
+            <p class="why-text">Round-the-clock customer support and assistance</p>
           </div>
         </div>
       </div>
 
-      <div class="col-md-6 col-lg-3">
-        <div class="card border-0 shadow-sm h-100">
-          <div class="card-body text-center">
-            <i class="ri-timer-line fs-2 text-success"></i>
-            <h5 class="mt-3">Quick Turnaround</h5>
-            <p class="text-muted">Efficient processes ensuring timely certification</p>
+      <div class="col-12 col-md-6" data-aos="zoom-in" data-aos-delay="240">
+        <div class="role-card why-card h-100">
+          <div class="role-icon-wrap"><i class="fa-solid fa-stopwatch role-icon" aria-hidden="true"></i></div>
+          <div>
+            <p class="role-text">Quick Turnaround</p>
+            <p class="why-text">Efficient processes ensuring timely certification</p>
           </div>
         </div>
       </div>
@@ -315,59 +389,84 @@
   </div>
 </section>
 
-<!-- Quality Statement Section -->
-<section class="quality-section py-5">
-  <div class="container-fluid px-5">
-    <div class="row align-items-center">
-      <div class="col-md-5 mb-4 mb-md-0" data-aos="flip-right">
-        <img
-          src="https://plus.unsplash.com/premium_photo-1661962457945-5c1aabee6df4?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZmlyZSUyMHNhZmV0eXxlbnwwfHwwfHx8MA%3D%3D"
-          class="img-fluid rounded shadow-lg left-quality-img" alt="Quality Statement">
-      </div>
+<!-- OUR QUALITY STATEMENT (same design as About Us) -->
+<section class="quality-section py-5 position-relative overflow-hidden"
+    style="background: url('/static/images/0d401789-6932-4a44-8c1d-b86cb3e44c0b.webp') right center / cover no-repeat;">
+    <div class="quality-bg-overlay"></div>
 
-      <div class="col-md-7 text-white ps-md-5 position-relative">
-        <img src="/static/images/double-quotes.png" class="quote-bg" alt="">
-        <h2 class="fw-bold mb-4 animate-bold" id="qualityTitle">Our Quality Statement</h2>
+    <div class="container position-relative py-4" style="z-index: 2;">
+        <div class="row justify-content-start">
+            <div class="col-lg-7 text-white text-start">
 
-        <style>
-          .animate-bold span { font-weight: 400; opacity: 0.6; transition: all 0.3s ease; }
-          .animate-bold span.bold { font-weight: 700; opacity: 1; }
-        </style>
+                <h2 class="fw-bold mb-4 animate-bold" id="qualityTitle">Our Quality Statement</h2>
 
-        <script>
-          document.addEventListener("DOMContentLoaded", () => {
-            const title = document.getElementById("qualityTitle");
-            if (!title) return;
-            const text = title.innerText;
-            title.innerHTML = text.split("").map(char => `<span>${char}</span>`).join("");
-            const letters = title.querySelectorAll("span");
+                <style>
+                    .quality-bg-overlay {
+                        position: absolute;
+                        inset: 0;
+                        background: linear-gradient(90deg, rgba(12, 51, 74, 0.94) 0%, rgba(12, 51, 74, 0.82) 55%, rgba(12, 51, 74, 0.25) 100%);
+                        z-index: 1;
+                        pointer-events: none;
+                    }
 
-            function animateLetters() {
-              letters.forEach((letter, index) => {
-                setTimeout(() => letter.classList.add("bold"), index * 80);
-              });
-              setTimeout(() => {
-                letters.forEach(letter => letter.classList.remove("bold"));
-                animateLetters();
-              }, letters.length * 80 + 500);
-            }
-            animateLetters();
-          });
-        </script>
+                    .animate-bold span {
+                        font-weight: 400;
+                        opacity: 0.6;
+                        transition: all 0.3s ease;
+                    }
 
-        <p class="quality-text text-justify">
-          “At LLOYDS BUREAU, we set the standard for excellence in every facet of our operations.
-          We are dedicated to continuous improvement, utilizing cutting-edge technology,
-          and adhering to the highest industry standards. Our unwavering commitment to
-          quality drives us to deliver precision-engineered solutions and a comprehensive
-          range of services, including structural design analysis, inspection, testing, repair,
-          and training, all supported by competent resources and well-defined practices.
-          Our pursuit of excellence ensures the safety, satisfaction, and success of our valued
-          clients, as we forge a sustainable future together.”
-        </p>
-      </div>
+                    .animate-bold span.bold {
+                        font-weight: 700;
+                        opacity: 1;
+                    }
+
+                    section.quality-section .quality-text {
+                        color: #ffffff;
+                        font-size: 1.05rem;
+                        line-height: 1.8;
+                        text-align: justify;
+                        text-justify: inter-word;
+                    }
+                </style>
+
+                <script>
+                    document.addEventListener("DOMContentLoaded", () => {
+                        const title = document.getElementById("qualityTitle");
+                        if (!title) return;
+                        const text = title.innerText;
+
+                        title.innerHTML = text
+                            .split("")
+                            .map(char => `<span>${char}</span>`)
+                            .join("");
+
+                        const letters = title.querySelectorAll("span");
+
+                        function animateLetters() {
+                            letters.forEach((letter, index) => {
+                                setTimeout(() => {
+                                    letter.classList.add("bold");
+                                }, index * 80);
+                            });
+
+                            setTimeout(() => {
+                                letters.forEach(letter => letter.classList.remove("bold"));
+                                animateLetters();
+                            }, letters.length * 80 + 500);
+                        }
+
+                        animateLetters();
+                    });
+                </script>
+
+                <p class="quality-text text-justify mb-0">
+                    Lloyds Bureau is committed to delivering services that consistently meet the highest standards of quality, integrity, and technical excellence.
+                    Quality is embedded in every aspect of our operations—from governance and service design to delivery, verification, and continual improvement. We operate through structured quality management systems, defined procedures, and controlled processes to ensure that all inspection, training, certification, and consultancy services are delivered competently, consistently, and transparently.
+                </p>
+
+            </div>
+        </div>
     </div>
-  </div>
 </section>
 
 <!-- Roles section -->
@@ -390,7 +489,7 @@
     </div>
     <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="90">
       <div class="role-card h-100">
-        <div class="role-icon-wrap"><i class="fa-solid fa-person-hiking role-icon" aria-hidden="true"></i></div>
+        <div class="role-icon-wrap"><i class="fa-solid fa-weight-hanging role-icon" aria-hidden="true"></i></div>
         <p class="role-text">Rigger</p>
       </div>
     </div>
@@ -408,7 +507,7 @@
     </div>
     <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="180">
       <div class="role-card h-100">
-        <div class="role-icon-wrap"><i class="fa-solid fa-tower-cell role-icon" aria-hidden="true"></i></div>
+        <div class="role-icon-wrap"><svg class="role-icon role-icon-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v18M12 3v18M19 3v18M5 6h14M5 12h14M5 18h14M5 12l7 6M12 12l-7 6M12 6l7 6M19 6l-7 6"/></svg></div>
         <p class="role-text">Scaffolder</p>
       </div>
     </div>
@@ -436,6 +535,24 @@
         <p class="role-text">Rope Access Technician</p>
       </div>
     </div>
+    <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="330">
+      <div class="role-card h-100">
+        <div class="role-icon-wrap"><i class="fa-solid fa-circle-plus role-icon" aria-hidden="true"></i></div>
+        <p class="role-text">New</p>
+      </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4" data-aos="flip-down" data-aos-delay="360">
+      <div class="role-card h-100">
+        <div class="role-icon-wrap"><i class="fa-solid fa-circle-plus role-icon" aria-hidden="true"></i></div>
+        <p class="role-text">New</p>
+      </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="390">
+      <div class="role-card h-100">
+        <div class="role-icon-wrap"><i class="fa-solid fa-circle-plus role-icon" aria-hidden="true"></i></div>
+        <p class="role-text">New</p>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -453,6 +570,9 @@
   .role-icon-wrap { width: 60px; height: 60px; border-radius: 12px; display: grid; place-items: center; background: linear-gradient(180deg, rgba(26, 158, 219, 0.08), rgba(117, 213, 71, 0.03)); }
   .role-icon { color: #0C334A; font-size: 1.5rem; }
   .role-text { color: #0C334A; font-weight: 700; font-size: 1.02rem; margin: 0; }
+  .role-icon-svg { width: 1.5rem; height: 1.5rem; display: block; }
+  .why-card .role-icon-wrap { flex-shrink: 0; }
+  .why-text { color: #586573; font-size: .9rem; line-height: 1.5; margin: 4px 0 0; }
 </style>
 
 <!-- Call to Action Section -->
