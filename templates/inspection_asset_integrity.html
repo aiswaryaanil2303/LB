@@ -1,0 +1,1095 @@
+{% extends 'base.html' %}
+{% block title %}Inspection &amp; Asset Integrity Services | L B Certifications Pvt. Ltd{% endblock %}
+
+{% block content %}
+
+<!-- 1. HERO SECTION -->
+<section class="iai-hero position-relative overflow-hidden text-white">
+  <!-- Full-width refinery / industrial plant background -->
+  <div class="iai-hero-bg" aria-hidden="true"></div>
+  <!-- Dark navy gradient overlay -->
+  <div class="iai-hero-overlay" aria-hidden="true"></div>
+  <!-- Technical grid + green highlight lines -->
+  <div class="iai-hero-grid" aria-hidden="true"></div>
+
+  <!-- Sweeping green highlight contour SVG -->
+  <svg class="iai-hero-curve" viewBox="0 0 1440 680" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="iaiGreenLine" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#75D457" stop-opacity="0.95" />
+        <stop offset="60%" stop-color="#91DD79" stop-opacity="0.75" />
+        <stop offset="100%" stop-color="#ACE59A" stop-opacity="0.4" />
+      </linearGradient>
+    </defs>
+    <path d="M -20 620 C 380 620, 620 430, 740 0" fill="none" stroke="url(#iaiGreenLine)" stroke-width="3.5" class="iai-curve-stroke" />
+    <path d="M -20 644 C 400 644, 650 450, 772 0" fill="none" stroke="#75D457" stroke-opacity="0.3" stroke-width="1.5" />
+    <path d="M 0 676 Q 720 640 1440 672" fill="none" stroke="#75D457" stroke-opacity="0.6" stroke-width="3" />
+  </svg>
+
+  <!-- Technical inspection animation overlay on plant area -->
+  <div class="iai-tech-stage d-none d-lg-block" aria-hidden="true">
+    <div class="iai-scan-beam"></div>
+    <div class="iai-reticle iai-reticle-1">
+      <span class="iai-reticle-ring"></span>
+      <span class="iai-reticle-dot"></span>
+    </div>
+    <div class="iai-reticle iai-reticle-2">
+      <span class="iai-reticle-ring"></span>
+      <span class="iai-reticle-dot"></span>
+    </div>
+    <div class="iai-reticle iai-reticle-3">
+      <span class="iai-reticle-ring"></span>
+      <span class="iai-reticle-dot"></span>
+    </div>
+  </div>
+
+  <div class="container position-relative iai-hero-container">
+    <div class="row align-items-center">
+      <div class="col-lg-7 col-xl-6" data-aos="fade-up">
+        <h1 class="iai-hero-title mb-3">
+          Inspection &amp;<br>
+          <span class="iai-text-green">Asset Integrity Services</span>
+        </h1>
+
+        <p class="iai-hero-sub mb-4">
+          Ensuring Safety. Protecting Assets. Maintaining Operational Reliability.
+        </p>
+
+        <div class="iai-hero-intro mb-4">
+          <p class="mb-3">
+            Lloyds Bureau provides independent inspection and asset integrity services to help organisations maintain the safety, reliability and compliance of their equipment, structures and industrial assets.
+          </p>
+          <p class="mb-0">
+            Our services support asset owners, operators, manufacturers and project stakeholders throughout the asset lifecycle, from installation and commissioning to operation, maintenance and continued service.
+          </p>
+        </div>
+
+        <div class="d-flex flex-wrap gap-3 pt-1">
+          <a href="#inspection-capabilities" class="iai-btn-primary lb-arrow-btn">
+            <span>Explore Our Inspection Services</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="/contact" class="iai-btn-outline lb-arrow-btn">
+            <span>Request a Quote</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. OUR INSPECTION CAPABILITIES -->
+<section id="inspection-capabilities" class="iai-cap-section py-5">
+  <div class="container py-4">
+    <div class="iai-section-head mb-5" data-aos="fade-up">
+      <div class="iai-eyebrow mb-2">
+        <span class="iai-eyebrow-line"></span>
+      </div>
+      <h2 class="iai-section-title mb-0">Our Inspection Capabilities</h2>
+    </div>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <article class="iai-cap-card h-100">
+          <div class="iai-cap-media">
+            <img src="/static/images/inspection/third-party-inspection.jpg" alt="Third-Party Inspection" loading="lazy">
+            <div class="iai-cap-scan"></div>
+          </div>
+          <div class="iai-cap-icon-wrap">
+            <div class="iai-cap-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          </div>
+          <div class="iai-cap-body">
+            <h3>Third-Party Inspection</h3>
+            <p>Independent inspection and verification of equipment, materials and industrial activities.</p>
+          </div>
+          <span class="iai-cap-accent"></span>
+        </article>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <article class="iai-cap-card h-100">
+          <div class="iai-cap-media">
+            <img src="/static/images/inspection/plant-machinery-inspection.jpg" alt="Plant &amp; Machinery Inspection" loading="lazy">
+            <div class="iai-cap-scan"></div>
+          </div>
+          <div class="iai-cap-icon-wrap">
+            <div class="iai-cap-icon"><i class="fa-solid fa-gears"></i></div>
+          </div>
+          <div class="iai-cap-body">
+            <h3>Plant &amp; Machinery Inspection</h3>
+            <p>Assessment of industrial machinery and equipment for condition and operational suitability.</p>
+          </div>
+          <span class="iai-cap-accent"></span>
+        </article>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <article class="iai-cap-card h-100">
+          <div class="iai-cap-media">
+            <img src="/static/images/inspection/pressure-equipment-inspection.jpg" alt="Pressure Equipment Inspection" loading="lazy">
+            <div class="iai-cap-scan"></div>
+          </div>
+          <div class="iai-cap-icon-wrap">
+            <div class="iai-cap-icon"><i class="fa-solid fa-gauge-high"></i></div>
+          </div>
+          <div class="iai-cap-body">
+            <h3>Pressure Equipment Inspection</h3>
+            <p>Inspection support for pressure vessels, boilers, piping and associated systems.</p>
+          </div>
+          <span class="iai-cap-accent"></span>
+        </article>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="240">
+        <article class="iai-cap-card h-100">
+          <div class="iai-cap-media">
+            <img src="/static/images/inspection/structural-inspection.jpg" alt="Structural Inspection" loading="lazy">
+            <div class="iai-cap-scan"></div>
+          </div>
+          <div class="iai-cap-icon-wrap">
+            <div class="iai-cap-icon"><i class="fa-solid fa-building-columns"></i></div>
+          </div>
+          <div class="iai-cap-body">
+            <h3>Structural Inspection</h3>
+            <p>Assessment of industrial structures, supports and infrastructure.</p>
+          </div>
+          <span class="iai-cap-accent"></span>
+        </article>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="320">
+        <article class="iai-cap-card h-100">
+          <div class="iai-cap-media">
+            <img src="/static/images/inspection/asset-integrity-assessment.jpg" alt="Asset Integrity Assessment" loading="lazy">
+            <div class="iai-cap-scan"></div>
+          </div>
+          <div class="iai-cap-icon-wrap">
+            <div class="iai-cap-icon"><i class="fa-solid fa-chart-line"></i></div>
+          </div>
+          <div class="iai-cap-body">
+            <h3>Asset Integrity Assessment</h3>
+            <p>Evaluation of asset condition, deterioration mechanisms and continued service suitability.</p>
+          </div>
+          <span class="iai-cap-accent"></span>
+        </article>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+        <article class="iai-cap-card h-100">
+          <div class="iai-cap-media">
+            <img src="/static/images/inspection/quality-surveillance.jpg" alt="Quality Surveillance" loading="lazy">
+            <div class="iai-cap-scan"></div>
+          </div>
+          <div class="iai-cap-icon-wrap">
+            <div class="iai-cap-icon"><i class="fa-solid fa-circle-check"></i></div>
+          </div>
+          <div class="iai-cap-body">
+            <h3>Quality Surveillance</h3>
+            <p>Monitoring and verification of manufacturing, fabrication and installation activities.</p>
+          </div>
+          <span class="iai-cap-accent"></span>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. OUR APPROACH -->
+<section class="iai-approach-section py-5">
+  <div class="container py-4">
+    <div class="row g-4 g-xl-5 align-items-center">
+      <div class="col-lg-3" data-aos="fade-right">
+        <div class="iai-eyebrow mb-2">
+          <span class="iai-eyebrow-line"></span>
+        </div>
+        <h2 class="iai-section-title mb-0">Our Approach</h2>
+      </div>
+
+      <div class="col-lg-9">
+        <div class="iai-steps-grid">
+          <div class="iai-step-card" data-aos="fade-up" data-aos-delay="0">
+            <span class="iai-step-num">1</span>
+            <div class="iai-step-ico"><i class="fa-solid fa-clipboard-list"></i></div>
+            <p class="iai-step-text">Understand asset requirements.</p>
+          </div>
+
+          <div class="iai-step-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+
+          <div class="iai-step-card" data-aos="fade-up" data-aos-delay="80">
+            <span class="iai-step-num">2</span>
+            <div class="iai-step-ico"><i class="fa-solid fa-calendar-check"></i></div>
+            <p class="iai-step-text">Develop an inspection plan.</p>
+          </div>
+
+          <div class="iai-step-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+
+          <div class="iai-step-card" data-aos="fade-up" data-aos-delay="160">
+            <span class="iai-step-num">3</span>
+            <div class="iai-step-ico"><i class="fa-solid fa-user-gear"></i></div>
+            <p class="iai-step-text">Conduct inspections and technical assessments.</p>
+          </div>
+
+          <div class="iai-step-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+
+          <div class="iai-step-card" data-aos="fade-up" data-aos-delay="240">
+            <span class="iai-step-num">4</span>
+            <div class="iai-step-ico"><i class="fa-solid fa-file-lines"></i></div>
+            <p class="iai-step-text">Document findings and observations.</p>
+          </div>
+
+          <div class="iai-step-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+
+          <div class="iai-step-card" data-aos="fade-up" data-aos-delay="320">
+            <span class="iai-step-num">5</span>
+            <div class="iai-step-ico"><i class="fa-solid fa-file-circle-check"></i></div>
+            <p class="iai-step-text">Submit inspection reports and recommendations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. WHY LLOYDS BUREAU? -->
+<section class="iai-why-section position-relative overflow-hidden text-white">
+  <div class="iai-why-bg-glow" aria-hidden="true"></div>
+  <div class="container position-relative" style="z-index: 2;">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-lg-6 py-5" data-aos="fade-right">
+        <div class="iai-eyebrow iai-eyebrow-light mb-2">
+          <span class="iai-eyebrow-line"></span>
+        </div>
+        <h2 class="iai-why-title mb-4">Why Lloyds Bureau?</h2>
+
+        <ul class="iai-why-list list-unstyled mb-0">
+          <li>
+            <span class="iai-why-check"><i class="fa-solid fa-check"></i></span>
+            <span>Independent technical assessment.</span>
+          </li>
+          <li>
+            <span class="iai-why-check"><i class="fa-solid fa-check"></i></span>
+            <span>Focus on asset safety and reliability.</span>
+          </li>
+          <li>
+            <span class="iai-why-check"><i class="fa-solid fa-check"></i></span>
+            <span>Lifecycle-oriented inspection support.</span>
+          </li>
+          <li>
+            <span class="iai-why-check"><i class="fa-solid fa-check"></i></span>
+            <span>Structured reporting and documentation.</span>
+          </li>
+          <li>
+            <span class="iai-why-check"><i class="fa-solid fa-check"></i></span>
+            <span>Support for industrial compliance requirements.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+        <div class="iai-why-visual">
+          <div class="iai-slant-frame iai-slant-primary">
+            <img src="/static/images/inspection/ndt-ultrasonic-inspection.jpg" alt="Ultrasonic NDT pipeline inspection" loading="lazy">
+            <span class="iai-ndt-pulse" aria-hidden="true"></span>
+          </div>
+          <div class="iai-slant-frame iai-slant-secondary">
+            <img src="/static/images/inspection/asset-integrity-assessment.jpg" alt="Industrial storage tanks integrity" loading="lazy">
+          </div>
+          <div class="iai-slant-green-line" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CLOSING CTA -->
+<section class="iai-cta-section position-relative overflow-hidden text-white">
+  <svg class="iai-cta-wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,40 C360,120 960,-10 1440,60" fill="none" stroke="#75D457" stroke-width="4" stroke-opacity="0.7" />
+    <path d="M0,145 C420,95 980,155 1440,115" fill="none" stroke="#75D457" stroke-width="5" stroke-opacity="0.85" />
+  </svg>
+
+  <div class="container position-relative py-5" style="z-index: 2;">
+    <div class="iai-cta-box" data-aos="zoom-in">
+      <div class="iai-cta-shield" aria-hidden="true">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span class="iai-shield-check"><i class="fa-solid fa-check"></i></span>
+      </div>
+
+      <div class="iai-cta-copy">
+        <h2 class="mb-0">Protect Your Assets with Independent Inspection Expertise.</h2>
+      </div>
+
+      <div class="iai-cta-action">
+        <a href="/contact" class="iai-btn-primary iai-btn-lg lb-arrow-btn">
+          <span>Request a Quote</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  :root {
+    --lb-blue-100: #0C334A;
+    --lb-blue-80: #3D5C6E;
+    --lb-blue-60: #6D8592;
+    --lb-blue-40: #9EADB7;
+    --lb-blue-20: #CED6DB;
+    --lb-blue-10: #E7ECEF;
+    --lb-green-100: #75D457;
+    --lb-green-80: #91DD79;
+    --lb-green-60: #ACE59A;
+    --lb-green-40: #C8EEBC;
+    --lb-green-20: #E3F6DD;
+  }
+
+  .iai-hero,
+  .iai-cap-section,
+  .iai-approach-section,
+  .iai-why-section,
+  .iai-cta-section {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+  }
+
+  .iai-text-green {
+    color: var(--lb-green-100);
+  }
+
+  /* ================= HERO ================= */
+  .iai-hero {
+    background-color: var(--lb-blue-100);
+    min-height: clamp(580px, 82vh, 720px);
+    display: flex;
+    align-items: center;
+    padding: 72px 0 84px;
+  }
+
+  .iai-hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('/static/images/Gemini_Generated_Image_rjq782rjq782rjq7.png');
+    background-size: cover;
+    background-position: right center;
+    transform: scale(1.03);
+    animation: iaiHeroZoom 14s ease-in-out infinite alternate;
+  }
+
+  @keyframes iaiHeroZoom {
+    from { transform: scale(1.02); }
+    to { transform: scale(1.08); }
+  }
+
+  .iai-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(12, 51, 74, 0.96) 0%, rgba(12, 51, 74, 0.90) 42%, rgba(12, 51, 74, 0.45) 72%, rgba(12, 51, 74, 0.16) 100%),
+      linear-gradient(180deg, rgba(12, 51, 74, 0.45) 0%, rgba(12, 51, 74, 0.08) 45%, rgba(12, 51, 74, 0.72) 100%);
+  }
+
+  .iai-hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(117, 212, 87, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(117, 212, 87, 0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: linear-gradient(90deg, transparent 25%, #000 75%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 25%, #000 75%);
+    pointer-events: none;
+  }
+
+  .iai-hero-curve {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .iai-curve-stroke {
+    stroke-dasharray: 1600;
+    stroke-dashoffset: 1600;
+    animation: iaiDrawLine 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  @keyframes iaiDrawLine {
+    to { stroke-dashoffset: 0; }
+  }
+
+  /* Technical inspection animation stage */
+  .iai-tech-stage {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 52%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  .iai-scan-beam {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--lb-green-100), var(--lb-green-60), transparent);
+    box-shadow: 0 0 22px 4px rgba(117, 212, 87, 0.45);
+    animation: iaiScanSweep 5.5s ease-in-out infinite;
+  }
+
+  @keyframes iaiScanSweep {
+    0% { top: 8%; opacity: 0; }
+    12% { opacity: 0.95; }
+    88% { opacity: 0.95; }
+    100% { top: 90%; opacity: 0; }
+  }
+
+  .iai-reticle {
+    position: absolute;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .iai-reticle-1 { top: 22%; left: 16%; }
+  .iai-reticle-2 { top: 54%; left: 10%; }
+  .iai-reticle-3 { bottom: 16%; right: 8%; }
+
+  .iai-reticle-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--lb-green-100);
+    box-shadow: 0 0 12px var(--lb-green-100);
+    position: relative;
+    z-index: 2;
+  }
+
+  .iai-reticle-ring {
+    position: absolute;
+    left: -7px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1.5px solid var(--lb-green-100);
+    animation: iaiReticlePulse 2.4s ease-out infinite;
+  }
+
+  @keyframes iaiReticlePulse {
+    0% { transform: translateY(-50%) scale(0.6); opacity: 0.95; }
+    100% { transform: translateY(-50%) scale(1.9); opacity: 0; }
+  }
+
+  .iai-hero-container {
+    z-index: 2;
+  }
+
+  .iai-hero-title {
+    font-size: clamp(2.1rem, 4.1vw, 3.45rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  .iai-hero-sub {
+    font-size: clamp(1.05rem, 1.45vw, 1.32rem);
+    font-weight: 500;
+    color: #FFFFFF;
+    line-height: 1.45;
+  }
+
+  .iai-hero-intro {
+    font-size: 15.5px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 580px;
+  }
+
+  /* Buttons: SGBUS Green 100% -> 80% Tint on hover with Prussian Blue text */
+  .iai-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--lb-green-100);
+    color: var(--lb-blue-100) !important;
+    font-weight: 700;
+    font-size: 14.5px;
+    padding: 13px 26px;
+    border-radius: 999px;
+    text-decoration: none;
+    border: none;
+    box-shadow: 0 10px 24px rgba(12, 51, 74, 0.24);
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .iai-btn-primary:hover {
+    background-color: var(--lb-green-80);
+    color: var(--lb-blue-100) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(12, 51, 74, 0.32);
+  }
+
+  .iai-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(12, 51, 74, 0.35);
+    backdrop-filter: blur(6px);
+    color: #FFFFFF !important;
+    font-weight: 500;
+    font-size: 14.5px;
+    padding: 12px 26px;
+    border-radius: 999px;
+    text-decoration: none;
+    border: 1.5px solid #FFFFFF;
+    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+  }
+
+  .iai-btn-outline:hover {
+    background-color: var(--lb-green-100);
+    border-color: var(--lb-green-100);
+    color: var(--lb-blue-100) !important;
+    transform: translateY(-2px);
+  }
+
+  .lb-arrow-btn i.fa-arrow-right {
+    display: inline-block;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .lb-arrow-btn:hover i.fa-arrow-right {
+    transform: rotate(360deg);
+  }
+
+  /* ================= SECTION HEADINGS ================= */
+  .iai-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--lb-blue-100);
+  }
+
+  .iai-eyebrow-line {
+    width: 32px;
+    height: 3px;
+    background: var(--lb-green-100);
+    border-radius: 2px;
+  }
+
+  .iai-eyebrow-light {
+    color: var(--lb-green-100);
+  }
+
+  .iai-section-title {
+    font-size: clamp(1.7rem, 2.7vw, 2.35rem);
+    font-weight: 700;
+    color: var(--lb-blue-100);
+    line-height: 1.2;
+  }
+
+  /* ================= 6 CAPABILITY CARDS ================= */
+  .iai-cap-section {
+    background-color: #FFFFFF;
+    background-image: radial-gradient(rgba(12, 51, 74, 0.06) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .iai-cap-card {
+    position: relative;
+    background: #FFFFFF;
+    border-radius: 18px;
+    border: 1px solid var(--lb-blue-20);
+    box-shadow: 0 10px 30px rgba(12, 51, 74, 0.07);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+  }
+
+  .iai-cap-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 22px 44px rgba(12, 51, 74, 0.14);
+    border-color: var(--lb-green-100);
+  }
+
+  .iai-cap-media {
+    position: relative;
+    height: 195px;
+    overflow: hidden;
+    background: var(--lb-blue-100);
+  }
+
+  .iai-cap-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .iai-cap-card:hover .iai-cap-media img {
+    transform: scale(1.08);
+  }
+
+  .iai-cap-scan {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -100%;
+    height: 45%;
+    background: linear-gradient(180deg, transparent, rgba(117, 212, 87, 0.25), rgba(117, 212, 87, 0.72));
+    border-bottom: 2px solid var(--lb-green-100);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .iai-cap-card:hover .iai-cap-scan {
+    opacity: 1;
+    animation: iaiCardScan 1.15s ease-in-out;
+  }
+
+  @keyframes iaiCardScan {
+    0% { top: -50%; opacity: 0; }
+    20% { opacity: 1; }
+    100% { top: 100%; opacity: 0; }
+  }
+
+  .iai-cap-icon-wrap {
+    position: relative;
+    z-index: 2;
+    margin-top: -28px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .iai-cap-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: var(--lb-green-100);
+    color: var(--lb-blue-100);
+    border: 4px solid #FFFFFF;
+    box-shadow: 0 8px 18px rgba(12, 51, 74, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transition: transform 0.35s ease, background-color 0.35s ease, color 0.35s ease;
+  }
+
+  .iai-cap-card:hover .iai-cap-icon {
+    transform: scale(1.1) rotate(6deg);
+    background-color: var(--lb-blue-100);
+    color: var(--lb-green-100);
+  }
+
+  .iai-cap-body {
+    padding: 16px 24px 26px;
+    text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .iai-cap-body h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--lb-blue-100);
+    margin-bottom: 10px;
+    line-height: 1.3;
+  }
+
+  .iai-cap-body p {
+    font-size: 14.5px;
+    font-weight: 400;
+    color: var(--lb-blue-80);
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  .iai-cap-accent {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--lb-blue-100), var(--lb-green-100));
+    transform: scaleX(0.28);
+    transform-origin: center;
+    transition: transform 0.35s ease;
+  }
+
+  .iai-cap-card:hover .iai-cap-accent {
+    transform: scaleX(1);
+  }
+
+  /* ================= OUR APPROACH ================= */
+  .iai-approach-section {
+    background-color: var(--lb-blue-10);
+    border-top: 1px solid var(--lb-blue-20);
+    border-bottom: 1px solid var(--lb-blue-20);
+  }
+
+  .iai-steps-grid {
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .iai-step-card {
+    position: relative;
+    flex: 1 1 0;
+    background: #FFFFFF;
+    border: 1px solid var(--lb-blue-20);
+    border-radius: 16px;
+    padding: 26px 14px 18px;
+    text-align: center;
+    box-shadow: 0 8px 22px rgba(12, 51, 74, 0.06);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .iai-step-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--lb-green-100);
+    box-shadow: 0 16px 32px rgba(12, 51, 74, 0.12);
+  }
+
+  .iai-step-num {
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: var(--lb-green-100);
+    color: var(--lb-blue-100);
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(12, 51, 74, 0.2);
+  }
+
+  .iai-step-ico {
+    width: 48px;
+    height: 48px;
+    margin: 4px auto 12px;
+    border-radius: 12px;
+    background-color: var(--lb-blue-10);
+    color: var(--lb-blue-100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .iai-step-card:hover .iai-step-ico {
+    background-color: var(--lb-blue-100);
+    color: var(--lb-green-100);
+  }
+
+  .iai-step-text {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--lb-blue-100);
+    line-height: 1.45;
+    margin: 0;
+  }
+
+  .iai-step-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--lb-green-100);
+    font-size: 14px;
+    flex-shrink: 0;
+    animation: iaiArrowNudge 2s ease-in-out infinite;
+  }
+
+  @keyframes iaiArrowNudge {
+    0%, 100% { transform: translateX(0); opacity: 0.75; }
+    50% { transform: translateX(3px); opacity: 1; }
+  }
+
+  @media (max-width: 991px) {
+    .iai-steps-grid {
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .iai-step-arrow {
+      transform: rotate(90deg);
+      animation: none;
+    }
+  }
+
+  /* ================= WHY LLOYDS BUREAU ================= */
+  .iai-why-section {
+    background-color: var(--lb-blue-100);
+  }
+
+  .iai-why-bg-glow {
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    left: -120px;
+    top: -120px;
+    background: radial-gradient(circle, rgba(117, 212, 87, 0.14) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .iai-why-title {
+    font-size: clamp(1.75rem, 2.8vw, 2.4rem);
+    font-weight: 700;
+    color: #FFFFFF;
+  }
+
+  .iai-why-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .iai-why-list li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #FFFFFF;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+  }
+
+  .iai-why-list li:hover {
+    transform: translateX(6px);
+    background: rgba(117, 212, 87, 0.12);
+    border-color: var(--lb-green-100);
+  }
+
+  .iai-why-check {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: var(--lb-green-100);
+    color: var(--lb-blue-100);
+    font-size: 12.5px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .iai-why-visual {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 14px;
+    min-height: 350px;
+    padding: 24px 0;
+  }
+
+  .iai-slant-frame {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 2px solid var(--lb-green-100);
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+    min-height: 310px;
+  }
+
+  .iai-slant-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+  }
+
+  .iai-slant-frame:hover img {
+    transform: scale(1.06);
+  }
+
+  .iai-slant-primary {
+    transform: skewX(-4deg);
+  }
+
+  .iai-slant-primary img {
+    transform: skewX(4deg) scale(1.06);
+  }
+
+  .iai-slant-secondary {
+    transform: skewX(-4deg) translateY(14px);
+  }
+
+  .iai-slant-secondary img {
+    transform: skewX(4deg) scale(1.06);
+  }
+
+  .iai-ndt-pulse {
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid var(--lb-green-100);
+    left: 56%;
+    top: 52%;
+    box-shadow: 0 0 16px rgba(117, 212, 87, 0.9);
+    animation: iaiNdtRipple 2.2s ease-out infinite;
+    pointer-events: none;
+  }
+
+  @keyframes iaiNdtRipple {
+    0% { transform: scale(0.7); opacity: 1; }
+    100% { transform: scale(2.8); opacity: 0; }
+  }
+
+  .iai-slant-green-line {
+    position: absolute;
+    bottom: 8px;
+    left: 6%;
+    right: 6%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--lb-green-100), var(--lb-green-60), transparent);
+    border-radius: 999px;
+  }
+
+  /* ================= CLOSING CTA ================= */
+  .iai-cta-section {
+    background-color: var(--lb-blue-100);
+    border-top: 2px solid var(--lb-green-100);
+  }
+
+  .iai-cta-wave {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.7;
+  }
+
+  .iai-cta-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(117, 212, 87, 0.4);
+    border-radius: 22px;
+    padding: 34px 40px;
+    backdrop-filter: blur(8px);
+  }
+
+  .iai-cta-shield {
+    position: relative;
+    width: 78px;
+    height: 78px;
+    border-radius: 20px;
+    background: rgba(117, 212, 87, 0.16);
+    border: 1.5px solid var(--lb-green-100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: var(--lb-green-60);
+    flex-shrink: 0;
+    animation: iaiShieldFloat 3s ease-in-out infinite;
+  }
+
+  .iai-shield-check {
+    position: absolute;
+    font-size: 15px;
+    color: var(--lb-green-100);
+    font-weight: 700;
+  }
+
+  @keyframes iaiShieldFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+
+  .iai-cta-copy {
+    flex: 1;
+  }
+
+  .iai-cta-copy h2 {
+    font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.25;
+  }
+
+  .iai-cta-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .iai-btn-lg {
+    padding: 14px 32px;
+    font-size: 15.5px;
+  }
+
+  @media (max-width: 991px) {
+    .iai-hero {
+      padding: 56px 0 64px;
+      min-height: auto;
+    }
+
+    .iai-hero-overlay {
+      background: linear-gradient(180deg, rgba(12, 51, 74, 0.95) 0%, rgba(12, 51, 74, 0.90) 70%, rgba(12, 51, 74, 0.85) 100%);
+    }
+
+    .iai-why-visual {
+      grid-template-columns: 1fr;
+      padding: 0 0 36px;
+    }
+
+    .iai-slant-primary,
+    .iai-slant-secondary {
+      transform: none;
+    }
+
+    .iai-slant-primary img,
+    .iai-slant-secondary img {
+      transform: none;
+    }
+
+    .iai-cta-box {
+      flex-direction: column;
+      text-align: center;
+      padding: 28px 22px;
+    }
+  }
+</style>
+
+{% endblock %}

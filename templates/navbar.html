@@ -53,7 +53,7 @@
 
       <!-- LOGO -->
       <a class="navbar-brand custom-navbar-brand" href="/">
-        <img src="static/images/logo.png" alt="Lloyds Bureau Logo" class="custom-logo">
+        <img src="/static/images/logo.png" alt="Lloyds Bureau Logo" class="custom-logo">
       </a>
 
       <!-- MOBILE TOGGLER -->
@@ -78,7 +78,7 @@
 
           <!-- SERVICES HORIZONTAL MEGA DROPDOWN -->
           <li class="nav-item lb-dd lb-mega-parent">
-            <a class="nav-link styled-link lb-dd-trigger {% if request.path == '/services' %}active-link{% endif %}"
+            <a class="nav-link styled-link lb-dd-trigger {% if request.path.startswith('/services') %}active-link{% endif %}"
               href="/services">
               <span>Services</span> <i class="fa-solid fa-caret-down ms-1 small-caret lb-dd-arrow"></i>
             </a>
@@ -86,13 +86,10 @@
             <div class="lb-dd-panel lb-mega-mirror">
               <div class="lb-mega-header">
                 <span class="lb-mega-badge">Our Services</span>
-                <a href="/services" class="lb-mega-all-link">
-                  View All Services <i class="fa-solid fa-arrow-right ms-1"></i>
-                </a>
               </div>
 
               <div class="lb-mega-grid">
-                <a href="/services" class="lb-mega-card">
+                <a href="/services/inspection-asset-integrity" class="lb-mega-card">
                   <span class="lb-card-dot"></span>
                   <span class="lb-card-text">Inspection &amp; Asset Integrity Services</span>
                 </a>

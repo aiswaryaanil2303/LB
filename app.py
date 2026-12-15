@@ -60,6 +60,12 @@ def service():
     return render_template("service.html", country=g.selected_country, phone=g.phone, mail=g.mail)
 
 
+@app.route("/services/inspection-asset-integrity")
+@app.route("/services/inspection-and-asset-integrity")
+def inspection_asset_integrity():
+    return render_template("inspection_asset_integrity.html", country=g.selected_country, phone=g.phone, mail=g.mail)
+
+
 @app.route("/training-courses")
 def training():
     return render_template("training.html", country=g.selected_country, phone=g.phone, mail=g.mail)

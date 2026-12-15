@@ -1,5 +1,72 @@
 {% extends 'base.html' %}
-{% block title %}About | L B Certifications Pvt. Ltd{% endblock %}
+{% block title %}About | L B Certifications Pvt. Ltd<style>
+    /* Unified section-heading hover across all About Us sections */
+    section.what-we-do-section > div > h2,
+    section.quality-section #qualityTitle,
+    section.impartiality-section h2,
+    section.hse-hero .hse-title,
+    div.threecol-section .careers-story-heading,
+    section.partners-section h2.heading,
+    section#explore-more .explore-heading,
+    section#our-hubs .hubs-heading {
+        display: inline-block;
+        cursor: pointer;
+        transform-origin: left center;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    section.no-bottom-gap > .container > h2,
+    section.values-section .values-top-heading,
+    section#social-presence .text-center > h2,
+    section#our-clients > h2 {
+        cursor: pointer;
+        transform-origin: center center;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    section.what-we-do-section:hover > div > h2,
+    section.what-we-do-section > div > h2:hover,
+    section.quality-section:hover #qualityTitle,
+    section.quality-section #qualityTitle:hover,
+    section.impartiality-section:hover h2,
+    section.impartiality-section h2:hover,
+    section.hse-hero:hover .hse-title,
+    section.hse-hero .hse-title:hover,
+    div.threecol-section:hover .careers-story-heading,
+    div.threecol-section .careers-story-heading:hover,
+    section.partners-section:hover h2.heading,
+    section.partners-section h2.heading:hover,
+    section#explore-more:hover .explore-heading,
+    section#explore-more .explore-heading:hover,
+    section#our-hubs:hover .hubs-heading,
+    section#our-hubs .hubs-heading:hover {
+        color: #75D457 !important;
+        transform: translateX(4px) scale(1.03);
+    }
+
+    section.no-bottom-gap:hover > .container > h2,
+    section.no-bottom-gap > .container > h2:hover,
+    section.values-section:hover .values-top-heading,
+    section.values-section .values-top-heading:hover,
+    section#social-presence:hover .text-center > h2,
+    section#social-presence .text-center > h2:hover,
+    section#our-clients:hover > h2,
+    section#our-clients > h2:hover {
+        color: #75D457 !important;
+        transform: scale(1.03);
+    }
+
+    /* Clean border separation from Our Strategic Partners through Our Hubs */
+    section.partners-section,
+    section#social-presence,
+    section#our-clients,
+    section#explore-more,
+    section#our-hubs {
+        border-top: 1px solid #DCE5EC;
+    }
+</style>
+
+{% endblock %}
 {% block content %}
 <link rel="stylesheet" href="/static/css/about.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
@@ -336,7 +403,7 @@
             <div id="tab1" class="content-box tab-content-box">
                 <div class="wwd-header-row d-flex flex-column flex-md-row flex-md-nowrap justify-content-between align-items-md-center gap-3 mb-3">
                     <h3 class="mb-0" style="flex: 1; min-width: 0;">Inspection &amp; Asset Integrity Services</h3>
-                    <a href="/services" class="tab-learn-btn lb-arrow-btn">
+                    <a href="/services/inspection-asset-integrity" class="tab-learn-btn lb-arrow-btn">
                         Read More
                         <i class="fa-solid fa-arrow-right lb-btn-arrow"></i>
                     </a>
@@ -1991,7 +2058,7 @@
     }
 </style>
 <!-- 1. OUR CLIENTS -->
-<section class="py-5">
+<section class="py-5" id="our-clients">
     <h2 class="text-center mb-4">Our Clients</h2>
 
     <div class="client-slider">
@@ -2152,14 +2219,17 @@
 </section>
 
 <style>
-    /* ADDED: Explore heading green hover */
-    .explore-heading {
+    /* Explore & Hubs headings: Prussian Blue -> SGBUS Green on hover */
+    .explore-heading,
+    .hubs-heading {
         display: inline-block;
+        color: #0C334A;
         cursor: pointer;
-        transition: color 0.25s ease, transform 0.25s ease;
+        transition: color 0.28s ease, transform 0.28s ease;
     }
 
-    .explore-heading:hover {
+    .explore-heading:hover,
+    .hubs-heading:hover {
         color: #75D457 !important;
         transform: translateX(4px);
     }
@@ -2168,18 +2238,47 @@
         position: relative;
         overflow: hidden;
         border-radius: 14px;
+        border: 2px solid transparent;
+        cursor: pointer;
+        box-shadow: 0 8px 22px rgba(12, 51, 74, 0.08);
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                    box-shadow 0.35s ease,
+                    border-color 0.35s ease;
+    }
+
+    .explore-card::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -120%;
+        width: 60%;
+        height: 100%;
+        background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+        transition: left 0.55s ease;
+        pointer-events: none;
+        z-index: 2;
+    }
+
+    .explore-card:hover {
+        transform: translateY(-7px);
+        border-color: #75D457;
+        box-shadow: 0 18px 38px rgba(12, 51, 74, 0.24);
+    }
+
+    .explore-card:hover::after {
+        left: 140%;
     }
 
     .card-img {
         width: 100%;
         height: 260px;
         object-fit: cover;
-        border-radius: 14px;
-        transition: transform 0.4s ease;
+        border-radius: 12px;
+        transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .explore-card:hover .card-img {
-        transform: scale(1.07);
+        transform: scale(1.08);
     }
 
     .overlay {
@@ -2188,38 +2287,47 @@
         padding: 22px;
         padding-top: 120px;
         color: #ffffff;
-        background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
+        background: linear-gradient(to top, rgba(12, 51, 74, 0.88), rgba(12, 51, 74, 0.05));
         display: flex;
         flex-direction: column;
         justify-content: flex-end;
         gap: 8px;
+        transition: background 0.35s ease;
+        z-index: 1;
+    }
+
+    .explore-card:hover .overlay {
+        background: linear-gradient(to top, rgba(12, 51, 74, 0.96), rgba(12, 51, 74, 0.22));
     }
 
     .overlay h5 {
         margin: 0;
         font-size: 1.15rem;
-        font-weight: 600;
-        transition: color 0.3s ease;
+        font-weight: 700;
+        transition: color 0.3s ease, transform 0.3s ease;
     }
 
     .explore-card:hover .overlay h5 {
         color: #75D457;
+        transform: translateY(-2px);
     }
 
     .learn-more {
         font-size: 0.9rem;
         font-weight: 500;
         text-decoration: none;
-        color: rgba(255, 255, 255, 0.85);
+        color: rgba(255, 255, 255, 0.88);
         display: inline-flex;
         align-items: center;
         gap: 6px;
-        transition: color 0.3s ease;
+        transition: color 0.3s ease, transform 0.3s ease;
     }
 
+    .explore-card:hover .learn-more,
     .learn-more:hover {
         color: #75D457 !important;
         text-decoration: none;
+        transform: translateX(3px);
     }
 
     .arrow {
@@ -2246,11 +2354,13 @@
         transform: translateX(-4px);
     }
 
+    .explore-card:hover .learn-more .arrow-up,
     .learn-more:hover .arrow-up {
         opacity: 0;
         transform: translate(4px, -4px);
     }
 
+    .explore-card:hover .learn-more .arrow-right,
     .learn-more:hover .arrow-right {
         opacity: 1;
         transform: translateX(4px);
@@ -2269,7 +2379,7 @@
 
 <!-- 3. OUR HUBS -->
 <section class="container py-5" id="our-hubs">
-    <h2 class="mb-4" data-aos="fade-down">Our hubs</h2>
+    <h2 class="mb-4 fw-bold hubs-heading" data-aos="fade-down">Our hubs</h2>
 
     <div class="row g-4">
 
@@ -2409,6 +2519,11 @@
 
     .hub-card {
         text-align: left;
+        transition: transform 0.3s ease;
+    }
+
+    .hub-card:hover {
+        transform: translateY(-4px);
     }
 
     .hub-img-flip {
@@ -2441,22 +2556,32 @@
         position: absolute;
         inset: 0;
         background: #75D457;
-        color: #fff;
+        color: #0C334A;
         transform: rotateY(180deg);
         display: flex;
         align-items: center;
         justify-content: center;
-        font-weight: 600;
+        font-weight: 700;
         text-align: center;
-        padding: 10px;
+        padding: 12px;
     }
 
     .hub-title {
-        transition: color 0.3s ease;
+        color: #0C334A;
+        transition: color 0.3s ease, transform 0.3s ease;
     }
 
     .hub-card:hover .hub-title {
-        color: #75D457;
+        color: #75D457 !important;
+        transform: translateX(3px);
+    }
+
+    .hub-card .text-muted {
+        transition: color 0.3s ease;
+    }
+
+    .hub-card:hover .text-muted {
+        color: #0C334A !important;
     }
 
     .visit-link {
@@ -2464,6 +2589,14 @@
         align-items: center;
         gap: 6px;
         cursor: pointer;
+        color: #0C334A;
+        font-weight: 600;
+        transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    .hub-card:hover .visit-link {
+        color: #75D457;
+        transform: translateX(3px);
     }
 
     .arrow {
@@ -2486,11 +2619,13 @@
         transform: translateX(-4px);
     }
 
+    .hub-card:hover .visit-link .arrow-up,
     .visit-link:hover .arrow-up {
         opacity: 0;
         transform: translate(4px, -4px);
     }
 
+    .hub-card:hover .visit-link .arrow-right,
     .visit-link:hover .arrow-right {
         opacity: 1;
         transform: translateX(4px);
@@ -2526,6 +2661,73 @@
         section.container.py-5 p.text-justify br:not(:first-of-type) {
             display: none;
         }
+    }
+</style>
+
+<style>
+    /* Unified section-heading hover across all About Us sections */
+    section.what-we-do-section > div > h2,
+    section.quality-section #qualityTitle,
+    section.impartiality-section h2,
+    section.hse-hero .hse-title,
+    div.threecol-section .careers-story-heading,
+    section.partners-section h2.heading,
+    section#explore-more .explore-heading,
+    section#our-hubs .hubs-heading {
+        display: inline-block;
+        cursor: pointer;
+        transform-origin: left center;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    section.no-bottom-gap > .container > h2,
+    section.values-section .values-top-heading,
+    section#social-presence .text-center > h2,
+    section#our-clients > h2 {
+        cursor: pointer;
+        transform-origin: center center;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    section.what-we-do-section:hover > div > h2,
+    section.what-we-do-section > div > h2:hover,
+    section.quality-section:hover #qualityTitle,
+    section.quality-section #qualityTitle:hover,
+    section.impartiality-section:hover h2,
+    section.impartiality-section h2:hover,
+    section.hse-hero:hover .hse-title,
+    section.hse-hero .hse-title:hover,
+    div.threecol-section:hover .careers-story-heading,
+    div.threecol-section .careers-story-heading:hover,
+    section.partners-section:hover h2.heading,
+    section.partners-section h2.heading:hover,
+    section#explore-more:hover .explore-heading,
+    section#explore-more .explore-heading:hover,
+    section#our-hubs:hover .hubs-heading,
+    section#our-hubs .hubs-heading:hover {
+        color: #75D457 !important;
+        transform: translateX(4px) scale(1.03);
+    }
+
+    section.no-bottom-gap:hover > .container > h2,
+    section.no-bottom-gap > .container > h2:hover,
+    section.values-section:hover .values-top-heading,
+    section.values-section .values-top-heading:hover,
+    section#social-presence:hover .text-center > h2,
+    section#social-presence .text-center > h2:hover,
+    section#our-clients:hover > h2,
+    section#our-clients > h2:hover {
+        color: #75D457 !important;
+        transform: scale(1.03);
+    }
+
+    /* Clean border separation from Our Strategic Partners through Our Hubs */
+    section.partners-section,
+    section#social-presence,
+    section#our-clients,
+    section#explore-more,
+    section#our-hubs {
+        border-top: 1px solid #DCE5EC;
     }
 </style>
 

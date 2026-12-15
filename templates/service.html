@@ -19,7 +19,7 @@
       <p class="lb-hs-desc" id="lbHsDesc"></p>
       <div class="lb-hs-cta">
         <span class="lb-hs-ico" id="lbHsIco"></span>
-        <a href="/contact" class="lb-hs-btn lb-arrow-btn">Discover Service <i class="fa-solid fa-arrow-right ms-1"></i></a>
+        <a href="/services/inspection-asset-integrity" id="lbHsBtn" class="lb-hs-btn lb-arrow-btn">Discover Service <i class="fa-solid fa-arrow-right ms-1"></i></a>
       </div>
     </div>
 
@@ -39,15 +39,15 @@
 <script>
   (function () {
     var services = [
-      { t: "Inspection & Asset Integrity Services", k: "Inspection", i: "/static/images/01_Inspection_and_Asset_Integrity_Services.webp", f: "/static/images/staticimagesservice-inspection.jpg", pos: "68% center", ic: "fa-magnifying-glass", d: "Specialist inspection and asset integrity solutions that keep industrial assets safe, compliant and reliable." },
-      { t: "Health, Safety & Environment Trainings", k: "HSE Training", i: "/static/images/02_Health_Safety_and_Environment_Trainings.webp", f: "/static/images/02_Health_Safety_and_Environment_Trainings.png", pos: "66% center", ic: "fa-shield-halved", d: "Accredited health, safety and environment training that builds safer workplaces and stronger safety culture." },
-      { t: "Asset Integrity Training Services", k: "Asset Integrity", i: "/static/images/03_Asset_Integrity_Training_Services.webp", f: "/static/images/03_Asset_Integrity_Training_Services.png", pos: "70% center", ic: "fa-circle-check", d: "Practical training in corrosion, integrity management and inspection for technical teams." },
-      { t: "Workforce Competency Assurance Services", k: "Competency", i: "/static/images/04_Workforce_Competency_Assurance_Services.webp", f: "/static/images/04_Workforce_Competency_Assurance_Services.png", pos: "68% center", ic: "fa-award", d: "Assess, verify and certify workforce competence against recognised industry standards." },
-      { t: "Onboard Training", k: "Onboard", i: "/static/images/05_Onboard_Training.webp", f: "/static/images/05_Onboard_Training.png", pos: "68% center", ic: "fa-ship", d: "Training delivered where your crew works, tailored to vessels, rigs and operational sites." },
-      { t: "Engineering Consultancy & Technical Certification", k: "Engineering", i: "/static/images/06_Engineering_Consultancy_and_Technical_Certification.webp", f: "/static/images/06_Engineering_Consultancy_and_Technical_Certification.png", pos: "55% center", ic: "fa-file-circle-check", d: "Engineering consultancy and technical certification to support safe, compliant operations." },
-      { t: "Soft Skills & Human Performance Training", k: "Human Performance", i: "/static/images/07_Soft_Skills_and_Human_Performance_Training.webp", f: "/static/images/07_Soft_Skills_and_Human_Performance_Training.png", pos: "56% center", ic: "fa-users", d: "Develop communication, leadership and human performance skills that improve safety and teamwork." },
-      { t: "Online Training Services", k: "Online", i: "/static/images/08_Online_Training_Services.webp", f: "/static/images/08_Online_Training_Services.png", pos: "62% center", ic: "fa-laptop", d: "Flexible online courses that let your teams learn and certify from anywhere." },
-      { t: "AI Integration Services", k: "AI", i: "/static/images/09_AI_Integration_Services.webp", f: "/static/images/09_AI_Integration_Services.png", pos: "70% center", ic: "fa-microchip", d: "Practical AI integration to streamline inspection, reporting and training workflows." }
+      { t: "Inspection & Asset Integrity Services", l1: "Inspection & Asset", l2: "Integrity Services", k: "Inspection", u: "/services/inspection-asset-integrity", i: "/static/images/01_Inspection_and_Asset_Integrity_Services.webp", f: "/static/images/staticimagesservice-inspection.jpg", pos: "68% center", ic: "fa-magnifying-glass", d: "Specialist inspection and asset integrity solutions that keep industrial assets safe, compliant and reliable." },
+      { t: "Health, Safety & Environment Trainings", l1: "Health, Safety &", l2: "Environment Trainings", k: "HSE Training", i: "/static/images/02_Health_Safety_and_Environment_Trainings.webp", f: "/static/images/02_Health_Safety_and_Environment_Trainings.png", pos: "66% center", ic: "fa-shield-halved", d: "Accredited health, safety and environment training that builds safer workplaces and stronger safety culture." },
+      { t: "Asset Integrity Training Services", l1: "Asset Integrity", l2: "Training Services", k: "Asset Integrity", i: "/static/images/03_Asset_Integrity_Training_Services.webp", f: "/static/images/03_Asset_Integrity_Training_Services.png", pos: "70% center", ic: "fa-circle-check", d: "Practical training in corrosion, integrity management and inspection for technical teams." },
+      { t: "Workforce Competency Assurance Services", l1: "Workforce Competency", l2: "Assurance Services", k: "Competency", i: "/static/images/04_Workforce_Competency_Assurance_Services.webp", f: "/static/images/04_Workforce_Competency_Assurance_Services.png", pos: "68% center", ic: "fa-award", d: "Assess, verify and certify workforce competence against recognised industry standards." },
+      { t: "Onboard Training", l1: "Onboard", l2: "Training", k: "Onboard", i: "/static/images/05_Onboard_Training.webp", f: "/static/images/05_Onboard_Training.png", pos: "68% center", ic: "fa-ship", d: "Training delivered where your crew works, tailored to vessels, rigs and operational sites." },
+      { t: "Engineering Consultancy & Technical Certification", l1: "Engineering Consultancy &", l2: "Technical Certification", k: "Engineering", i: "/static/images/06_Engineering_Consultancy_and_Technical_Certification.webp", f: "/static/images/06_Engineering_Consultancy_and_Technical_Certification.png", pos: "55% center", ic: "fa-file-circle-check", d: "Engineering consultancy and technical certification to support safe, compliant operations." },
+      { t: "Soft Skills & Human Performance Training", l1: "Soft Skills & Human", l2: "Performance Training", k: "Human Performance", i: "/static/images/07_Soft_Skills_and_Human_Performance_Training.webp", f: "/static/images/07_Soft_Skills_and_Human_Performance_Training.png", pos: "56% center", ic: "fa-users", d: "Develop communication, leadership and human performance skills that improve safety and teamwork." },
+      { t: "Online Training Services", l1: "Online Training", l2: "Services", k: "Online", i: "/static/images/08_Online_Training_Services.webp", f: "/static/images/08_Online_Training_Services.png", pos: "62% center", ic: "fa-laptop", d: "Flexible online courses that let your teams learn and certify from anywhere." },
+      { t: "AI Integration Services", l1: "AI Integration", l2: "Services", k: "AI", i: "/static/images/09_AI_Integration_Services.webp", f: "/static/images/09_AI_Integration_Services.png", pos: "70% center", ic: "fa-microchip", d: "Practical AI integration to streamline inspection, reporting and training workflows." }
     ];
 
     var total = services.length;
@@ -57,6 +57,7 @@
     var title = document.getElementById('lbHsTitle');
     var desc = document.getElementById('lbHsDesc');
     var ico = document.getElementById('lbHsIco');
+    var ctaBtn = document.getElementById('lbHsBtn');
     var copy = document.getElementById('lbHsCopy');
     var fill = document.getElementById('lbHsFill');
     var count = document.getElementById('lbHsCount');
@@ -124,7 +125,7 @@
 
       var tx = document.createElement('span');
       tx.className = 'lb-hs-card-txt';
-      tx.innerHTML = '<small>' + esc(s.k) + '</small><b>' + esc(s.t) + '</b>';
+      tx.innerHTML = '<small>' + esc(s.k) + '</small><b>' + esc(s.l1) + '<br>' + esc(s.l2) + '</b>';
       a.appendChild(tx);
 
       a.addEventListener('click', function () { goTo(n, a); start(); });
@@ -148,9 +149,10 @@
       copy.classList.remove('is-in');
       void copy.offsetWidth;
       kicker.textContent = s.k;
-      title.textContent = s.t;
+      title.innerHTML = esc(s.l1) + '<br>' + esc(s.l2);
       desc.textContent = s.d;
       ico.innerHTML = '<i class="fa-solid ' + s.ic + '"></i>';
+      if (ctaBtn) { ctaBtn.href = s.u || '/contact'; }
       copy.classList.add('is-in');
       count.textContent = active + 1;
       for (var n = 0; n < bgEls.length; n++) { bgEls[n].classList.toggle('is-on', n === active); }
@@ -264,10 +266,10 @@
     padding: 0 104px 34px 56px;
   }
 
-  .lb-hs-copy { max-width: 470px; flex-shrink: 0; align-self: center; padding-bottom: 60px; }
+  .lb-hs-copy { max-width: 530px; flex-shrink: 0; align-self: center; padding-bottom: 60px; }
   .lb-hs-bar { display: block; width: 34px; height: 3px; background: #6AD053; margin-bottom: 14px; }
   .lb-hs-kicker { font-size: 15px; font-weight: 600; letter-spacing: .04em; margin: 0 0 6px; color: #FFFFFF; opacity: .9; }
-  .lb-hs-title { font-size: clamp(32px, 4.4vw, 62px); font-weight: 800; line-height: 1.05; text-transform: uppercase; margin: 0 0 16px; color: #FFFFFF; }
+  .lb-hs-title { font-size: clamp(24px, 2.75vw, 40px); font-weight: 800; line-height: 1.14; text-transform: uppercase; margin: 0 0 16px; color: #FFFFFF; }
   .lb-hs-desc { font-size: 15px; line-height: 1.6; color: rgba(255, 255, 255, .88); margin: 0 0 22px; }
   .lb-hs-cta { display: flex; align-items: center; gap: 14px; }
   .lb-hs-ico {
@@ -294,7 +296,7 @@
   .lb-hs-rail { flex: 1 1 auto; min-width: 0; max-width: 900px; align-self: flex-end; margin-left: auto; overflow: hidden; padding: 16px 0 14px; box-sizing: border-box; }
   .lb-hs-track { display: flex; gap: 16px; width: max-content; will-change: transform; }
   .lb-hs-card {
-    position: relative; flex: 0 0 auto; width: 190px; height: 250px; padding: 0; border: 0;
+    position: relative; flex: 0 0 auto; width: 210px; height: 250px; padding: 0; border: 0;
     border-radius: 16px; overflow: hidden; cursor: pointer; background: #0A2E46;
     box-shadow: 0 14px 30px rgba(0, 0, 0, .35); text-align: left;
     transition: transform .3s ease, box-shadow .3s ease;
@@ -304,8 +306,8 @@
   .lb-hs-card img.is-ok { opacity: 1; }
   .lb-hs-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(10, 46, 70, .92) 0%, rgba(10, 46, 70, 0) 62%); }
   .lb-hs-card-txt { position: absolute; left: 12px; right: 10px; bottom: 12px; z-index: 1; color: #FFFFFF; display: block; }
-  .lb-hs-card-txt small { display: block; font-size: 11px; font-weight: 600; opacity: .85; margin-bottom: 3px; }
-  .lb-hs-card-txt b { display: block; font-size: 13.5px; font-weight: 800; line-height: 1.2; text-transform: uppercase; }
+  .lb-hs-card-txt small { display: block; font-size: 10.5px; font-weight: 600; opacity: .85; margin-bottom: 3px; }
+  .lb-hs-card-txt b { display: block; font-size: 11px; font-weight: 700; line-height: 1.28; text-transform: uppercase; }
 
   .lb-hs-controls {
     position: absolute; z-index: 3; left: 56px; right: auto; bottom: 44px;
@@ -328,26 +330,26 @@
     .lb-hs-copy { max-width: 100%; padding-right: 20px; align-self: flex-start; padding-bottom: 0; }
     .lb-hs-desc { font-size: 14px; }
     .lb-hs-rail { width: 100%; max-width: none; flex: 0 0 auto; align-self: stretch; margin-left: 0; padding: 12px 0 20px; }
-    .lb-hs-card { width: 125px; height: 175px; border-radius: 13px; }
-    .lb-hs-card-txt b { font-size: 11px; }
-    .lb-hs-card-txt small { font-size: 10px; }
+    .lb-hs-card { width: 145px; height: 175px; border-radius: 13px; }
+    .lb-hs-card-txt b { font-size: 9.5px; line-height: 1.22; }
+    .lb-hs-card-txt small { font-size: 9px; }
     .lb-hs-controls { left: 20px; right: 20px; bottom: 20px; }
     .lb-hs-progress { flex: 1 1 auto; }
     .lb-hs-count { font-size: 28px; }
   }
 </style>
 
-<!-- Why Choose Us Section -->
-<section class="mt-5 py-5" style="background-color: #f8f9fa;">
+<!-- Why Choose Us Section (Original .role-card.why-card style, 4 cards in 1 horizontal row) -->
+<section class="mt-5 py-5" style="background-color: #f8fbff;">
   <div class="container">
     <div class="text-center mb-5">
-      <h2 class="fw-bold" style="color: #0C334A;">Why Choose <span style="color: #6AD053">Our Services</span></h2>
+      <h2 class="fw-bold" style="color: #0C334A;">Why Choose <span style="color: #75D457">Our Services</span></h2>
       <p class="text-muted">We deliver excellence through our comprehensive range of services backed by years of industry expertise.</p>
     </div>
 
-    <div class="row g-4">
-      <div class="col-12 col-md-6" data-aos="zoom-in" data-aos-delay="60">
-        <div class="role-card why-card h-100">
+    <div class="row g-3 g-xl-4">
+      <div class="col-12 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="60">
+        <div class="role-card why-card why-row-card h-100">
           <div class="role-icon-wrap"><i class="fa-solid fa-earth-americas role-icon" aria-hidden="true"></i></div>
           <div>
             <p class="role-text">Global Recognition</p>
@@ -356,8 +358,8 @@
         </div>
       </div>
 
-      <div class="col-12 col-md-6" data-aos="zoom-in" data-aos-delay="120">
-        <div class="role-card why-card h-100">
+      <div class="col-12 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="120">
+        <div class="role-card why-card why-row-card h-100">
           <div class="role-icon-wrap"><i class="fa-solid fa-users-gear role-icon" aria-hidden="true"></i></div>
           <div>
             <p class="role-text">Expert Team</p>
@@ -366,8 +368,8 @@
         </div>
       </div>
 
-      <div class="col-12 col-md-6" data-aos="zoom-in" data-aos-delay="180">
-        <div class="role-card why-card h-100">
+      <div class="col-12 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="180">
+        <div class="role-card why-card why-row-card h-100">
           <div class="role-icon-wrap"><i class="fa-solid fa-headset role-icon" aria-hidden="true"></i></div>
           <div>
             <p class="role-text">24/7 Support</p>
@@ -376,12 +378,110 @@
         </div>
       </div>
 
-      <div class="col-12 col-md-6" data-aos="zoom-in" data-aos-delay="240">
-        <div class="role-card why-card h-100">
+      <div class="col-12 col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="240">
+        <div class="role-card why-card why-row-card h-100">
           <div class="role-icon-wrap"><i class="fa-solid fa-stopwatch role-icon" aria-hidden="true"></i></div>
           <div>
             <p class="role-text">Quick Turnaround</p>
             <p class="why-text">Efficient processes ensuring timely certification</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (min-width: 992px) {
+    .why-row-card {
+      padding: 18px 16px;
+      gap: 14px;
+    }
+
+    .why-row-card .role-icon-wrap {
+      width: 52px;
+      height: 52px;
+    }
+
+    .why-row-card .role-text {
+      font-size: 0.96rem;
+    }
+
+    .why-row-card .why-text {
+      font-size: 0.84rem;
+      line-height: 1.45;
+    }
+  }
+</style>
+
+<!-- WHY CHOOSE LLOYDS BUREAU SECTION (Horizontal Role-Card Style) -->
+<section class="py-5" style="background-color: #f8fbff; font-family: 'Manrope', sans-serif;">
+  <div class="container py-2">
+    <div class="text-center mx-auto mb-5" style="max-width: 760px;" data-aos="fade-up">
+      <h2 class="fw-bold mb-2" style="color: #0C334A;">Why Choose <span style="color: #75D457;">Lloyds Bureau?</span></h2>
+      <h5 class="fw-semibold mb-2" style="color: #0C334A;">Your Partner in Quality, Safety &amp; Technical Excellence</h5>
+      <p class="mb-0" style="color: #3D5C6E; font-size: 15px; line-height: 1.65;">
+        We combine technical knowledge, professional expertise and a customer-focused approach to deliver services that address real industrial requirements.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="0">
+        <div class="role-card why-card h-100">
+          <div class="role-icon-wrap"><i class="fa-solid fa-user-tie role-icon" aria-hidden="true"></i></div>
+          <div>
+            <p class="role-text">Professional Expertise</p>
+            <p class="why-text">Technical knowledge and industry-focused service delivery.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="60">
+        <div class="role-card why-card h-100">
+          <div class="role-icon-wrap"><i class="fa-solid fa-scale-balanced role-icon" aria-hidden="true"></i></div>
+          <div>
+            <p class="role-text">Independent Approach</p>
+            <p class="why-text">Objective inspection, assessment and assurance.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="120">
+        <div class="role-card why-card h-100">
+          <div class="role-icon-wrap"><i class="fa-solid fa-award role-icon" aria-hidden="true"></i></div>
+          <div>
+            <p class="role-text">Quality Commitment</p>
+            <p class="why-text">Focus on reliable processes and consistent service standards.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="180">
+        <div class="role-card why-card h-100">
+          <div class="role-icon-wrap"><i class="fa-solid fa-industry role-icon" aria-hidden="true"></i></div>
+          <div>
+            <p class="role-text">Industry-Focused Solutions</p>
+            <p class="why-text">Services aligned with operational and project requirements.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="240">
+        <div class="role-card why-card h-100">
+          <div class="role-icon-wrap"><i class="fa-solid fa-handshake role-icon" aria-hidden="true"></i></div>
+          <div>
+            <p class="role-text">Customer-Centred Delivery</p>
+            <p class="why-text">Solutions developed around client needs and expectations.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+        <div class="role-card why-card h-100">
+          <div class="role-icon-wrap"><i class="fa-solid fa-arrow-trend-up role-icon" aria-hidden="true"></i></div>
+          <div>
+            <p class="role-text">Continuous Improvement</p>
+            <p class="why-text">Supporting better performance, safety and operational reliability.</p>
           </div>
         </div>
       </div>
@@ -427,6 +527,20 @@
                         text-align: justify;
                         text-justify: inter-word;
                     }
+
+                    section.quality-section .quality-list li {
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+                        color: #ffffff;
+                        font-size: 1rem;
+                        font-weight: 500;
+                    }
+
+                    section.quality-section .quality-list i {
+                        color: #75D457;
+                        font-size: 15px;
+                    }
                 </style>
 
                 <script>
@@ -459,15 +573,148 @@
                     });
                 </script>
 
-                <p class="quality-text text-justify mb-0">
-                    Lloyds Bureau is committed to delivering services that consistently meet the highest standards of quality, integrity, and technical excellence.
-                    Quality is embedded in every aspect of our operations—from governance and service design to delivery, verification, and continual improvement. We operate through structured quality management systems, defined procedures, and controlled processes to ensure that all inspection, training, certification, and consultancy services are delivered competently, consistently, and transparently.
+                <p class="quality-text text-justify mb-3">
+                    Quality is embedded into every aspect of our governance, processes, and service delivery.
                 </p>
+                <p class="quality-text text-justify mb-3">
+                    Lloyds Bureau operates under structured quality management systems, controlled procedures, and rigorous internal verification practices. All services- inspection, training, certification, and consultancy- are delivered by competent professionals using documented methodologies and traceable records.
+                </p>
+                <p class="fw-semibold text-white mb-2" style="position: relative; z-index: 3;">Our commitment to quality ensures:</p>
+                <ul class="list-unstyled quality-list d-flex flex-column gap-2 mb-0" style="position: relative; z-index: 3;">
+                    <li><i class="fa-solid fa-circle-check"></i><span>Consistency across regions and service lines</span></li>
+                    <li><i class="fa-solid fa-circle-check"></i><span>Technically robust and auditable outcomes</span></li>
+                    <li><i class="fa-solid fa-circle-check"></i><span>Transparency, accountability, and reliability</span></li>
+                    <li><i class="fa-solid fa-circle-check"></i><span>Long-term trust with clients and stakeholders</span></li>
+                </ul>
 
             </div>
         </div>
     </div>
 </section>
+
+<!-- INDUSTRIES WE SUPPORT -->
+<section class="srv-industries-section py-5">
+  <div class="container py-3">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2 class="fw-bold mb-3" style="color: #0C334A;">Industries We <span style="color: #75D457;">Support</span></h2>
+        <p class="mb-4" style="color: #3D5C6E; font-size: 15.5px; line-height: 1.7;">
+          We provide services to organisations operating across a range of industrial sectors, including:
+        </p>
+
+        <div class="row g-3">
+          <div class="col-12 col-sm-6">
+            <div class="srv-ind-item">
+              <span class="srv-ind-ico"><i class="fa-solid fa-oil-well"></i></span>
+              <span>Oil &amp; Gas</span>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6">
+            <div class="srv-ind-item">
+              <span class="srv-ind-ico"><i class="fa-solid fa-bolt"></i></span>
+              <span>Energy &amp; Power</span>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6">
+            <div class="srv-ind-item">
+              <span class="srv-ind-ico"><i class="fa-solid fa-industry"></i></span>
+              <span>Manufacturing</span>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6">
+            <div class="srv-ind-item">
+              <span class="srv-ind-ico"><i class="fa-solid fa-helmet-safety"></i></span>
+              <span>Construction &amp; Infrastructure</span>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6">
+            <div class="srv-ind-item">
+              <span class="srv-ind-ico"><i class="fa-solid fa-gears"></i></span>
+              <span>Engineering &amp; Fabrication</span>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6">
+            <div class="srv-ind-item">
+              <span class="srv-ind-ico"><i class="fa-solid fa-flask"></i></span>
+              <span>Industrial &amp; Process Industries</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+        <div class="srv-ind-img-wrap">
+          <img src="/static/images/4295.jpg" alt="Industries supported by Lloyds Bureau" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .srv-industries-section {
+    background-color: #E7ECEF;
+    font-family: 'Manrope', sans-serif;
+  }
+
+  .srv-ind-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #FFFFFF;
+    border: 1px solid #CED6DB;
+    border-radius: 12px;
+    padding: 13px 15px;
+    color: #0C334A;
+    font-weight: 700;
+    font-size: 14.5px;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .srv-ind-item:hover {
+    transform: translateX(4px);
+    border-color: #75D457;
+    box-shadow: 0 8px 20px rgba(12, 51, 74, 0.08);
+  }
+
+  .srv-ind-ico {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background-color: #E3F6DD;
+    color: #0C334A;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    flex-shrink: 0;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  .srv-ind-item:hover .srv-ind-ico {
+    background-color: #0C334A;
+    color: #75D457;
+  }
+
+  .srv-ind-img-wrap {
+    border-radius: 18px;
+    overflow: hidden;
+    border: 3px solid #75D457;
+    box-shadow: 0 18px 38px rgba(12, 51, 74, 0.16);
+  }
+
+  .srv-ind-img-wrap img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+  }
+
+  .srv-ind-img-wrap:hover img {
+    transform: scale(1.04);
+  }
+</style>
 
 <!-- Roles section -->
 <div class="container py-5">
@@ -575,22 +822,71 @@
   .why-text { color: #586573; font-size: .9rem; line-height: 1.5; margin: 4px 0 0; }
 </style>
 
-<!-- Call to Action Section -->
+<!-- Let's Work Together CTA Section -->
 <section class="mt-5 mb-5">
   <div class="container">
-    <div class="card rounded-4 p-5 border-0" style="background: rgba(95, 151, 170, 0.2);">
-      <div class="row align-items-center">
+    <div class="card rounded-4 p-4 p-md-5 border-0 srv-cta-card" data-aos="fade-up">
+      <div class="row align-items-center g-4">
         <div class="col-lg-8">
-          <h3 class="mb-3" style="color: #0C334A;">Ready to Get Started?</h3>
-          <p class="mb-0 text-muted">Contact us today to discuss your certification needs and how we can help.</p>
+          <h2 class="fw-bold mb-2 text-white">Let's Work Together</h2>
+          <h5 class="fw-semibold mb-3" style="color: #75D457;">The Right Expertise for Your Industrial Requirements.</h5>
+          <p class="mb-2" style="color: rgba(255, 255, 255, 0.9); line-height: 1.65;">
+            Whether you need inspection, certification, professional training, engineering consultancy or quality assurance, Lloyds Bureau is ready to support your organisation.
+          </p>
+          <p class="mb-0" style="color: rgba(255, 255, 255, 0.85); line-height: 1.65;">
+            Connect with our team to discuss your requirements and identify the right service solution for your business.
+          </p>
         </div>
-        <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
-          <a href="/contact" class="btn btn-primary px-4 py-2 lb-arrow-btn">
-            Contact Us <i class="fa-solid fa-arrow-right ms-1"></i>
-          </a>
+        <div class="col-lg-4 text-lg-end">
+          <div class="d-flex flex-wrap gap-3 justify-content-lg-end">
+            <a href="/contact" class="btn px-4 py-2 fw-bold lb-arrow-btn srv-cta-btn-primary">
+              Get a Quote <i class="fa-solid fa-arrow-right ms-1"></i>
+            </a>
+            <a href="/contact" class="btn px-4 py-2 fw-semibold lb-arrow-btn srv-cta-btn-outline">
+              Contact Our Team <i class="fa-solid fa-arrow-right ms-1"></i>
+            </a>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
+
+<style>
+  .srv-cta-card {
+    background-color: #0C334A;
+    border: 1.5px solid #75D457 !important;
+    box-shadow: 0 18px 40px rgba(12, 51, 74, 0.16);
+    font-family: 'Manrope', sans-serif;
+  }
+
+  .srv-cta-btn-primary {
+    background-color: #75D457;
+    color: #0C334A !important;
+    border-radius: 999px;
+    border: none;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+  }
+
+  .srv-cta-btn-primary:hover {
+    background-color: #91DD79;
+    color: #0C334A !important;
+    transform: translateY(-2px);
+  }
+
+  .srv-cta-btn-outline {
+    background-color: transparent;
+    color: #FFFFFF !important;
+    border: 1.5px solid #FFFFFF;
+    border-radius: 999px;
+    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+  }
+
+  .srv-cta-btn-outline:hover {
+    background-color: #75D457;
+    border-color: #75D457;
+    color: #0C334A !important;
+    transform: translateY(-2px);
+  }
+</style>
 {% endblock %}
