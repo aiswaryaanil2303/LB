@@ -309,24 +309,24 @@
 </section>
 
 <!-- 5. CLOSING CTA -->
-<section class="iai-cta-section position-relative overflow-hidden text-white">
-  <svg class="iai-cta-wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0,40 C360,120 960,-10 1440,60" fill="none" stroke="#75D457" stroke-width="4" stroke-opacity="0.7" />
-    <path d="M0,145 C420,95 980,155 1440,115" fill="none" stroke="#75D457" stroke-width="5" stroke-opacity="0.85" />
-  </svg>
-
+<section class="iai-cta-section position-relative overflow-hidden">
   <div class="container position-relative py-5" style="z-index: 2;">
-    <div class="iai-cta-box" data-aos="zoom-in">
-      <div class="iai-cta-shield" aria-hidden="true">
+    <div class="iai-cta-box position-relative overflow-hidden text-white" data-aos="zoom-in">
+      <svg class="iai-cta-wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,40 C360,120 960,-10 1440,60" fill="none" stroke="#75D457" stroke-width="4" stroke-opacity="0.7" />
+        <path d="M0,145 C420,95 980,155 1440,115" fill="none" stroke="#75D457" stroke-width="5" stroke-opacity="0.85" />
+      </svg>
+
+      <div class="iai-cta-shield position-relative" style="z-index: 2;" aria-hidden="true">
         <i class="fa-solid fa-shield-halved"></i>
         <span class="iai-shield-check"><i class="fa-solid fa-check"></i></span>
       </div>
 
-      <div class="iai-cta-copy">
+      <div class="iai-cta-copy position-relative" style="z-index: 2;">
         <h2 class="mb-0">Protect Your Assets with Independent Inspection Expertise.</h2>
       </div>
 
-      <div class="iai-cta-action">
+      <div class="iai-cta-action position-relative" style="z-index: 2;">
         <a href="/contact" class="iai-btn-primary iai-btn-lg lb-arrow-btn">
           <span>Request a Quote</span>
           <i class="fa-solid fa-arrow-right"></i>
@@ -982,8 +982,7 @@
 
   /* ================= CLOSING CTA ================= */
   .iai-cta-section {
-    background-color: var(--lb-blue-100);
-    border-top: 2px solid var(--lb-green-100);
+    background-color: #FFFFFF;
   }
 
   .iai-cta-wave {
@@ -993,6 +992,7 @@
     height: 100%;
     pointer-events: none;
     opacity: 0.7;
+    z-index: 1;
   }
 
   .iai-cta-box {
@@ -1000,11 +1000,11 @@
     align-items: center;
     justify-content: space-between;
     gap: 28px;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(117, 212, 87, 0.4);
+    background-color: var(--lb-blue-100);
+    border: 1.5px solid var(--lb-green-100);
     border-radius: 22px;
     padding: 34px 40px;
-    backdrop-filter: blur(8px);
+    box-shadow: 0 18px 40px rgba(12, 51, 74, 0.14);
   }
 
   .iai-cta-shield {
