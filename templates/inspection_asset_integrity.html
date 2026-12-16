@@ -12,18 +12,21 @@
   <!-- Technical grid + green highlight lines -->
   <div class="iai-hero-grid" aria-hidden="true"></div>
 
-  <!-- Sweeping green highlight contour SVG -->
-  <svg class="iai-hero-curve" viewBox="0 0 1440 680" preserveAspectRatio="none" aria-hidden="true">
+  <!-- LB Logo Left-Half Shape (Green Highlight Lines) -->
+  <svg class="iai-hero-curve" viewBox="0 0 1440 680" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
     <defs>
       <linearGradient id="iaiGreenLine" x1="0%" y1="0%" x2="100%" y2="100%">
         <stop offset="0%" stop-color="#75D457" stop-opacity="0.95" />
-        <stop offset="60%" stop-color="#91DD79" stop-opacity="0.75" />
-        <stop offset="100%" stop-color="#ACE59A" stop-opacity="0.4" />
+        <stop offset="65%" stop-color="#91DD79" stop-opacity="0.75" />
+        <stop offset="100%" stop-color="#ACE59A" stop-opacity="0.45" />
       </linearGradient>
     </defs>
-    <path d="M -20 620 C 380 620, 620 430, 740 0" fill="none" stroke="url(#iaiGreenLine)" stroke-width="3.5" class="iai-curve-stroke" />
-    <path d="M -20 644 C 400 644, 650 450, 772 0" fill="none" stroke="#75D457" stroke-opacity="0.3" stroke-width="1.5" />
-    <path d="M 0 676 Q 720 640 1440 672" fill="none" stroke="#75D457" stroke-opacity="0.6" stroke-width="3" />
+    <!-- Outer L-wing stroke of LB logo -->
+    <path d="M 960 -16 L 785 -16 C 720 -16 680 18 645 78 L 485 355 C 446 424 492 515 582 515 L 1460 515"
+          fill="none" stroke="url(#iaiGreenLine)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="iai-curve-stroke" />
+    <!-- Inner parallel L-wing stroke of LB logo -->
+    <path d="M 945 90 L 820 90 C 786 90 762 110 744 142 L 622 354 C 600 392 624 432 674 432 L 1460 432"
+          fill="none" stroke="#75D457" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="iai-curve-stroke" />
   </svg>
 
   <!-- Technical inspection animation overlay on plant area -->
@@ -312,9 +315,15 @@
 <section class="iai-cta-section position-relative overflow-hidden">
   <div class="container position-relative py-5" style="z-index: 2;">
     <div class="iai-cta-box position-relative overflow-hidden text-white" data-aos="zoom-in">
-      <svg class="iai-cta-wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0,40 C360,120 960,-10 1440,60" fill="none" stroke="#75D457" stroke-width="4" stroke-opacity="0.7" />
-        <path d="M0,145 C420,95 980,155 1440,115" fill="none" stroke="#75D457" stroke-width="5" stroke-opacity="0.85" />
+      <svg class="iai-cta-wave" viewBox="0 0 1200 180" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+        <!-- Outer B-wing half of LB logo -->
+        <path d="M 740 -10 L 1015 -10 C 1135 -10 1190 45 1135 90 C 1195 135 1135 190 1015 190 L 700 190"
+              fill="none" stroke="#75D457" stroke-width="3.2" stroke-opacity="0.78" stroke-linecap="round" stroke-linejoin="round" />
+        <!-- Inner B-wing double-lobe arches of LB logo -->
+        <path d="M 820 22 L 1005 22 C 1078 22 1098 58 1045 84 L 835 84"
+              fill="none" stroke="#75D457" stroke-width="2.2" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 800 96 L 1045 96 C 1102 122 1082 158 1005 158 L 765 158"
+              fill="none" stroke="#75D457" stroke-width="2.2" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
 
       <div class="iai-cta-shield position-relative" style="z-index: 2;" aria-hidden="true">
@@ -418,8 +427,8 @@
   }
 
   .iai-curve-stroke {
-    stroke-dasharray: 1600;
-    stroke-dashoffset: 1600;
+    stroke-dasharray: 2200;
+    stroke-dashoffset: 2200;
     animation: iaiDrawLine 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
   }
 
