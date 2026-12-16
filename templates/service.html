@@ -4,9 +4,137 @@
 {% block content %}
 <link rel="stylesheet" href="/static/css/service.css">
 
+<!-- 01 · SERVICES HERO SECTION -->
+<section class="srv-hero position-relative overflow-hidden text-white" aria-label="Services Overview">
+  <div class="srv-hero-bg" aria-hidden="true"></div>
+  <div class="srv-hero-overlay" aria-hidden="true"></div>
+
+  <div class="srv-hero-inner position-relative" style="z-index: 2;">
+    <div class="srv-hero-copy" data-aos="fade-up">
+      <h1 class="srv-hero-title mb-3">
+        Our <span style="color: #75D457;">Services</span>
+      </h1>
+      <p class="srv-hero-sub mb-4">
+        Independent Expertise. Complete Assurance. Reliable Solutions.
+      </p>
+
+      <div class="srv-hero-desc mb-4">
+        <p class="mb-3">
+          Lloyds Bureau delivers professional inspection, certification, training, engineering consultancy and technical assurance services to support industries in achieving safer operations, improved quality and greater reliability.
+        </p>
+        <p class="mb-3">
+          We work with organisations across industrial, manufacturing, construction and energy sectors, providing practical solutions that support workforce competency, asset integrity, operational safety and compliance with applicable requirements.
+        </p>
+        <p class="mb-0">
+          From technical inspection and personnel certification to specialised training and engineering consultancy, our services are designed to address the evolving needs of modern industries.
+        </p>
+      </div>
+
+      <div>
+        <a href="/contact" class="srv-hero-btn lb-arrow-btn">
+          <span>Get a Quote</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .srv-hero {
+    background-color: #0C334A;
+    font-family: 'Manrope', sans-serif;
+    padding: 64px 0 70px;
+    border-bottom: 3px solid #75D457;
+  }
+
+  .srv-hero-inner {
+    width: 100%;
+    padding: 0 56px;
+  }
+
+  .srv-hero-copy {
+    max-width: 720px;
+  }
+
+  .srv-hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('/static/images/4295.jpg');
+    background-size: cover;
+    background-position: right center;
+  }
+
+  .srv-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(12, 51, 74, 0.93) 0%, rgba(12, 51, 74, 0.82) 48%, rgba(12, 51, 74, 0.22) 100%),
+                linear-gradient(180deg, rgba(12, 51, 74, 0.35) 0%, rgba(12, 51, 74, 0.45) 100%);
+  }
+
+  .srv-hero-title {
+    font-size: clamp(2.4rem, 4.3vw, 3.6rem);
+    font-weight: 700;
+    line-height: 1.08;
+    color: #FFFFFF;
+  }
+
+  .srv-hero-sub {
+    font-size: clamp(1.08rem, 1.45vw, 1.32rem);
+    font-weight: 500;
+    color: #FFFFFF;
+    line-height: 1.45;
+  }
+
+  .srv-hero-desc {
+    font-size: 15.8px;
+    font-weight: 400;
+    line-height: 1.72;
+    color: rgba(255, 255, 255, 0.93);
+    text-align: justify;
+    text-justify: inter-word;
+  }
+
+  .srv-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #75D457;
+    color: #0C334A !important;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 13px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(12, 51, 74, 0.25);
+    transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .srv-hero-btn:hover {
+    background-color: #91DD79;
+    color: #0C334A !important;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(12, 51, 74, 0.35);
+  }
+
+  @media (max-width: 991px) {
+    .srv-hero {
+      padding: 44px 0 52px;
+    }
+
+    .srv-hero-inner {
+      padding: 0 20px;
+    }
+
+    .srv-hero-overlay {
+      background: rgba(12, 51, 74, 0.88);
+    }
+  }
+</style>
+
 <!-- OUR SERVICES: HERO SLIDER (9 cards, endless loop) -->
-<section class="lb-hs" id="lbServicesSection" aria-label="Our Services">
-  <h1 class="lb-hs-sr">Our Services</h1>
+<section class="lb-hs" id="lbServicesSection" aria-label="Our Services Slider">
+  <h2 class="lb-hs-sr">Explore Our Services</h2>
 
   <div class="lb-hs-bgs" id="lbHsBgs"></div>
   <div class="lb-hs-shade"></div>
@@ -256,8 +384,9 @@
   }
   .lb-hs-bg.is-on { opacity: 1; transform: scale(1); }
   .lb-hs-shade {
-    background: linear-gradient(90deg, rgba(10, 46, 70, 0.94) 0%, rgba(10, 46, 70, 0.72) 38%, rgba(10, 46, 70, 0.12) 100%),
-                linear-gradient(0deg, rgba(10, 46, 70, 0.65) 0%, rgba(10, 46, 70, 0) 40%);
+    background: linear-gradient(90deg, rgba(12, 51, 74, 0.94) 0%, rgba(12, 51, 74, 0.72) 38%, rgba(12, 51, 74, 0.12) 100%),
+                linear-gradient(180deg, rgba(12, 51, 74, 0.72) 0%, rgba(12, 51, 74, 0) 24%),
+                linear-gradient(0deg, rgba(12, 51, 74, 0.65) 0%, rgba(12, 51, 74, 0) 40%);
   }
 
   .lb-hs-inner {
