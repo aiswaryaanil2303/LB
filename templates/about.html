@@ -1,72 +1,5 @@
 {% extends 'base.html' %}
-{% block title %}About | L B Certifications Pvt. Ltd<style>
-    /* Unified section-heading hover across all About Us sections */
-    section.what-we-do-section > div > h2,
-    section.quality-section #qualityTitle,
-    section.impartiality-section h2,
-    section.hse-hero .hse-title,
-    div.threecol-section .careers-story-heading,
-    section.partners-section h2.heading,
-    section#explore-more .explore-heading,
-    section#our-hubs .hubs-heading {
-        display: inline-block;
-        cursor: pointer;
-        transform-origin: left center;
-        transition: color 0.25s ease, transform 0.25s ease;
-    }
-
-    section.no-bottom-gap > .container > h2,
-    section.values-section .values-top-heading,
-    section#social-presence .text-center > h2,
-    section#our-clients > h2 {
-        cursor: pointer;
-        transform-origin: center center;
-        transition: color 0.25s ease, transform 0.25s ease;
-    }
-
-    section.what-we-do-section:hover > div > h2,
-    section.what-we-do-section > div > h2:hover,
-    section.quality-section:hover #qualityTitle,
-    section.quality-section #qualityTitle:hover,
-    section.impartiality-section:hover h2,
-    section.impartiality-section h2:hover,
-    section.hse-hero:hover .hse-title,
-    section.hse-hero .hse-title:hover,
-    div.threecol-section:hover .careers-story-heading,
-    div.threecol-section .careers-story-heading:hover,
-    section.partners-section:hover h2.heading,
-    section.partners-section h2.heading:hover,
-    section#explore-more:hover .explore-heading,
-    section#explore-more .explore-heading:hover,
-    section#our-hubs:hover .hubs-heading,
-    section#our-hubs .hubs-heading:hover {
-        color: #75D457 !important;
-        transform: translateX(4px) scale(1.03);
-    }
-
-    section.no-bottom-gap:hover > .container > h2,
-    section.no-bottom-gap > .container > h2:hover,
-    section.values-section:hover .values-top-heading,
-    section.values-section .values-top-heading:hover,
-    section#social-presence:hover .text-center > h2,
-    section#social-presence .text-center > h2:hover,
-    section#our-clients:hover > h2,
-    section#our-clients > h2:hover {
-        color: #75D457 !important;
-        transform: scale(1.03);
-    }
-
-    /* Clean border separation from Our Strategic Partners through Our Hubs */
-    section.partners-section,
-    section#social-presence,
-    section#our-clients,
-    section#explore-more,
-    section#our-hubs {
-        border-top: 1px solid #DCE5EC;
-    }
-</style>
-
-{% endblock %}
+{% block title %}About | L B Certifications Pvt. Ltd{% endblock %}
 {% block content %}
 <link rel="stylesheet" href="/static/css/about.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
@@ -290,7 +223,36 @@
 
     #aboutAccordion .accordion-item {
         margin-bottom: 0 !important;
-        border-radius: 8px !important;
+        border-radius: 10px !important;
+        border: 1px solid rgba(255, 255, 255, 0.22) !important;
+        border-left: 4px solid transparent !important;
+        transition: transform 0.28s ease, border-color 0.28s ease, background-color 0.28s ease, box-shadow 0.28s ease !important;
+    }
+
+    #aboutAccordion .accordion-item:hover {
+        transform: translateX(6px) !important;
+        border-color: rgba(117, 212, 87, 0.55) !important;
+        border-left-color: #75D457 !important;
+        background: rgba(117, 212, 87, 0.2) !important;
+        box-shadow: 0 12px 26px rgba(12, 51, 74, 0.3) !important;
+    }
+
+    #aboutAccordion .accordion-button {
+        transition: background-color 0.28s ease, color 0.28s ease;
+    }
+
+    #aboutAccordion .accordion-item:hover .accordion-button {
+        background: rgba(117, 212, 87, 0.24) !important;
+        color: #FFFFFF !important;
+    }
+
+    #aboutAccordion .accordion-button i {
+        color: #75D457 !important;
+        transition: transform 0.28s ease;
+    }
+
+    #aboutAccordion .accordion-item:hover .accordion-button i {
+        transform: scale(1.12);
     }
 
     /* ADDED: mobile fixes */
@@ -1181,14 +1143,22 @@
 </section>
 
 <!-- OUR IMPARTIALITY STATEMENT -->
-<section class="impartiality-section">
-    <div class="container">
-        <div class="row gy-4 align-items-start">
+<section class="impartiality-section position-relative overflow-hidden">
+    <!-- Cropped LB Logo Shape Watermark (Left/Bottom L-portion) -->
+    <svg class="impartiality-logo-bg" viewBox="0 0 360 320" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true">
+        <path d="M 102 36 L 166 36 C 174 36 178 44 173 52 L 88 194 C 81 206 90 220 105 220 L 296 220 C 314 220 326 234 326 250 C 326 266 314 280 296 280 L 96 280 C 56 280 34 238 56 202 L 128 82 L 84 82 C 74 82 70 72 76 62 L 86 44 C 90 38 96 36 102 36 Z"
+              stroke="#4EB838" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 108 176 L 266 176 C 282 176 292 188 292 202 C 292 214 282 220 266 220"
+              stroke="#0C334A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+    </svg>
+
+    <div class="container position-relative" style="z-index: 2;">
+        <h2>Our Impartiality Statement</h2>
+
+        <div class="row gy-4 align-items-stretch">
 
             <!-- LEFT CONTENT -->
-            <div class="col-lg-6">
-                <h2>Our Impartiality Statement</h2>
-
+            <div class="col-lg-6 d-flex flex-column justify-content-between">
                 <p>"At Lloyds Bureau, we are fully committed to upholding the principles of impartiality in all
                     aspects of our operations. We recognize the significance of impartiality in the context of
                     our product offerings, services, and management standards. To this end, we have established
@@ -1203,7 +1173,7 @@
                     of our services or decisions.
                 </p>
 
-                <p>
+                <p class="mb-0">
                     We continuously monitor and assess our practices to identify and mitigate potential sources of
                     bias or partiality, ensuring that our clients can have complete confidence in the quality, fairness,
                     and reliability of our products and services.
@@ -1211,19 +1181,60 @@
             </div>
 
             <!-- RIGHT CONTENT -->
-            <div class="col-lg-6">
-                <div class="impartiality-image-box" data-aos="flip-right">
+            <div class="col-lg-6 d-flex">
+                <div class="impartiality-image-box w-100" data-aos="fade-up">
                     <!-- CHANGED: new image (file must be copied into LB/static/images/) -->
                    <img src="/static/images/impartiality.jpeg"
     data-alt-srcs="/static/images/WhatsApp%20Image%202026-12-11%20at%2010.29.27%E2%80%AFAM.jpeg|/static/images/WhatsApp%20Image%202026-12-11%20at%2010.29.27%20AM.jpeg"
     onerror="var l=(this.dataset.altSrcs||'').split('|');var n=l.shift();this.dataset.altSrcs=l.join('|');if(n){this.src=n;}else{this.onerror=null;}"
     alt="Impartiality Image">
                     <style>
+                        .impartiality-logo-bg {
+                            position: absolute;
+                            inset: 0;
+                            width: 100%;
+                            height: 100%;
+                            opacity: 0.26;
+                            pointer-events: none;
+                            z-index: 1;
+                            transform-origin: center center;
+                            animation: impartialityLogoPulse 9s ease-in-out infinite alternate;
+                        }
+
+                        @keyframes impartialityLogoPulse {
+                            from { transform: scale(1); }
+                            to { transform: scale(1.06); }
+                        }
+
+                        .impartiality-image-box {
+                            height: 100%;
+                            min-height: 320px;
+                            border-radius: 12px;
+                        }
+
+                        .impartiality-image-box img {
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                            object-position: center center;
+                            animation: impartialityLightZoom 11s ease-in-out infinite alternate;
+                            transition: transform 0.6s ease;
+                        }
+
+                        .impartiality-image-box:hover img {
+                            transform: scale(1.07);
+                        }
+
+                        @keyframes impartialityLightZoom {
+                            0% { transform: scale(1); }
+                            100% { transform: scale(1.055); }
+                        }
+
                         .impartiality-overlay {
-                            background: rgba(0, 17, 76, 0.75);
+                            background: rgba(12, 51, 74, 0.85);
                             color: #fff;
                             padding: 18px 20px;
-                            border: 1px solid #000;
+                            border: 1px solid #0C334A;
                             border-radius: 0;
                             font-size: 18px;
                             line-height: 1.5;
@@ -1240,7 +1251,7 @@
 
                         @keyframes wordFlash {
                             0% { color: white; opacity: 10; }
-                            30% { color: #15ff00; opacity: 90; }
+                            30% { color: #75D457; opacity: 90; }
                             60% { color: white; opacity: 50; }
                             100% { color: white; opacity: 100; }
                         }

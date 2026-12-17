@@ -86,6 +86,9 @@
             <div class="lb-dd-panel lb-mega-mirror">
               <div class="lb-mega-header">
                 <span class="lb-mega-badge">Our Services</span>
+                <a href="/services" class="lb-mega-all-link lb-arrow-btn">
+                  View All Services <i class="fa-solid fa-arrow-right ms-1"></i>
+                </a>
               </div>
 
               <div class="lb-mega-grid">
@@ -438,12 +441,17 @@
       if (trigger) {
         trigger.addEventListener('click', function (e) {
           if (e.target.closest('.lb-dd-arrow')) return;
-          if (trigger.tagName === 'BUTTON' || trigger.getAttribute('href') === '#' || window.innerWidth < 992) {
+          if (trigger.tagName === 'BUTTON' || trigger.getAttribute('href') === '#') {
             e.preventDefault();
             e.stopPropagation();
             const willOpen = !dd.classList.contains('lb-open');
             closeAll(dd);
             dd.classList.toggle('lb-open', willOpen);
+          } else {
+            const navCollapse = document.getElementById('navbarNav');
+            if (navCollapse && navCollapse.classList.contains('show')) {
+              navCollapse.classList.remove('show');
+            }
           }
         });
       }
@@ -506,10 +514,10 @@
 
   #lbFixedHeader .lb-arrow-btn i.fa-arrow-right {
     display: inline-block;
-    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
   }
   #lbFixedHeader .lb-arrow-btn:hover i.fa-arrow-right {
-    transform: rotate(360deg) !important;
+    transform: rotate(315deg) !important;
   }
 
   .top-bar-wrapper { background-color: #E5ECF1; border-bottom: 1px solid #D3DFE8; font-size: 13px; color: #0A2E46; }
@@ -709,6 +717,12 @@
       width: 100% !important;
       padding: 10px 4px !important;
       white-space: normal !important;
+    }
+    #lbFixedHeader .main-navbar .lb-dd-arrow {
+      padding: 8px 14px;
+      margin: -6px -4px -6px 8px;
+      border-radius: 6px;
+      background-color: rgba(12, 51, 74, 0.06);
     }
     .main-navbar .active-link::after { display: none; }
     .lb-dd-panel, .lb-mega-mirror {

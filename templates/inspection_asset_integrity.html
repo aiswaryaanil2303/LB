@@ -12,29 +12,12 @@
   <!-- Technical grid + green highlight lines -->
   <div class="iai-hero-grid" aria-hidden="true"></div>
 
-  <!-- LB Logo Left-Half Shape (Green Highlight Lines - Desktop) -->
-  <svg class="iai-hero-curve d-none d-lg-block" viewBox="0 0 1440 680" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="iaiGreenLine" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#75D457" stop-opacity="0.95" />
-        <stop offset="65%" stop-color="#91DD79" stop-opacity="0.75" />
-        <stop offset="100%" stop-color="#ACE59A" stop-opacity="0.45" />
-      </linearGradient>
-    </defs>
-    <!-- Outer L-wing stroke of LB logo -->
-    <path d="M 960 -16 L 785 -16 C 720 -16 680 18 645 78 L 485 355 C 446 424 492 515 582 515 L 1460 515"
-          fill="none" stroke="url(#iaiGreenLine)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="iai-curve-stroke" />
-    <!-- Inner parallel L-wing stroke of LB logo -->
-    <path d="M 945 90 L 820 90 C 786 90 762 110 744 142 L 622 354 C 600 392 624 432 674 432 L 1460 432"
-          fill="none" stroke="#75D457" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="iai-curve-stroke" />
-  </svg>
-
-  <!-- LB Logo Left-Half Shape (Green Highlight Lines - Mobile) -->
-  <svg class="iai-hero-curve iai-hero-curve-mobile d-lg-none" viewBox="0 0 420 580" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <path d="M 410 -12 L 292 -12 C 245 -12 216 14 190 58 L 62 280 C 32 332 68 398 138 398 L 435 398"
-          fill="none" stroke="#75D457" stroke-opacity="0.72" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="iai-curve-stroke" />
-    <path d="M 410 66 L 316 66 C 292 66 274 82 260 106 L 164 274 C 146 306 166 338 206 338 L 435 338"
-          fill="none" stroke="#75D457" stroke-opacity="0.42" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="iai-curve-stroke" />
+  <!-- LB Cropped Logo Background Watermark -->
+  <svg class="iai-hero-logo-bg" viewBox="0 0 360 320" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true">
+    <path d="M 102 36 L 166 36 C 174 36 178 44 173 52 L 88 194 C 81 206 90 220 105 220 L 296 220 C 314 220 326 234 326 250 C 326 266 314 280 296 280 L 96 280 C 56 280 34 238 56 202 L 128 82 L 84 82 C 74 82 70 72 76 62 L 86 44 C 90 38 96 36 102 36 Z"
+          stroke="#75D457" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 108 176 L 266 176 C 282 176 292 188 292 202 C 292 214 282 220 266 220"
+          stroke="#91DD79" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
   </svg>
 
   <!-- Technical inspection animation overlay on plant area -->
@@ -425,23 +408,25 @@
     pointer-events: none;
   }
 
-  .iai-hero-curve {
+  .iai-hero-logo-bg {
+    --iai-logo-ty: -50%;
     position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
+    right: 0;
+    top: 50%;
+    width: auto;
+    height: 114%;
+    max-width: none;
+    opacity: 0.28;
     pointer-events: none;
     z-index: 1;
+    transform-origin: center center;
+    transform: translateY(var(--iai-logo-ty)) scale(1);
+    animation: iaiHeroLogoPulse 9s ease-in-out infinite alternate;
   }
 
-  .iai-curve-stroke {
-    stroke-dasharray: 2200;
-    stroke-dashoffset: 2200;
-    animation: iaiDrawLine 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  }
-
-  @keyframes iaiDrawLine {
-    to { stroke-dashoffset: 0; }
+  @keyframes iaiHeroLogoPulse {
+    from { transform: translateY(var(--iai-logo-ty)) scale(1); }
+    to { transform: translateY(var(--iai-logo-ty)) scale(1.05); }
   }
 
   /* Technical inspection animation stage */
@@ -1086,10 +1071,14 @@
       background: linear-gradient(180deg, rgba(12, 51, 74, 0.95) 0%, rgba(12, 51, 74, 0.90) 70%, rgba(12, 51, 74, 0.85) 100%);
     }
 
-    .iai-hero-curve-mobile {
-      opacity: 0.55;
-      mask-image: none;
-      -webkit-mask-image: none;
+    .iai-hero-logo-bg {
+      --iai-logo-ty: 0px;
+      right: -28px;
+      top: auto;
+      bottom: -12px;
+      width: clamp(320px, 82vw, 460px);
+      height: auto;
+      opacity: 0.22;
     }
 
     .iai-step-card {
